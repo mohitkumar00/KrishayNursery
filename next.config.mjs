@@ -1,8 +1,13 @@
 /** @type {import('next').NextConfig} */
+const basePath = process.env.NEXT_PUBLIC_PAGES_BASE_PATH || '';
+
 const nextConfig = {
   reactStrictMode: true,
+  output: 'export',
+  basePath: basePath || undefined,
+  assetPrefix: basePath ? `${basePath}/` : undefined,
   images: {
-    // Local assets are primary
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
