@@ -56,7 +56,7 @@ export function Footer() {
               <ShieldCheck className="w-6 h-6 text-amber-300" />
             </div>
             <div>
-              <h4 className="font-serif text-lg font-bold text-white">2 Physical Mumbai Sanctuaries</h4>
+              <h4 className="font-serif text-lg font-bold text-white">{NURSERY_CONTACT.branches.length} Physical Mumbai Sanctuaries</h4>
               <p className="text-xs text-stone-300 mt-1 leading-relaxed">
                 Visit our walk-in green spaces in Dadar East and Wadala West with dedicated free repotting services.
               </p>
@@ -190,19 +190,14 @@ export function Footer() {
               Mumbai Branches
             </h4>
             <div className="space-y-3 text-xs text-stone-300">
-              <div>
-                <p className="font-bold text-white mb-0.5">Branch 1 (Dadar East):</p>
-                <p className="leading-snug text-stone-400 text-[11px]">
-                  Police Hospital, G.D. Ambedkar Rd, Near Spring Mill Compound, Naigaon, Dadar East, Mumbai 400014
-                </p>
-              </div>
-
-              <div>
-                <p className="font-bold text-white mb-0.5">Branch 2 (Wadala West):</p>
-                <p className="leading-snug text-stone-400 text-[11px]">
-                  R.A.K. Road, Opp. SIWS College, Char Road, Wadala West, Mumbai 400031
-                </p>
-              </div>
+              {NURSERY_CONTACT.branches.map((branch) => (
+                <div key={branch.name}>
+                  <p className="font-bold text-white mb-0.5">{branch.name}:</p>
+                  <p className="leading-snug text-stone-400 text-[11px]">
+                    {branch.address}
+                  </p>
+                </div>
+              ))}
 
               <div className="pt-1 space-y-1">
                 <div className="flex items-center gap-2">

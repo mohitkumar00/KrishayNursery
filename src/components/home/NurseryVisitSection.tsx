@@ -39,7 +39,7 @@ export function NurseryVisitSection() {
         <RevealOnScroll className="text-center max-w-2xl mx-auto space-y-3">
           <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-emerald-900 font-bold bg-emerald-100/70 px-3.5 py-1.5 rounded-full border border-emerald-200">
             <Building2 className="w-3.5 h-3.5 text-amber-600" />
-            <span>2 Convenient Mumbai Locations</span>
+            <span>{NURSERY_CONTACT.branches.length} Convenient Mumbai Locations</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-5xl font-bold text-stone-900 tracking-tight">
             Visit Our Mumbai Sanctuaries
@@ -52,7 +52,7 @@ export function NurseryVisitSection() {
 
         {/* Branch Selector Tabs */}
         <div className="flex justify-center">
-          <div className="inline-flex p-1.5 rounded-full bg-stone-100 border border-stone-200">
+          <div className="inline-flex flex-wrap justify-center gap-1 p-1.5 rounded-3xl sm:rounded-full bg-stone-100 border border-stone-200">
             {NURSERY_CONTACT.branches.map((b, idx) => (
               <button
                 key={b.name}

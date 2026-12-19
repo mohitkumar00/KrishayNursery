@@ -22,6 +22,13 @@ export const NURSERY_CONTACT = {
       landmark: "Opposite SIWS College, Near Wadala Udyog Bhavan",
       timings: "Mon – Sun: 7:30 AM – 8:30 PM",
     },
+    {
+      name: "Branch 3 — Wadala (Krida Mandir)",
+      address: "Bhartiya Krida Mandir, Lane, Naigaon Cross Rd, Wadala West, Wadala, Mumbai, Maharashtra 400031",
+      mapsUrl: "https://www.google.com/maps/search/Bhartiya+Krida+Mandir,+Lane,+Naigaon+Cross+Rd,+Wadala+West,+Wadala,+Mumbai,+Maharashtra+400031",
+      landmark: "Bhartiya Krida Mandir Lane, Naigaon Cross Rd",
+      timings: "Mon – Sun: 7:30 AM – 8:30 PM",
+    },
   ],
   primaryAddress: "Police Hospital, G.D. Ambedkar Road, Near Spring Mill Compound, Naigaon, Dadar East, Mumbai 400014",
   timings: "Mon – Sun: 7:30 AM – 8:30 PM (Open All 7 Days)",
