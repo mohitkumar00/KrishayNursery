@@ -41,7 +41,7 @@ export function InquiryDrawer() {
 
   const handleEmailSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const mailtoSubject = encodeURIComponent(`Krishay Nursery Inquiry - ${emailSenderName || "Customer"}`);
+    const mailtoSubject = encodeURIComponent(`Krishav Nursery Inquiry - ${emailSenderName || "Customer"}`);
     const itemsBody = items
       .map((it, idx) => `${idx + 1}. ${it.product.name} (SKU: ${it.product.sku}) - Qty: ${it.quantity}`)
       .join("\n");

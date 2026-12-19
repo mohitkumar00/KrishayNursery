@@ -21,11 +21,11 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Krishay Nursery — Botanical Architecture & Artisanal Pottery",
-  description: "Curated collection of flowering plants, indoor foliage, handcrafted terracotta planters, and organic soils. Inquire directly on WhatsApp or visit our Bengaluru botanical sanctuary.",
+  title: "Krishav Nursery — Botanical Architecture & Artisanal Pottery",
+  description: "Curated collection of flowering plants, indoor foliage, handcrafted terracotta planters, and organic soils. Inquire directly on WhatsApp or visit our Mumbai botanical sanctuaries.",
   keywords: [
-    "Krishay Nursery",
-    "botanical Bangalore",
+    "Krishav Nursery",
+    "botanical Mumbai",
     "flowering plants",
     "terracotta pots",
     "indoor plants WhatsApp inquiry",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     "Vastu plants",
   ],
   openGraph: {
-    title: "Krishay Nursery — Botanical Architecture & Artisanal Pottery",
+    title: "Krishav Nursery — Botanical Architecture & Artisanal Pottery",
     description: "Hand-nurtured botanical flora and artisanal pottery with direct WhatsApp consultation.",
-    siteName: "Krishay Nursery",
+    siteName: "Krishav Nursery",
     locale: "en_IN",
     type: "website",
   },

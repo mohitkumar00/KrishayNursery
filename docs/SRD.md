@@ -1,17 +1,17 @@
 # System Requirements Document (SRD)
-## Krishay Nursery — Botanical Showcase & Inquiry Platform
+## Krishav Nursery — Botanical Showcase & Inquiry Platform
 
 **Document Version:** 1.1.0 (Post-Competitor & Market Research Update)  
 **Status:** Approved for Implementation  
 **Date:** March 2026  
-**Target Domain / Project:** Krishay Nursery (`c:\Personal\KrishayNursery`)
+**Target Domain / Project:** Krishav Nursery (`c:\Personal\KrishavNursery`)
 
 ---
 
 ## 1. Executive Summary & Market Context
 
 ### 1.1 Project Objective
-**Krishay Nursery** is envisioned as a premier digital storefront and visual botanical catalog designed to showcase flowering plants, indoor foliage, exotic succulents, handcrafted pots/planters, and curated gardening supplies.
+**Krishav Nursery** is envisioned as a premier digital storefront and visual botanical catalog designed to showcase flowering plants, indoor foliage, exotic succulents, handcrafted pots/planters, and curated gardening supplies.
 
 Following market research into leading digital plant brands (*Ugaoo, myBageecha, Kyari, Patch Plants, and The Sill*), the platform incorporates high-conversion discovery patterns:
 1. **Taxonomy by Botany & by Lifestyle:** Browse by biological plant type, or by lifestyle intent (*Vastu & Good Luck, Pet-Friendly, Low-Light/Unkillable, Space Placement*).
@@ -24,15 +24,15 @@ Following market research into leading digital plant brands (*Ugaoo, myBageecha,
 
 ## 2. Competitive Benchmarking & Added Innovations
 
-Based on industry research of category leaders, the following high-value enhancements are integrated into Krishay Nursery:
+Based on industry research of category leaders, the following high-value enhancements are integrated into Krishav Nursery:
 
-| Benchmark Feature | Industry Precedent | Krishay Nursery Implementation |
+| Benchmark Feature | Industry Precedent | Krishav Nursery Implementation |
 | :--- | :--- | :--- |
 | **Space / Room Curation** | Kyari, Patch Plants | "Shop by Space" quick filters: Living Room Statement, Balcony Bloom, Bedroom Air-Purifier, Desk Companion. |
 | **Vastu & Feng Shui** | Ugaoo, Kyari, Nurserylive | Dedicated Vastu collection (Money Plant, Lucky Bamboo, Jade, Holy Basil, Peace Lily). |
 | **Pet-Safe Non-Toxic** | The Sill, Patch Plants | Non-toxic verification badge and filter for households with cats and dogs. |
 | **Self-Watering Pots** | Kyari, Ugaoo | Sub-irrigation reservoir planters with water level indicators for busy homeowners. |
-| **Multi-Item Inquiry** | *Unique Krishay Advantage* | "Inquiry Basket" allows shortlisting 3–10 items and generating a single clean WhatsApp or Email quotation request. |
+| **Multi-Item Inquiry** | *Unique Krishav Advantage* | "Inquiry Basket" allows shortlisting 3–10 items and generating a single clean WhatsApp or Email quotation request. |
 | **Zero-Hotlink Media** | *Privacy & Stability Mandate* | All imagery is downloaded and bundled locally into `/public/assets/images/` for offline reliability and speed. |
 
 ---
@@ -42,7 +42,7 @@ Based on industry research of category leaders, the following high-value enhance
 The catalog is structured into four main pillars plus lifestyle/intent facets:
 
 ```
-Krishay Nursery Catalog
+Krishav Nursery Catalog
 ├── 🌸 1. Flowers & Live Plants
 │   ├── Flowering Beauties (Bougainvillea, Hibiscus, Roses, Arabian Jasmine/Mogra, Orchids)
 │   ├── Statement Indoor Foliage & Air Purifiers (Monstera Deliciosa, Snake Plant, Areca Palm, ZZ Plant, Fiddle Leaf)
@@ -113,7 +113,7 @@ public/assets/images/
 ### 5.1 Single Item Instant WhatsApp Inquiry
 Every product card and PDP includes a direct **"Inquire on WhatsApp"** button. Clicking this triggers:
 ```text
-https://wa.me/<NURSERY_PHONE>?text=Hi%20Krishay%20Nursery!%20I%20am%20interested%20in%20learning%20more%20about%20the%20*Monstera%20Deliciosa*%20(SKU:%20KN-PLN-002).%20Is%20it%20currently%20available?
+https://wa.me/<NURSERY_PHONE>?text=Hi%20Krishav%20Nursery!%20I%20am%20interested%20in%20learning%20more%20about%20the%20*Monstera%20Deliciosa*%20(SKU:%20KN-PLN-002).%20Is%20it%20currently%20available?
 ```
 
 ### 5.2 Consolidated "Inquiry Basket" Flow
