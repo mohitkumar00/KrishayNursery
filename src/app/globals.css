@@ -100,3 +100,12 @@
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(190, 175, 151, 0.55), transparent);
 }
+
+/* Hide scrollbars for horizontal mobile filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
