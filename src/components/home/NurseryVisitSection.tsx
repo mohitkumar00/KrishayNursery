@@ -2,11 +2,11 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { 
   MapPin, 
   Clock, 
   Phone, 
-  Car, 
   Sparkles, 
   MessageCircle, 
   Navigation,
@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 import { NURSERY_CONTACT } from "@/data/products";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
+import { getAssetPath } from "@/lib/utils";
+import { RevealOnScroll } from "@/components/motion/MotionPrimitives";
 
 export function NurseryVisitSection() {
   const { getWhatsAppInquiryUrl } = useInquiryBasket();
@@ -30,11 +32,11 @@ export function NurseryVisitSection() {
   ];
 
   return (
-    <section id="nursery-visit" className="py-20 bg-white border-t border-b border-stone-200/90">
+    <section id="nursery-visit" className="py-20 bg-white border-t border-b border-stone-200/90 scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto space-y-3">
+        <RevealOnScroll className="text-center max-w-2xl mx-auto space-y-3">
           <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-emerald-900 font-bold bg-emerald-100/70 px-3.5 py-1.5 rounded-full border border-emerald-200">
             <Building2 className="w-3.5 h-3.5 text-amber-600" />
             <span>2 Convenient Mumbai Locations</span>
@@ -46,7 +48,7 @@ export function NurseryVisitSection() {
             Walking through our shaded plant nurseries in Dadar East and Wadala West is an experience in itself. 
             Choose a location below to view directions, parking, and on-site perks.
           </p>
-        </div>
+        </RevealOnScroll>
 
         {/* Branch Selector Tabs */}
         <div className="flex justify-center">
@@ -55,13 +57,20 @@ export function NurseryVisitSection() {
               <button
                 key={b.name}
                 onClick={() => setSelectedBranchIndex(idx)}
-                className={`px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 ${
+                className={`relative px-5 py-2.5 rounded-full text-xs font-semibold transition-colors duration-200 ${
                   selectedBranchIndex === idx
-                    ? "bg-emerald-950 text-[#FAF7F2] shadow-sm"
+                    ? "text-[#FAF7F2]"
                     : "text-stone-700 hover:text-stone-950"
                 }`}
               >
-                {b.name}
+                {selectedBranchIndex === idx && (
+                  <motion.span
+                    layoutId="branch-selector-pill"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                    className="absolute inset-0 rounded-full bg-emerald-950 shadow-sm"
+                  />
+                )}
+                <span className="relative z-10">{b.name}</span>
               </button>
             ))}
           </div>
@@ -71,7 +80,15 @@ export function NurseryVisitSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           
           {/* Left Column: Branch Particulars */}
-          <div className="lg:col-span-5 bg-[#FAF7F2] rounded-[32px] p-8 shadow-card border border-stone-200/90 flex flex-col justify-between space-y-6">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={activeBranch.name}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.22 }}
+              className="lg:col-span-5 bg-[#FAF7F2] rounded-[32px] p-8 shadow-card border border-stone-200/90 flex flex-col justify-between space-y-6"
+            >
             <div className="space-y-6">
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-2xl bg-emerald-900 text-amber-300 flex items-center justify-center shadow-sm">
@@ -163,7 +180,8 @@ export function NurseryVisitSection() {
               </a>
             </div>
 
-          </div>
+            </motion.div>
+          </AnimatePresence>
 
           {/* Right Column: Real Nursery Grounds Photo Mosaic */}
           <div className="lg:col-span-7 bg-[#FAF7F2] rounded-[32px] p-6 sm:p-8 shadow-card border border-stone-200/90 flex flex-col justify-between">
@@ -182,7 +200,7 @@ export function NurseryVisitSection() {
                 {galleryPhotos.map((photo, i) => (
                   <div key={i} className="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-stone-200 shadow-sm">
                     <Image
-                      src={photo.src}
+                      src={getAssetPath(photo.src)}
                       alt={photo.caption}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"

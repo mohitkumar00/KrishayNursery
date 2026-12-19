@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { 
   Sprout, 
   MessageCircle, 
@@ -16,11 +17,20 @@ import {
 } from "lucide-react";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
 import { NURSERY_CONTACT } from "@/data/products";
+import { getAssetPath } from "@/lib/utils";
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const { toggleDrawer, getTotalItemsCount, getWhatsAppInquiryUrl } = useInquiryBasket();
   const itemCount = getTotalItemsCount();
+
+  useEffect(() => {
+    const onScroll = () => setIsScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const navLinks = [
     { label: "Plants & Flowers", href: "#flowers-plants" },
@@ -29,6 +39,14 @@ export function Navbar() {
     { label: "Video Guides", href: "#youtube-section" },
     { label: "Mumbai Locations", href: "#nursery-visit" },
   ];
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (!href.startsWith("#")) return;
+    e.preventDefault();
+    setMobileMenuOpen(false);
+    window.history.pushState(null, "", href);
+    window.dispatchEvent(new CustomEvent("krishav:navigate-hash", { detail: href }));
+  };
 
   return (
     <>
@@ -52,14 +70,22 @@ export function Navbar() {
       </div>
 
       {/* Main Sticky Navbar */}
-      <header className="sticky top-0 z-40 glass-nav transition-all duration-200">
+      <header
+        className={`sticky top-0 z-40 glass-nav transition-all duration-300 ${
+          isScrolled ? "shadow-soft bg-[#FAF7F2]/92" : "bg-[#FAF7F2]/80"
+        }`}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div
+            className={`flex items-center justify-between transition-all duration-300 ${
+              isScrolled ? "h-16" : "h-20"
+            }`}
+          >
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3.5 group">
               <div className="relative w-11 h-11 rounded-full overflow-hidden bg-white border border-stone-200 shadow-sm flex items-center justify-center p-1 group-hover:scale-105 transition-transform">
                 <Image
-                  src="/assets/images/krishav/logo.png"
+                  src={getAssetPath("/assets/images/krishav/logo.png")}
                   alt="Krishav Nursery Logo"
                   width={38}
                   height={38}
@@ -82,6 +108,7 @@ export function Navbar() {
                 <a
                   key={link.label}
                   href={link.href}
+                  onClick={(e) => handleNavClick(e, link.href)}
                   className="text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-emerald-900 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-900 hover:after:w-full after:transition-all"
                 >
                   {link.label}
@@ -133,39 +160,52 @@ export function Navbar() {
         </div>
 
         {/* Mobile dropdown menu */}
-        {mobileMenuOpen && (
-          <div className="lg:hidden bg-[#FAF7F2] border-b border-stone-300 px-4 pt-3 pb-6 space-y-3 animate-in fade-in slide-in-from-top-2 duration-150">
-            {navLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between py-2 text-base font-medium text-stone-800 hover:text-emerald-950 border-b border-stone-200"
-              >
-                <span>{link.label}</span>
-                <ChevronRight className="w-4 h-4 text-stone-400" />
-              </a>
-            ))}
-            <div className="pt-2 flex flex-col gap-2">
-              <a
-                href={getWhatsAppInquiryUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-700 text-white font-medium text-sm shadow-sm"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>Chat on WhatsApp ({NURSERY_CONTACT.phone})</span>
-              </a>
-              <a
-                href={`tel:${NURSERY_CONTACT.phone}`}
-                className="flex items-center justify-center gap-2 py-2.5 rounded-xl border border-stone-300 text-stone-800 font-medium text-sm bg-white"
-              >
-                <Phone className="w-4 h-4 text-emerald-700" />
-                <span>Call Front Desk Directly</span>
-              </a>
-            </div>
-          </div>
-        )}
+        <AnimatePresence>
+          {mobileMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:hidden overflow-hidden bg-[#FAF7F2] border-b border-stone-300"
+            >
+              <div className="px-4 pt-3 pb-6 space-y-3">
+                {navLinks.map((link, idx) => (
+                  <motion.a
+                    key={link.label}
+                    href={link.href}
+                    initial={{ opacity: 0, x: -10 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: idx * 0.04, duration: 0.2 }}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    className="flex items-center justify-between py-2.5 text-base font-medium text-stone-800 hover:text-emerald-950 border-b border-stone-200"
+                  >
+                    <span>{link.label}</span>
+                    <ChevronRight className="w-4 h-4 text-stone-400" />
+                  </motion.a>
+                ))}
+                <div className="pt-2 flex flex-col gap-2">
+                  <a
+                    href={getWhatsAppInquiryUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-700 text-white font-medium text-sm shadow-sm"
+                  >
+                    <MessageCircle className="w-4 h-4" />
+                    <span>Chat on WhatsApp ({NURSERY_CONTACT.phone})</span>
+                  </a>
+                  <a
+                    href={`tel:${NURSERY_CONTACT.phone}`}
+                    className="flex items-center justify-center gap-2 py-2.5 rounded-xl border border-stone-300 text-stone-800 font-medium text-sm bg-white"
+                  >
+                    <Phone className="w-4 h-4 text-emerald-700" />
+                    <span>Call Front Desk Directly</span>
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </header>
     </>
   );

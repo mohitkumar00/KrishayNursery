@@ -1,12 +1,39 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import { Star, Quote, ArrowRight, MessageCircle, Sparkles } from "lucide-react";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
+import { getAssetPath } from "@/lib/utils";
+import { gsap, prefersReducedMotion } from "@/lib/gsap";
+import { RevealOnScroll } from "@/components/motion/MotionPrimitives";
 
 export function TransformationsSection() {
   const { getWhatsAppInquiryUrl } = useInquiryBasket();
+  const gridRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid || prefersReducedMotion()) return;
+
+    const ctx = gsap.context(() => {
+      gsap.from(".story-card", {
+        y: 32,
+        opacity: 0,
+        duration: 0.75,
+        stagger: 0.12,
+        ease: "power3.out",
+        clearProps: "transform,opacity",
+        scrollTrigger: {
+          trigger: grid,
+          start: "top 85%",
+          once: true,
+        },
+      });
+    }, grid);
+
+    return () => ctx.revert();
+  }, []);
 
   const stories = [
     {
@@ -43,7 +70,7 @@ export function TransformationsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <RevealOnScroll className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div className="space-y-3">
             <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-emerald-800 font-bold bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">
               <Sparkles className="w-3.5 h-3.5 text-terracotta-500" />
@@ -57,22 +84,22 @@ export function TransformationsSection() {
             See how Mumbai apartment balconies and living spaces are revitalized into tranquil, 
             resilient sanctuaries with our personalized botanical advisory.
           </p>
-        </div>
+        </RevealOnScroll>
 
         {/* Stories Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {stories.map((story, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-[28px] overflow-hidden border border-cream-300 shadow-card hover:shadow-elevated transition-all duration-300 flex flex-col justify-between"
+              className="story-card group bg-white rounded-[28px] overflow-hidden border border-cream-300 shadow-card hover:shadow-elevated hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
             >
               {/* Image Frame */}
               <div className="relative h-56 w-full overflow-hidden bg-cream-200">
                 <Image
-                  src={story.image}
+                  src={getAssetPath(story.image)}
                   alt={story.title}
                   fill
-                  className="object-cover"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import { 
   Search, 
   X, 
@@ -177,14 +178,21 @@ export function LifestyleFilters({
                     onSelectCategory(pill.id);
                     onSelectSubCategory("all");
                   }}
-                  className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 active:scale-95 ${
+                  className={`relative inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold transition-colors duration-200 active:scale-95 ${
                     isActive
-                      ? "bg-forest-900 text-white shadow-card ring-2 ring-forest-800/40"
+                      ? "text-white"
                       : "bg-cream-100 hover:bg-cream-200/80 text-charcoal border border-cream-300"
                   }`}
                 >
-                  <span>{pill.icon}</span>
-                  <span>{pill.label}</span>
+                  {isActive && (
+                    <motion.span
+                      layoutId="category-pill-bg"
+                      transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                      className="absolute inset-0 rounded-full bg-forest-900 shadow-card"
+                    />
+                  )}
+                  <span className="relative z-10">{pill.icon}</span>
+                  <span className="relative z-10">{pill.label}</span>
                 </button>
               );
             })}
@@ -192,42 +200,50 @@ export function LifestyleFilters({
         </div>
 
         {/* Dynamic Subcategory Filter Pills */}
-        {availableSubcategories.length > 0 && (
-          <div className="pt-1 animate-in fade-in duration-200">
-            <label className="block text-[10px] uppercase tracking-wider font-bold text-forest-700 mb-2">
-              Specific Collection / Sub-Category
-            </label>
-            <div className="flex flex-wrap gap-1.5">
-              <button
-                onClick={() => onSelectSubCategory("all")}
-                className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
-                  selectedSubCategory === "all"
-                    ? "bg-emerald-800 text-white shadow-sm"
-                    : "bg-emerald-50 hover:bg-emerald-100/70 text-emerald-950 border border-emerald-200/80"
-                }`}
-              >
-                All in this division
-              </button>
-              {availableSubcategories.map((sub) => {
-                const isSubActive = selectedSubCategory === sub.id;
-                return (
-                  <button
-                    key={sub.id}
-                    onClick={() => onSelectSubCategory(sub.id)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
-                      isSubActive
-                        ? "bg-emerald-800 text-white shadow-sm"
-                        : "bg-stone-100 hover:bg-stone-200 text-stone-800 border border-stone-200"
-                    }`}
-                  >
-                    <span>{sub.icon}</span>
-                    <span>{sub.label}</span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        )}
+        <AnimatePresence>
+          {availableSubcategories.length > 0 && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.2 }}
+              className="pt-1 overflow-hidden"
+            >
+              <label className="block text-[10px] uppercase tracking-wider font-bold text-forest-700 mb-2">
+                Specific Collection / Sub-Category
+              </label>
+              <div className="flex flex-wrap gap-1.5">
+                <button
+                  onClick={() => onSelectSubCategory("all")}
+                  className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                    selectedSubCategory === "all"
+                      ? "bg-emerald-800 text-white shadow-sm"
+                      : "bg-emerald-50 hover:bg-emerald-100/70 text-emerald-950 border border-emerald-200/80"
+                  }`}
+                >
+                  All in this division
+                </button>
+                {availableSubcategories.map((sub) => {
+                  const isSubActive = selectedSubCategory === sub.id;
+                  return (
+                    <button
+                      key={sub.id}
+                      onClick={() => onSelectSubCategory(sub.id)}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                        isSubActive
+                          ? "bg-emerald-800 text-white shadow-sm"
+                          : "bg-stone-100 hover:bg-stone-200 text-stone-800 border border-stone-200"
+                      }`}
+                    >
+                      <span>{sub.icon}</span>
+                      <span>{sub.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         {/* Intent / Lifestyle Chips */}
         <div>

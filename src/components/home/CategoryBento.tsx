@@ -1,20 +1,48 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import { CATEGORIES_METADATA } from "@/data/products";
 import { ProductCategory } from "@/types/product";
+import { getAssetPath } from "@/lib/utils";
+import { gsap, prefersReducedMotion } from "@/lib/gsap";
+import { RevealOnScroll } from "@/components/motion/MotionPrimitives";
 
 interface CategoryBentoProps {
   onSelectCategory: (cat: ProductCategory) => void;
 }
 
 export function CategoryBento({ onSelectCategory }: CategoryBentoProps) {
+  const gridRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid || prefersReducedMotion()) return;
+
+    const ctx = gsap.context(() => {
+      gsap.from(".bento-card", {
+        y: 36,
+        opacity: 0,
+        duration: 0.75,
+        stagger: 0.1,
+        ease: "power3.out",
+        clearProps: "transform,opacity",
+        scrollTrigger: {
+          trigger: grid,
+          start: "top 85%",
+          once: true,
+        },
+      });
+    }, grid);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
     <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       {/* Section Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+      <RevealOnScroll className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-emerald-900 font-bold bg-emerald-100/70 px-3.5 py-1.5 rounded-full border border-emerald-200">
             <Sparkles className="w-3.5 h-3.5 text-amber-600" />
@@ -28,10 +56,10 @@ export function CategoryBento({ onSelectCategory }: CategoryBentoProps) {
           From sun-drenched flowering bougainvilleas to architectural indoor aroids, artisanal clay planters, 
           and balanced potting soils. Click any collection to explore live stock.
         </p>
-      </div>
+      </RevealOnScroll>
 
       {/* Asymmetrical Bento Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
+      <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
         {CATEGORIES_METADATA.map((cat, index) => {
           const colSpan = index === 0 ? "lg:col-span-7" : index === 1 ? "lg:col-span-5" : index === 2 ? "lg:col-span-5" : "lg:col-span-7";
           
@@ -43,12 +71,12 @@ export function CategoryBento({ onSelectCategory }: CategoryBentoProps) {
                 const el = document.getElementById("catalog-section");
                 el?.scrollIntoView({ behavior: "smooth" });
               }}
-              className={`group relative rounded-[32px] overflow-hidden cursor-pointer shadow-card hover:shadow-elevated transition-all duration-500 border border-stone-200/90 bg-white ${colSpan} min-h-[320px] sm:min-h-[360px] flex flex-col justify-between`}
+              className={`bento-card group relative rounded-[32px] overflow-hidden cursor-pointer shadow-card hover:shadow-elevated transition-all duration-500 border border-stone-200/90 bg-white ${colSpan} min-h-[320px] sm:min-h-[360px] flex flex-col justify-between`}
             >
               {/* Media Container */}
               <div className="absolute inset-0 w-full h-full overflow-hidden bg-stone-100">
                 <Image
-                  src={cat.image}
+                  src={getAssetPath(cat.image)}
                   alt={cat.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { 
   X, 
   Sun, 
@@ -16,6 +17,7 @@ import {
   Package
 } from "lucide-react";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
+import { getAssetPath } from "@/lib/utils";
 
 export function ProductDetailModal() {
   const { 
@@ -26,21 +28,31 @@ export function ProductDetailModal() {
     getWhatsAppInquiryUrl 
   } = useInquiryBasket();
 
-  if (!selectedProductForModal) return null;
-
   const product = selectedProductForModal;
-  const isAlreadyInBasket = items.some((item) => item.product.id === product.id);
+  const isAlreadyInBasket = product ? items.some((item) => item.product.id === product.id) : false;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
-      {/* Backdrop */}
-      <div 
-        onClick={closeProductModal}
-        className="fixed inset-0 bg-forest-950/70 backdrop-blur-sm transition-opacity" 
-      />
+    <AnimatePresence>
+      {product && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
+          {/* Backdrop */}
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            onClick={closeProductModal}
+            className="fixed inset-0 bg-forest-950/70 backdrop-blur-sm"
+          />
 
-      {/* Modal Dialog Card */}
-      <div className="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl border border-cream-200 overflow-hidden z-10 animate-in fade-in zoom-in-95 duration-200 max-h-[90vh] flex flex-col md:flex-row">
+          {/* Modal Dialog Card */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95, y: 16 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 10 }}
+            transition={{ type: "spring", stiffness: 320, damping: 28 }}
+            className="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl border border-cream-200 overflow-hidden z-10 max-h-[90vh] flex flex-col md:flex-row"
+          >
         
         {/* Close Button */}
         <button
@@ -54,7 +66,7 @@ export function ProductDetailModal() {
         {/* Left Column: Image & Feature Badges */}
         <div className="relative w-full md:w-5/12 h-64 md:h-auto min-h-[300px] bg-cream-100 shrink-0">
           <Image
-            src={product.image}
+            src={getAssetPath(product.image)}
             alt={product.name}
             fill
             className="object-cover"
@@ -213,8 +225,10 @@ export function ProductDetailModal() {
             </a>
           </div>
 
+          </div>
+          </motion.div>
         </div>
-      </div>
-    </div>
+      )}
+    </AnimatePresence>
   );
 }

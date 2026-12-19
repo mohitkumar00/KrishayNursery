@@ -38,6 +38,53 @@ export default function HomePage() {
     setCurrentPage(1);
   }, [selectedCategory, selectedSubCategory, selectedIntent, searchQuery, itemsPerPage]);
 
+  // Handle navbar/footer hash navigation (#flowers-plants, #pots-planters, #youtube-section, etc.)
+  useEffect(() => {
+    const categoryHashes = new Set<string>([
+      "flowers-plants",
+      "pots-planters",
+      "soil-gardening",
+      "starter-kits",
+    ]);
+
+    const handleHashNavigation = (rawHash?: string) => {
+      const hash = (rawHash ?? window.location.hash).replace(/^#/, "");
+      if (!hash) return;
+
+      if (categoryHashes.has(hash)) {
+        setSelectedCategory(hash as ProductCategory);
+        setSelectedSubCategory("all");
+        setSelectedIntent("all");
+        setSearchQuery("");
+        requestAnimationFrame(() => {
+          document.getElementById("catalog-section")?.scrollIntoView({ behavior: "smooth" });
+        });
+        return;
+      }
+
+      requestAnimationFrame(() => {
+        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth" });
+      });
+    };
+
+    if (window.location.hash) {
+      handleHashNavigation(window.location.hash);
+    }
+
+    const onHashChange = () => handleHashNavigation(window.location.hash);
+    const onCustomNav = (e: Event) => {
+      const detail = (e as CustomEvent<string>).detail;
+      handleHashNavigation(detail);
+    };
+
+    window.addEventListener("hashchange", onHashChange);
+    window.addEventListener("krishav:navigate-hash", onCustomNav);
+    return () => {
+      window.removeEventListener("hashchange", onHashChange);
+      window.removeEventListener("krishav:navigate-hash", onCustomNav);
+    };
+  }, []);
+
   // Matcher Handler
   const handleApplyMatch = (
     space: SpacePlacement | "all",

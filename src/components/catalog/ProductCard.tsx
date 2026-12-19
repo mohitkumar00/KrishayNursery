@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { Product } from "@/types/product";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
+import { getAssetPath } from "@/lib/utils";
 
 interface ProductCardProps {
   product: Product;
@@ -44,7 +45,7 @@ export function ProductCard({ product }: ProductCardProps) {
   };
 
   return (
-    <div className="group flex flex-col justify-between bg-white rounded-[28px] overflow-hidden border border-stone-200/90 shadow-card hover:shadow-elevated transition-all duration-300">
+    <div className="group flex flex-col justify-between bg-white rounded-[28px] overflow-hidden border border-stone-200/90 shadow-card hover:shadow-elevated hover:-translate-y-1 transition-all duration-300">
       
       {/* 4:5 Portrait Frame with Subtle Ambient Image Frame */}
       <div 
@@ -52,7 +53,7 @@ export function ProductCard({ product }: ProductCardProps) {
         className="relative h-72 sm:h-80 w-full overflow-hidden bg-stone-100 cursor-pointer"
       >
         <Image
-          src={product.image}
+          src={getAssetPath(product.image)}
           alt={product.name}
           fill
           className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

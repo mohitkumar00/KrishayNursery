@@ -81,3 +81,22 @@
 .animate-marquee:hover {
   animation-play-state: paused;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+    width: auto;
+  }
+}
+
+/* Subtle organic linen grain overlay */
+.bg-botanical-grain {
+  background-image: radial-gradient(rgba(11, 51, 28, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Editorial hairline divider */
+.hairline-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(190, 175, 151, 0.55), transparent);
+}

@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
-import { Compass, ArrowRight, Sparkles, Filter } from "lucide-react";
+import { Compass, ArrowRight } from "lucide-react";
 import { SpacePlacement, LightRequirement } from "@/types/product";
-import { FilterIntent } from "@/components/catalog/LifestyleFilters";
+import { RevealOnScroll, MagneticButton } from "@/components/motion/MotionPrimitives";
 
 interface BotanicalMatcherBarProps {
   onApplyMatch: (space: SpacePlacement | "all", light: LightRequirement | "all", petSafeOnly: boolean) => void;
@@ -22,7 +22,7 @@ export function BotanicalMatcherBar({ onApplyMatch }: BotanicalMatcherBarProps) 
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 -mt-8 relative z-20">
+    <RevealOnScroll y={24} duration={0.7} className="max-w-5xl mx-auto px-4 -mt-8 relative z-20">
       <div className="glass-card rounded-[28px] p-4 sm:p-6 shadow-elevated border border-white/80">
         <form onSubmit={handleSubmit} className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           
@@ -95,16 +95,18 @@ export function BotanicalMatcherBar({ onApplyMatch }: BotanicalMatcherBarProps) 
           </div>
 
           {/* Submit Action */}
-          <button
-            type="submit"
-            className="shrink-0 px-6 py-3.5 rounded-2xl bg-emerald-950 hover:bg-emerald-900 text-[#FAF7F2] text-xs font-semibold flex items-center justify-center gap-2 shadow-card transition-all active:scale-95"
-          >
-            <span>Show Matches</span>
-            <ArrowRight className="w-3.5 h-3.5 text-amber-300" />
-          </button>
+          <MagneticButton strength={0.2}>
+            <button
+              type="submit"
+              className="w-full md:w-auto shrink-0 px-6 py-3.5 rounded-2xl bg-emerald-950 hover:bg-emerald-900 text-[#FAF7F2] text-xs font-semibold flex items-center justify-center gap-2 shadow-card hover:shadow-elevated transition-all active:scale-95"
+            >
+              <span>Show Matches</span>
+              <ArrowRight className="w-3.5 h-3.5 text-amber-300" />
+            </button>
+          </MagneticButton>
 
         </form>
       </div>
-    </div>
+    </RevealOnScroll>
   );
 }

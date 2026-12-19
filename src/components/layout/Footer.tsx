@@ -16,6 +16,8 @@ import {
 } from "lucide-react";
 import { NURSERY_CONTACT } from "@/data/products";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
+import { getAssetPath } from "@/lib/utils";
+import { RevealOnScroll } from "@/components/motion/MotionPrimitives";
 
 export function Footer() {
   const { getWhatsAppInquiryUrl } = useInquiryBasket();
@@ -24,7 +26,7 @@ export function Footer() {
     <footer className="bg-emerald-950 text-stone-300 border-t border-emerald-900 mt-24">
       {/* Upper reassurance banner */}
       <div className="border-b border-emerald-900/80 bg-emerald-900/40 py-10 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <RevealOnScroll className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex items-start gap-4">
             <div className="w-12 h-12 rounded-2xl bg-emerald-800/80 flex items-center justify-center shrink-0 border border-emerald-700/50">
               <Sprout className="w-6 h-6 text-amber-300" />
@@ -60,7 +62,7 @@ export function Footer() {
               </p>
             </div>
           </div>
-        </div>
+        </RevealOnScroll>
       </div>
 
       {/* Main Footer Content */}
@@ -72,7 +74,7 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10 rounded-full bg-white p-1 flex items-center justify-center overflow-hidden">
                 <Image
-                  src="/assets/images/krishav/logo.png"
+                  src={getAssetPath("/assets/images/krishav/logo.png")}
                   alt="Krishav Nursery Logo"
                   width={34}
                   height={34}

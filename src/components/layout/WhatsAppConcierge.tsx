@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import { MessageCircle, X, Sparkles } from "lucide-react";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
 import { NURSERY_CONTACT } from "@/data/products";
@@ -13,8 +14,15 @@ export function WhatsAppConcierge() {
     <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3 pointer-events-none">
       
       {/* Friendly Floating Greeting Bubble */}
-      {!bubbleDismissed && (
-        <div className="pointer-events-auto max-w-xs bg-white rounded-2xl p-4 shadow-elevated border border-cream-300 text-charcoal animate-in fade-in slide-in-from-bottom-3 duration-300 relative group">
+      <AnimatePresence>
+        {!bubbleDismissed && (
+          <motion.div
+            initial={{ opacity: 0, y: 16, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 12, scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 320, damping: 26 }}
+            className="pointer-events-auto max-w-xs bg-white rounded-2xl p-4 shadow-elevated border border-cream-300 text-charcoal relative group"
+          >
           <button
             onClick={() => setBubbleDismissed(true)}
             className="absolute -top-2 -left-2 p-1 rounded-full bg-cream-200 hover:bg-cream-300 text-charcoal-muted shadow-sm transition-colors"
@@ -51,8 +59,9 @@ export function WhatsAppConcierge() {
               </a>
             </div>
           </div>
-        </div>
-      )}
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Primary Floating Action Pill */}
       <a

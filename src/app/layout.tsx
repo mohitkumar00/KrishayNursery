@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { InquiryDrawer } from "@/components/inquiry/InquiryDrawer";
 import { ProductDetailModal } from "@/components/catalog/ProductDetailModal";
 import { WhatsAppConcierge } from "@/components/layout/WhatsAppConcierge";
+import { SmoothScrollProvider } from "@/components/motion/SmoothScrollProvider";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -47,15 +48,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${playfair.variable} ${plusJakarta.variable} scroll-smooth`}>
-      <body className="min-h-screen flex flex-col justify-between font-sans bg-[#fbfaf8] text-[#1c221e] antialiased selection:bg-emerald-100 selection:text-emerald-950">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+      <body className="min-h-screen flex flex-col justify-between font-sans bg-[#FAF7F2] text-[#18201a] antialiased selection:bg-emerald-100 selection:text-emerald-950">
+        <SmoothScrollProvider>
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
 
-        {/* Global Floating Concierge & Overlays */}
-        <WhatsAppConcierge />
-        <InquiryDrawer />
-        <ProductDetailModal />
+          {/* Global Floating Concierge & Overlays */}
+          <WhatsAppConcierge />
+          <InquiryDrawer />
+          <ProductDetailModal />
+        </SmoothScrollProvider>
       </body>
     </html>
   );

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { 
   X, 
   Trash2, 
@@ -16,6 +17,7 @@ import {
 } from "lucide-react";
 import { useInquiryBasket } from "@/hooks/useInquiryBasket";
 import { NURSERY_CONTACT } from "@/data/products";
+import { getAssetPath } from "@/lib/utils";
 
 export function InquiryDrawer() {
   const { 
@@ -34,8 +36,6 @@ export function InquiryDrawer() {
   const [emailSenderPhone, setEmailSenderPhone] = useState("");
   const [emailNotes, setEmailNotes] = useState("");
   const [emailSentSuccess, setEmailSentSuccess] = useState(false);
-
-  if (!isDrawerOpen) return null;
 
   const totalCount = getTotalItemsCount();
 
@@ -64,15 +64,27 @@ Total Selected Items: ${totalCount}`;
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden">
-      {/* Backdrop */}
-      <div 
-        onClick={closeDrawer}
-        className="fixed inset-0 bg-forest-950/60 backdrop-blur-sm transition-opacity" 
-      />
+    <AnimatePresence>
+      {isDrawerOpen && (
+        <div className="fixed inset-0 z-50 overflow-hidden">
+          {/* Backdrop */}
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.22 }}
+            onClick={closeDrawer}
+            className="fixed inset-0 bg-forest-950/60 backdrop-blur-sm"
+          />
 
-      <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md bg-white shadow-2xl flex flex-col justify-between border-l border-cream-300 animate-in slide-in-from-right duration-300">
+          <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
+            <motion.div
+              initial={{ x: "100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "100%" }}
+              transition={{ type: "spring", stiffness: 320, damping: 32 }}
+              className="w-screen max-w-md bg-white shadow-2xl flex flex-col justify-between border-l border-cream-300"
+            >
           
           {/* Header */}
           <div className="p-6 border-b border-cream-200 flex items-center justify-between bg-cream-50">
@@ -144,7 +156,7 @@ Total Selected Items: ${totalCount}`;
                       {/* Thumbnail */}
                       <div className="relative w-16 h-16 rounded-xl overflow-hidden bg-cream-200 shrink-0">
                         <Image
-                          src={item.product.image}
+                          src={getAssetPath(item.product.image)}
                           alt={item.product.name}
                           fill
                           className="object-cover"
@@ -240,13 +252,13 @@ Total Selected Items: ${totalCount}`;
             </div>
           )}
 
-        </div>
-      </div>
+            </motion.div>
+          </div>
 
-      {/* Email Quotation Modal */}
+          {/* Email Quotation Modal */}
       {emailModalOpen && (
         <div className="fixed inset-0 z-60 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
-          <div className="relative w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-cream-300 space-y-5 animate-in zoom-in-95 duration-150">
+          <div className="relative w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-cream-300 space-y-5">
             <button
               onClick={() => setEmailModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-charcoal-subtle hover:text-charcoal rounded-full"
@@ -330,6 +342,8 @@ Total Selected Items: ${totalCount}`;
           </div>
         </div>
       )}
-    </div>
+        </div>
+      )}
+    </AnimatePresence>
   );
 }
