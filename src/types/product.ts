@@ -4,6 +4,11 @@ export type ProductCategory =
   | 'soil-gardening' 
   | 'starter-kits';
 
+export type PlantEnvironment = 
+  | 'indoor' 
+  | 'outdoor' 
+  | 'both';
+
 export type SpacePlacement = 
   | 'living-room' 
   | 'balcony' 
@@ -45,6 +50,7 @@ export interface Product {
   featured?: boolean;
   
   // Lifestyle & Care Attributes
+  environment?: PlantEnvironment;
   space: SpacePlacement[];
   light?: LightRequirement;
   water?: WaterRequirement;

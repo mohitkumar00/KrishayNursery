@@ -75,6 +75,17 @@ export function ProductDetailModal() {
           <div className="absolute inset-0 bg-gradient-to-t from-forest-950/60 via-transparent to-transparent md:hidden" />
           
           <div className="absolute bottom-4 left-4 right-4 flex flex-wrap gap-2 pointer-events-none">
+            {product.environment && (
+              <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-forest-900/90 text-white shadow-md backdrop-blur-md">
+                <span>
+                  {product.environment === "indoor"
+                    ? "🏠 Indoor"
+                    : product.environment === "outdoor"
+                    ? "☀️ Outdoor"
+                    : "🌿 Indoor & Outdoor"}
+                </span>
+              </span>
+            )}
             {product.vastuApproved && (
               <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-amber-500 text-white shadow-md">
                 <Sparkles className="w-3.5 h-3.5" />

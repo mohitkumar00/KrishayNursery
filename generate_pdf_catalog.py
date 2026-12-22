@@ -25,7 +25,7 @@ from reportlab.platypus import (
 )
 from reportlab.pdfgen import canvas
 
-BASE_DIR = r"c:\Personal\KrishayNursery"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIR = os.path.join(BASE_DIR, "public")
 PRODUCTS_FILE = os.path.join(BASE_DIR, "src", "data", "products.ts")
 OUTPUT_PDF = os.path.join(BASE_DIR, "Krishav_Nursery_Complete_Catalog.pdf")
@@ -76,7 +76,7 @@ class NumberedCanvas(canvas.Canvas):
             self.drawString(28, 568, "KRISHAV NURSERY PVT LTD")
             self.setFont("Helvetica", 8)
             self.setFillColor(colors.HexColor("#57534e"))
-            self.drawString(160, 568, "•   Mumbai Master Botanical & Garden Catalog (214 Specimens)")
+            self.drawString(160, 568, "•   Mumbai Master Botanical & Garden Catalog (454+ Specimens)")
             self.drawRightString(814, 568, "Ph: +91 77100 10018  |  krishavnursery@gmail.com")
             
             self.setStrokeColor(colors.HexColor("#d6d3d1"))

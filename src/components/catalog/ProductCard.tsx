@@ -138,6 +138,16 @@ export function ProductCard({ product }: ProductCardProps) {
 
           {/* Requirement Pills */}
           <div className="pt-1.5 flex flex-wrap gap-1.5 text-xs">
+            {product.environment && (
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-900 border border-emerald-200/70 font-semibold">
+                {product.environment === "indoor"
+                  ? "🏠 Indoor"
+                  : product.environment === "outdoor"
+                  ? "☀️ Outdoor"
+                  : "🌿 Indoor & Outdoor"}
+              </span>
+            )}
+
             {getLightLabel() && (
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200/60 font-medium">
                 <Sun className="w-3.5 h-3.5 text-amber-600 shrink-0" />

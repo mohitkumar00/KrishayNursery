@@ -117,7 +117,8 @@ export const PRODUCTS: Product[] =
       "watering": "Soak the roots thoroughly once every 5 to 7 days; allow all excess water to drain out completely.",
       "soilAndFertilizer": "Never use normal garden soil. Potted in coarse pine bark, perlite, and coconut charcoal.",
       "proTip": "A 5°C day-to-night temperature drop during winter stimulates rapid flower spike emergence."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-indian-rose",
@@ -149,7 +150,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply when the top 1 inch of soil feels dry. Never let roots sit in waterlogged soil.",
       "soilAndFertilizer": "Feed monthly with composted cow manure and steamed bone meal.",
       "proTip": "Deadhead spent blooms 1/4 inch above the first 5-leaflet leaf to trigger rapid branching."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-bougainvillea-spectabilis",
@@ -181,7 +183,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow soil to completely dry out between waterings. Mild drought stress triggers heavy blooming.",
       "soilAndFertilizer": "Well-draining gritty soil. Avoid high-nitrogen fertilizers which cause excessive leaves.",
       "proTip": "Prune hard right after a blooming cycle to encourage dense new flowering shoots."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-jasmine-mogra",
@@ -213,7 +216,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep root zone evenly moist during blooming; reduce in winter.",
       "soilAndFertilizer": "Rich garden soil blended with vermicompost and neem cake powder.",
       "proTip": "Pinch the tips of new stems to encourage bushy multi-bud lateral branches."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-hibiscus-red",
@@ -245,7 +249,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water daily in summer; ensure water flows freely through drainage holes.",
       "soilAndFertilizer": "High potassium organic fertilizer or banana peel tea once every 15 days.",
       "proTip": "Spray cold-pressed neem oil fortnightly to protect tender buds from mealybugs."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-marigold-orange",
@@ -277,7 +282,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water at the soil level; avoid splashing water on delicate petals.",
       "soilAndFertilizer": "Light, sandy, well-aerated potting soil mixed with compost.",
       "proTip": "Regular deadheading doubles the flower count throughout the cool season."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-plumeria-frangipani",
@@ -309,7 +315,8 @@ export const PRODUCTS: Product[] =
       "watering": "Very drought tolerant. Water only when soil is thoroughly dry.",
       "soilAndFertilizer": "Chunky, gritty cactus-style mix with bone meal.",
       "proTip": "Do not panic when leaves shed in winter; it re-emerges with vigorous blooms in March."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-chrysanthemum-shevanti",
@@ -341,7 +348,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water evenly keeping soil slightly damp but never soggy.",
       "soilAndFertilizer": "Rich loam with vermicompost and mustard cake liquid.",
       "proTip": "Pinch early bud shoots in late summer to create a dense cushion with 50+ flowers."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-ixora-coccinea",
@@ -373,7 +381,8 @@ export const PRODUCTS: Product[] =
       "watering": "Maintain consistent moisture; water when top inch dries.",
       "soilAndFertilizer": "Prefers slightly acidic soil; feed with iron chelate and organic compost.",
       "proTip": "Mulch the root zone with coco chips to retain humidity during hot weather."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-allamanda-cathartica",
@@ -405,7 +414,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water abundantly during peak summer; reduce during monsoon dampness.",
       "soilAndFertilizer": "Nutrient-rich potting loam with organic vermicompost.",
       "proTip": "Tie growing stems loosely to railings or trellises to create a living floral screen."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-madhumalti-creeper",
@@ -437,7 +447,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly every other day; needs good drainage.",
       "soilAndFertilizer": "Rich garden soil blended with aged cow dung manure and bone meal.",
       "proTip": "Train on balcony grilles for a sensational privacy screen and evening aroma."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-periwinkle-sadabahar",
@@ -469,7 +480,8 @@ export const PRODUCTS: Product[] =
       "watering": "Let soil dry out between waterings. Highly drought resistant.",
       "soilAndFertilizer": "Average garden soil; does not require heavy fertilizer.",
       "proTip": "The ultimate beginner plant for dry sun-facing Mumbai apartment windows."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-gardenia-gandharaj",
@@ -501,7 +513,8 @@ export const PRODUCTS: Product[] =
       "watering": "Maintain even moisture with soft or rested water; never let dry out completely.",
       "soilAndFertilizer": "Acidic potting mix (pH 5.0-6.0) enriched with Epsom salts and iron chelate.",
       "proTip": "A tablespoon of used coffee grounds in the topsoil preserves ideal acidity."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-oleander-kaner",
@@ -533,7 +546,8 @@ export const PRODUCTS: Product[] =
       "watering": "Extremely drought-tolerant once established. Water once or twice weekly.",
       "soilAndFertilizer": "Tolerates poor, sandy, and alkaline soils with ease.",
       "proTip": "All parts of oleander are toxic to pets; place on high balustrades away from animals."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-crossandra-kanakambaram",
@@ -565,7 +579,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; avoid wetting leaves to prevent spot marks.",
       "soilAndFertilizer": "Rich well-drained loam with vermicompost.",
       "proTip": "Remove dead flower spikes at the base to encourage fresh bud spikes."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-balsam-gulmehndi",
@@ -597,7 +612,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil consistently damp, especially during flowering.",
       "soilAndFertilizer": "Light organic potting soil with high compost content.",
       "proTip": "Pinch early central stems when 4 inches tall for a compact, branched bush."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-petunia-mix",
@@ -629,7 +645,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water daily in warm weather; allow surface to dry slightly between drinks.",
       "soilAndFertilizer": "Feed every 10 days with dilute seaweed extract tonic for nonstop buds.",
       "proTip": "Snip faded flowers along with the green base to prevent seed production."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-dahlia-pompom",
@@ -661,7 +678,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply when topsoil dries; avoid soaking foliage.",
       "soilAndFertilizer": "Rich, well-aerated potting loam with vermicompost and bone meal.",
       "proTip": "Disbud side shoots around the central crown bud for a gigantic exhibition bloom."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-gerbera-daisy",
@@ -693,7 +711,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water from below or at root base; keep the crown dry to avoid rot.",
       "soilAndFertilizer": "Chunky peat-perlite potting mix with sharp drainage.",
       "proTip": "Position on east-facing balconies for gentle morning rays and cool afternoon breezes."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-zinnia-elegans",
@@ -725,7 +744,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply at root base; keep leaves dry to prevent powdery mildew.",
       "soilAndFertilizer": "Standard potting soil mixed with 20% vermicompost.",
       "proTip": "Cut flowers for tabletop vases; zinnias last up to 10 days in fresh water."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-calla-lilies",
@@ -757,7 +777,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep potting soil evenly moist during flowering; reduce water when dormant.",
       "soilAndFertilizer": "Rich organic compost mixed with perlite for moisture retention without sogginess.",
       "proTip": "Wipe broad arrow leaves with a damp cloth monthly to maintain luminous green gloss."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-adenium-desert-rose",
@@ -789,7 +810,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when the caudex feels slightly yielding or soil is bone-dry.",
       "soilAndFertilizer": "Coarse gritty mix: 50% gravel/pumice, 25% river sand, 25% compost.",
       "proTip": "Lift the plant 1 inch higher during repotting every two years to reveal more sculpted caudex."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-euphorbia-milii",
@@ -821,7 +843,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly once a week; can easily withstand 2 weeks without water.",
       "soilAndFertilizer": "Gritty, fast-draining cactus and succulent mix.",
       "proTip": "Virtually immune to Mumbai pests and salt breezes; ideal for coastal apartments."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-arabian-jasmine",
@@ -853,7 +876,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; keep soil moist during flowering peaks.",
       "soilAndFertilizer": "Organic vermicompost and neem cake powder once every 3 weeks.",
       "proTip": "Harvest unopened buds in early evening; they will open indoors releasing rich aroma."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-anthurium-red",
@@ -885,7 +909,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 50% of potting mix to dry before watering thoroughly.",
       "soilAndFertilizer": "Coarse epiphytic blend: pine bark, perlite, cocopeat, and vermicompost.",
       "proTip": "Mist surrounding air during dry seasons to mimic rainforest humidity."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-tecoma-yellow-bells",
@@ -917,7 +942,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water 2-3 times per week; drought hardy once established.",
       "soilAndFertilizer": "Normal garden loam with organic compost.",
       "proTip": "Trim back branches in late winter to stimulate dense spring flowering."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-bleeding-heart-vine",
@@ -949,7 +975,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist, never soggy. Reduce in winter.",
       "soilAndFertilizer": "Rich loam with peat and vermicompost.",
       "proTip": "Support on balcony railings to create a cascading curtain of flowers."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-night-blooming-jasmine",
@@ -981,7 +1008,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water whenever the top layer of soil dries out.",
       "soilAndFertilizer": "Feed with organic compost every month during growing season.",
       "proTip": "Prune after heavy blooming cycles to keep the shrub compact and neat."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-hybrid-tea-rose-velvet",
@@ -1013,7 +1041,8 @@ export const PRODUCTS: Product[] =
       "watering": "Deep soaking at root base; avoid splashing leaves.",
       "soilAndFertilizer": "Rich rose mix with bone meal, neem cake, and cow manure.",
       "proTip": "Prune in October for magnificent Diwali and winter flower flushes."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-miniature-button-rose",
@@ -1045,7 +1074,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch feels dry.",
       "soilAndFertilizer": "Light potting soil mixed with vermicompost.",
       "proTip": "Deadhead spent mini roses to encourage uninterrupted bud formation."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-kashmiri-fragrant-rose",
@@ -1077,7 +1107,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply early in the morning.",
       "soilAndFertilizer": "Aged cow manure and mustard cake liquid fertilizer.",
       "proTip": "Gently dry petals in shade to make fragrant tea blends or bath infusions."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-dwarf-ixora-coral",
@@ -1109,7 +1140,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when surface soil is dry.",
       "soilAndFertilizer": "Acidic potting mix with vermicompost.",
       "proTip": "Trim lightly after blooming to maintain a perfectly spherical ball shape."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-red-canna-lily",
@@ -1141,7 +1173,8 @@ export const PRODUCTS: Product[] =
       "watering": "Enjoys plenty of water during warm growth months.",
       "soilAndFertilizer": "Rich organic garden soil with compost.",
       "proTip": "Divide rhizomes every two years to propagate new vigorous plants."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-yellow-allamanda-bush",
@@ -1173,7 +1206,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water 2-3 times a week.",
       "soilAndFertilizer": "Rich garden soil with vermicompost.",
       "proTip": "Pinch stem tips in spring to maintain a dense 2-foot bushy dome."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-purple-portulaca",
@@ -1205,7 +1239,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water sparingly; drought-tolerant succulent leaves store water.",
       "soilAndFertilizer": "Sandy, gritty soil mix.",
       "proTip": "Propagates instantly by simply snipping a stem and pressing it into moist sand."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-monstera-deliciosa",
@@ -1237,7 +1272,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 2 inches of soil to dry between waterings.",
       "soilAndFertilizer": "Chunky aroid mix: coco chips, perlite, vermicompost, and charcoal.",
       "proTip": "Direct aerial roots into the soil or train them onto a moist coco pole."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-peace-lily",
@@ -1270,7 +1306,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when leaves begin to gently droop; perks back up within hours.",
       "soilAndFertilizer": "Rich, moisture-retentive potting mix with cocopeat and perlite.",
       "proTip": "Use filtered or rested tap water to avoid brown crispy leaf tips."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-golden-money-plant",
@@ -1303,7 +1340,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; highly forgiving if forgotten.",
       "soilAndFertilizer": "Standard aerated potting mix or plain fresh water changed weekly.",
       "proTip": "According to Vastu, placing this plant in the Southeast corner invites wealth."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-zz-plant",
@@ -1336,7 +1374,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only once every 2 to 3 weeks. Less is more.",
       "soilAndFertilizer": "Fast-draining cactus and perlite potting mix.",
       "proTip": "Never let water stand in the saucer; rhizomes can rot with overwatering."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-snake-plant-laurentii",
@@ -1369,7 +1408,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water once every 10 to 14 days; allow soil to dry completely.",
       "soilAndFertilizer": "Gritty, aerated potting soil with pumice and sand.",
       "proTip": "Ideal companion on bedroom bedside tables to promote restorative sleep."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-sansevieria-moonshine",
@@ -1402,7 +1442,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water once every 2 weeks in summer, once a month in monsoon.",
       "soilAndFertilizer": "Chunky gritty cactus mix with perlite.",
       "proTip": "Bright indirect light prevents new leaves from reverting to dark green."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-birds-of-paradise",
@@ -1434,7 +1475,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil lightly moist; water deeply when top 2 inches dry.",
       "soilAndFertilizer": "Rich, organic, well-draining soil with vermicompost.",
       "proTip": "Natural leaf splits are evolutionary adaptations to allow tropical breezes through."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-fiddle-leaf-fig",
@@ -1465,7 +1507,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly only when top 2 to 3 inches are dry.",
       "soilAndFertilizer": "Chunky bark, peat, and perlite mix with good drainage.",
       "proTip": "Gently wipe leaves with a microfiber cloth to maintain breathability."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-rubber-plant-burgundy",
@@ -1497,7 +1540,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 2 inches of potting mix to dry out before re-watering.",
       "soilAndFertilizer": "Rich, well-aerated potting mix containing 20% perlite.",
       "proTip": "Rotate the pot a quarter turn each week for balanced, symmetrical growth."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-calathea-orbifolia",
@@ -1529,7 +1573,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep potting soil evenly moist; use rested or filtered water.",
       "soilAndFertilizer": "Rich peat, perlite, and worm castings mix.",
       "proTip": "100% pet-safe and non-toxic for cats and dogs."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-dracaena-marginata",
@@ -1561,7 +1606,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when top half of soil is completely dry.",
       "soilAndFertilizer": "Well-drained soil mix with coarse sand.",
       "proTip": "Very forgiving if neglected during vacations; low water requirements."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-song-of-india",
@@ -1593,7 +1639,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 1-2 inches to dry before watering thoroughly.",
       "soilAndFertilizer": "Standard tropical houseplant mix.",
       "proTip": "Trim top shoots to promote branching and bushier foliage clusters."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-areca-palm",
@@ -1625,7 +1672,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil moist but never standing in water.",
       "soilAndFertilizer": "Rich loam with vermicompost and slow-release nitrogen.",
       "proTip": "100% non-toxic and pet-safe for curious cats and dogs."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-spider-plant",
@@ -1658,7 +1706,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; tuberous roots store moisture.",
       "soilAndFertilizer": "Standard potting soil with perlite.",
       "proTip": "Snip baby plantlets with miniature roots and plant into new pots."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-boston-fern",
@@ -1690,7 +1739,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep root zone consistently moist; never allow to dry completely.",
       "soilAndFertilizer": "Peat-rich potting soil with compost and coir mulch.",
       "proTip": "Thrives exceptionally well in humid bathrooms with natural light."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-aglaonema-red-valentine",
@@ -1723,7 +1773,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 50% of soil to dry before watering thoroughly.",
       "soilAndFertilizer": "Well-aerated tropical mix with cocopeat and perlite.",
       "proTip": "Wipe broad leaves monthly to clear dust and maintain vibrant pink tones."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-dieffenbachia-camilla",
@@ -1755,7 +1806,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches are dry; avoid soggy soil.",
       "soilAndFertilizer": "Rich aerated potting soil with perlite.",
       "proTip": "Sap contains calcium oxalate; wear gloves when pruning and keep away from pets."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-philodendron-birkin",
@@ -1788,7 +1840,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches feel dry to the touch.",
       "soilAndFertilizer": "Chunky aroid mix with orchid bark, perlite, and worm castings.",
       "proTip": "Avoid low-light corners, which can cause new leaves to revert to plain green."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-philodendron-oxycardium",
@@ -1821,7 +1874,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; easily signals thirst by slightly curling leaves.",
       "soilAndFertilizer": "Well-draining indoor potting mix.",
       "proTip": "Trim long leggy vines to stimulate dense bushy growth at the crown."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-schefflera-umbrella",
@@ -1853,7 +1907,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches are dry; avoid standing water.",
       "soilAndFertilizer": "Standard houseplant potting mix.",
       "proTip": "Prune taller branches in spring to promote a lush, bushy crown."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-calathea-triostar",
@@ -1885,7 +1940,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist with rested soft water.",
       "soilAndFertilizer": "Moisture-retentive peat-perlite blend.",
       "proTip": "100% pet-safe non-toxic botanical jewel for dog and cat lovers."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-maranta-leuconeura",
@@ -1918,7 +1974,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch feels dry; likes consistent moisture.",
       "soilAndFertilizer": "Rich composted potting soil with perlite.",
       "proTip": "Leaves move noticeably morning and evening; watch them 'pray' at sunset."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-peperomia-obtusifolia",
@@ -1951,7 +2008,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top 50% of soil to dry out between waterings.",
       "soilAndFertilizer": "Well-draining potting mix with perlite and sand.",
       "proTip": "100% pet-friendly; perfect desk plant for apartments with pets."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-cast-iron-plant",
@@ -1983,7 +2041,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when soil is mostly dry; highly drought-tolerant.",
       "soilAndFertilizer": "Standard potting mix.",
       "proTip": "Completely non-toxic to cats and dogs; virtually zero maintenance."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-english-ivy",
@@ -2016,7 +2075,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; dislikes waterlogged soggy soil.",
       "soilAndFertilizer": "Standard potting soil with perlite.",
       "proTip": "Mist leaves weekly to discourage spider mites during dry seasons."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-table-palm",
@@ -2048,7 +2108,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil slightly damp; water when surface dries out.",
       "soilAndFertilizer": "Aerated palm potting mix with cocopeat and vermicompost.",
       "proTip": "100% pet-safe; perfect dining table or desk centerpiece."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-lucky-bamboo-spiral",
@@ -2081,7 +2142,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep roots submerged in 2 inches of fresh water; refresh water weekly.",
       "soilAndFertilizer": "Add 2 drops of liquid seaweed tonic to water once a month.",
       "proTip": "Place on east or southeast desks for optimal Vastu prosperity energy."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-syngonium-pink",
@@ -2114,7 +2176,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; tolerates occasional under-watering.",
       "soilAndFertilizer": "Standard potting soil with cocopeat and vermicompost.",
       "proTip": "Pinch trailing vine tips to maintain a compact, bushy tabletop mound."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-alocasia-green",
@@ -2146,7 +2209,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly when top 2 inches dry; likes humidity.",
       "soilAndFertilizer": "Chunky tropical mix with perlite, bark, and compost.",
       "proTip": "Clean leaves with a damp cloth monthly to allow maximum light absorption."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-croton-petra",
@@ -2178,7 +2242,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top inch is dry; keep soil evenly moist in summer.",
       "soilAndFertilizer": "Rich organic garden loam with vermicompost.",
       "proTip": "Do not move frequently; sudden environmental shifts can cause leaf drop."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-china-doll-plant",
@@ -2210,7 +2275,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches are dry; avoid completely drying out.",
       "soilAndFertilizer": "Rich, well-aerated potting soil.",
       "proTip": "Prune branch tips regularly to keep the miniature tree dense and compact."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-white-anthurium",
@@ -2243,7 +2309,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow top half of soil to dry before watering.",
       "soilAndFertilizer": "Coarse aroid and orchid bark mix.",
       "proTip": "Snip older fading spathes at the base to encourage new bud emergence."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-philodendron-ceylon-gold",
@@ -2275,7 +2342,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches are dry.",
       "soilAndFertilizer": "Chunky aroid mix with bark and perlite.",
       "proTip": "Train onto a coco pole to watch leaves double in size as they climb."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-aglaonema-lipstick",
@@ -2308,7 +2376,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 50% of potting mix is dry.",
       "soilAndFertilizer": "Aerated peat-perlite potting mix.",
       "proTip": "Highly efficient at clearing benzene and formaldehyde from new home paint."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-aglaonema-silver-queen",
@@ -2341,7 +2410,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 2 inches dry.",
       "soilAndFertilizer": "Standard aerated potting mix.",
       "proTip": "Ideal plant for air-conditioned office cubicles and darker bedroom corners."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-croton-gold-dust",
@@ -2373,7 +2443,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist; avoid waterlogging.",
       "soilAndFertilizer": "Rich garden loam with compost.",
       "proTip": "More light creates denser, brighter yellow speckles."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-syngonium-white-butterfly",
@@ -2405,7 +2476,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry.",
       "soilAndFertilizer": "Standard potting mix with cocopeat.",
       "proTip": "Roots easily in a simple glass of water on your desk."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-alocasia-polly-mask",
@@ -2437,7 +2509,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 2 inches dry; likes humidity.",
       "soilAndFertilizer": "Chunky aroid mix with orchid bark and perlite.",
       "proTip": "Place on a pebble tray with water to boost local humidity in dry seasons."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-snake-plant-golden-hahnii",
@@ -2469,7 +2542,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water once every 2 weeks; avoid pouring water into the central rosette.",
       "soilAndFertilizer": "Gritty cactus and perlite potting mix.",
       "proTip": "Unbeatable low-maintenance bedside night-oxygen companion."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-lucky-bamboo-prosperity-bowl",
@@ -2501,7 +2575,8 @@ export const PRODUCTS: Product[] =
       "watering": "Maintain 1-2 inches of fresh water; replace water every 10 days.",
       "soilAndFertilizer": "Needs no soil; feeds from mineral water or 1 drop liquid fertilizer.",
       "proTip": "Keep away from cold AC vents and direct sunny windows."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-bonsai-ficus-retusa",
@@ -2532,7 +2607,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly when the topsoil feels dry; soak until water runs out feet.",
       "soilAndFertilizer": "Gritty bonsai substrate: pumice, akadama clay, and decomposed bark.",
       "proTip": "Trim back new shoots to two leaves once they produce 5-6 leaves to maintain cloud canopy."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-ficus-ginseng-bonsai",
@@ -2544,7 +2620,7 @@ export const PRODUCTS: Product[] =
     "subCategory": "Bonsai & Succulents",
     "tagline": "Stout pot-bellied root caudex topped with an umbrella of dark green foliage.",
     "description": "Famous for its thick, fat tuberous roots that resemble mandrake or ginseng tubers, crowned with glossy green ficus foliage. The most forgiving starter bonsai for beginner gardeners.",
-    "image": "/assets/images/plants/ficus-retusa-bonsai.jpg",
+    "image": "/assets/images/plants/ginseng-ficus-bonsai.jpg",
     "priceLabel": "₹850",
     "inStock": true,
     "featured": true,
@@ -2563,7 +2639,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water moderately; allow surface soil to dry out between waterings.",
       "soilAndFertilizer": "Well-aerated bonsai potting soil with coarse sand.",
       "proTip": "Mist the exposed roots twice a week to encourage dramatic aerial banyan drops."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-carmona-bonsai",
@@ -2594,7 +2671,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist; never let it become bone dry.",
       "soilAndFertilizer": "Specialized bonsai soil mix with good moisture retention.",
       "proTip": "Blooms repeatedly throughout spring and summer when given bright morning sun."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-jade-plant-crassula",
@@ -2626,7 +2704,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when the leaves feel slightly soft and soil is dry.",
       "soilAndFertilizer": "Gritty cactus mix: 50% pumice/perlite and 50% potting mix.",
       "proTip": "Place at the entrance of your home or office desk facing north to attract prosperity."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-jade-crassula-compacta",
@@ -2657,7 +2736,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply when completely dry; withstands heat effortlessly.",
       "soilAndFertilizer": "Extremely porous gritty succulent mix.",
       "proTip": "100% non-toxic and pet-safe; edible leaves have a pleasant tart citrus taste."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-haworthia-fasciata",
@@ -2689,7 +2769,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water sparingly every 2 to 3 weeks; allow soil to dry completely.",
       "soilAndFertilizer": "Gritty succulent and perlite mix.",
       "proTip": "100% safe for pets; ideal accent on work-from-home monitors and desks."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-echeveria-elegans",
@@ -2720,7 +2801,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water from below or at soil line; never leave water sitting in the rosette cup.",
       "soilAndFertilizer": "Very gritty mineral mix: pumice, perlite, and coarse sand.",
       "proTip": "Do not wipe the powdery farina; it acts as natural sunscreen for the plant."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-golden-barrel-cactus",
@@ -2751,7 +2833,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water once every 3 to 4 weeks in summer; stop during cold monsoon weeks.",
       "soilAndFertilizer": "Mineral cactus mix with zero moisture retention.",
       "proTip": "Extremely long-lived; can thrive happily for decades with minimal intervention."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-aloe-vera-barbadensis",
@@ -2783,7 +2866,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when soil is completely dry; highly drought-tolerant.",
       "soilAndFertilizer": "Sandy, gritty soil mix with excellent drainage.",
       "proTip": "Harvest outer mature leaves by cutting cleanly at the base for fresh skin gel."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-string-of-pearls",
@@ -2814,7 +2898,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when the pearls show slight dimples or puckering.",
       "soilAndFertilizer": "Very gritty cactus and perlite potting mix.",
       "proTip": "Ensure the crown receives top light to prevent the upper strands from thinning."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-mini-succulent-assortment",
@@ -2845,7 +2930,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water with a small spoon once every 10 to 14 days.",
       "soilAndFertilizer": "Mineral gritty succulent substrate.",
       "proTip": "Perfect gift for home offices, work-from-home setups, and study desks."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-kalanchoe-blossfeldiana",
@@ -2857,7 +2943,7 @@ export const PRODUCTS: Product[] =
     "subCategory": "Bonsai & Succulents",
     "tagline": "Glossy scalloped succulent foliage topped with clusters of bright fiery blooms.",
     "description": "A flowering succulent powerhouse that blooms for months. Features thick emerald leaves with ruffled margins and dense bouquets of starry flowers in coral, red, and yellow.",
-    "image": "/assets/images/plants/echeveria-elegans.jpg",
+    "image": "/assets/images/plants/kalanchoe-flaming-katy.jpg",
     "priceLabel": "₹180",
     "inStock": true,
     "featured": false,
@@ -2876,7 +2962,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when soil is dry to the touch.",
       "soilAndFertilizer": "Well-draining succulent potting mix.",
       "proTip": "Deadhead spent flower clusters to trigger a secondary flush of blooms."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-gasteria-little-warty",
@@ -2907,7 +2994,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water every 2-3 weeks; very low water demand.",
       "soilAndFertilizer": "Gritty mineral mix with pumice.",
       "proTip": "Completely non-toxic to household pets; great windowsill accent."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-euphorbia-trigona",
@@ -2938,7 +3026,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water every 2 weeks in summer; once a month in winter.",
       "soilAndFertilizer": "Fast-draining gritty cactus mix.",
       "proTip": "Contains milky white latex sap; keep away from curious pets."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-moon-cactus-ruby",
@@ -2969,7 +3058,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water sparingly once every 2 weeks.",
       "soilAndFertilizer": "Gritty cactus mix with perlite.",
       "proTip": "Instant pop of joyful neon color for work desks and study tables."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-opuntia-bunny-ears",
@@ -3000,7 +3090,8 @@ export const PRODUCTS: Product[] =
       "watering": "Allow soil to completely dry out between waterings.",
       "soilAndFertilizer": "Coarse sandy cactus mix.",
       "proTip": "Use tongs or thick cardboard when repotting to avoid glochids."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-sedum-burrito",
@@ -3031,7 +3122,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when pearls feel slightly soft; avoid overwatering.",
       "soilAndFertilizer": "Gritty cactus mix with high perlite content.",
       "proTip": "Hang in a low-traffic spot to avoid dislodging the delicate plump leaves."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-crassula-campfire",
@@ -3062,7 +3154,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when soil is bone dry.",
       "soilAndFertilizer": "Gritty cactus and perlite blend.",
       "proTip": "Cooler winter night temperatures intensify the fiery red tones."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-echeveria-black-prince",
@@ -3074,7 +3167,7 @@ export const PRODUCTS: Product[] =
     "subCategory": "Bonsai & Succulents",
     "tagline": "Rare dark gothic rosette with chocolate-black succulent petals.",
     "description": "An aristocratic, dramatic succulent featuring tight rosettes of fleshy pointed leaves that mature from bright lime green at the center to a deep, dramatic midnight black.",
-    "image": "/assets/images/plants/echeveria-elegans.jpg",
+    "image": "/assets/images/plants/echeveria-black-prince.jpg",
     "priceLabel": "₹290",
     "inStock": true,
     "featured": false,
@@ -3093,7 +3186,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when soil is dry; avoid getting water inside the rosette.",
       "soilAndFertilizer": "Gritty succulent mix with pumice.",
       "proTip": "100% pet-friendly and safe for indoor tables."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-adenium-grafted-pastel",
@@ -3124,7 +3218,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when the soil is completely dry.",
       "soilAndFertilizer": "Coarse gritty gravel mix with bone meal.",
       "proTip": "Protect from heavy continuous monsoon downpours by placing under eaves."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-ficus-microcarpa-banyan",
@@ -3155,7 +3250,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water thoroughly when topsoil feels dry.",
       "soilAndFertilizer": "Porous bonsai gritty mix.",
       "proTip": "Mist the descending aerial roots daily in summer to promote pillar thickening."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-haworthia-limifolia",
@@ -3186,7 +3282,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water every 2 weeks.",
       "soilAndFertilizer": "Gritty succulent mix.",
       "proTip": "100% pet-safe; perfect for small computer desks."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-rhipsalis-mistletoe",
@@ -3217,7 +3314,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; likes more water than desert cacti.",
       "soilAndFertilizer": "Epiphytic mix: orchid bark, cocopeat, and perlite.",
       "proTip": "Non-toxic and safe around playful cats and dogs."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-moon-cactus-yellow",
@@ -3248,7 +3346,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water once every 2 weeks.",
       "soilAndFertilizer": "Gritty cactus mix.",
       "proTip": "Wonderful splash of color that never fades."
-    }
+    },
+    "environment": "indoor"
   },
   {
     "id": "prod-crassula-portulacaria-variegata",
@@ -3279,7 +3378,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when soil is completely dry.",
       "soilAndFertilizer": "Very porous gritty mix.",
       "proTip": "Safe for pets and excellent for miniature bonsai training."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-tulsi-krishna",
@@ -3311,7 +3411,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep root zone lightly moist; do not allow to become bone dry.",
       "soilAndFertilizer": "Rich garden loam mixed with organic vermicompost and cow manure.",
       "proTip": "Regularly pinch the terminal flower spikes (manjari) to keep the plant bushy."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-tulsi-rama",
@@ -3343,7 +3444,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water daily in summer; ensure excess drains freely.",
       "soilAndFertilizer": "Organic compost-rich soil.",
       "proTip": "Place in the North or Northeast quadrant of balconies for Vastu peace."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-sweet-basil-italian",
@@ -3375,7 +3477,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; avoid wetting leaves from above.",
       "soilAndFertilizer": "Light organic potting soil with perlite and compost.",
       "proTip": "Harvest leaves from the top node down to encourage continuous bushy lateral branching."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-pudina-mint",
@@ -3407,7 +3510,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil consistently damp; mint loves moisture and humidity.",
       "soilAndFertilizer": "Moisture-retentive soil rich in vermicompost.",
       "proTip": "Snip stems freely for cooking; harvesting triggers explosive fresh growth."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-lemongrass-cymbopogon",
@@ -3439,7 +3543,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water regularly; allow drainage through bottom holes.",
       "soilAndFertilizer": "Rich garden soil with organic compost.",
       "proTip": "Cut whole outer stalks at soil level to use tender white cores for Thai curries."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-curry-leaf-tree",
@@ -3471,7 +3576,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1-2 inches are dry; avoid waterlogging.",
       "soilAndFertilizer": "Acidic, iron-rich soil; feed diluted sour buttermilk once a month.",
       "proTip": "Pinch the growing tip when 1 foot tall to stimulate multiple bushy leafy branches."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-rosemary-salvia",
@@ -3503,7 +3609,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water only when soil is thoroughly dry; highly sensitive to overwatering.",
       "soilAndFertilizer": "Gritty, well-draining cactus and sand mix.",
       "proTip": "Keep in an airy spot on sunny balconies; rosemary hates stagnant humid shade."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-ajwain-leaf-plant",
@@ -3535,7 +3642,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when dry; succulent leaves store ample moisture.",
       "soilAndFertilizer": "Standard well-draining potting soil.",
       "proTip": "Batter and deep fry fresh leaves for irresistible monsoon pakoras."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-betel-leaf-paan",
@@ -3567,7 +3675,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep root zone consistently moist but never soggy.",
       "soilAndFertilizer": "Rich organic soil with vermicompost and neem cake powder.",
       "proTip": "Train onto a moist coco moss pole to encourage larger, tender leaves."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-green-chilli-plant",
@@ -3599,7 +3708,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch is dry; reduce water slightly as chillies ripen for extra heat.",
       "soilAndFertilizer": "Rich loam with bone meal and vermicompost.",
       "proTip": "Spray neem oil solution once a month to prevent leaf curl virus."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-dwarf-meyer-lemon",
@@ -3631,7 +3741,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water deeply when top 2 inches dry out; avoid waterlogged roots.",
       "soilAndFertilizer": "Citrus potting mix enriched with Epsom salt, iron, and aged manure.",
       "proTip": "Hand-pollinate indoor flowers with a tiny soft paintbrush for heavy fruit set."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-peppermint-mentha",
@@ -3643,7 +3754,7 @@ export const PRODUCTS: Product[] =
     "subCategory": "Herbs & Edibles",
     "tagline": "High-menthol cool invigorating peppermint for hot and iced teas.",
     "description": "A potent natural hybrid mint with deep green leaves and purple-tinged stems, packing high concentrations of cooling menthol that soothes digestion and clears airways.",
-    "image": "/assets/images/plants/pudina-mint.jpg",
+    "image": "/assets/images/plants/peppermint-mentha-piperita.jpg",
     "priceLabel": "₹120",
     "inStock": true,
     "featured": false,
@@ -3663,7 +3774,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist; never allow to dry out completely.",
       "soilAndFertilizer": "Rich potting soil with compost.",
       "proTip": "Steep 5 fresh leaves in hot water with honey for an invigorating herbal infusion."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-coriander-cilantro",
@@ -3695,7 +3807,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water gently to keep soil moist without flattening delicate stems.",
       "soilAndFertilizer": "Light, fluffy potting soil with vermicompost.",
       "proTip": "Sow fresh seeds every 3 weeks for an endless continuous supply of fresh leaves."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-garlic-chives",
@@ -3727,7 +3840,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when top 1 inch dries.",
       "soilAndFertilizer": "Standard potting soil with compost.",
       "proTip": "Snip like fresh chives over omelettes, stir-fries, and parathas."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-stevia-sweetleaf",
@@ -3759,7 +3873,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil evenly moist; do not allow roots to dry out completely.",
       "soilAndFertilizer": "Rich composted potting mix.",
       "proTip": "Harvest leaves right before flowering when sweet stevioside oils peak."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-ashwagandha-plant",
@@ -3771,7 +3886,7 @@ export const PRODUCTS: Product[] =
     "subCategory": "Herbs & Edibles",
     "tagline": "Venerated Ayurvedic adaptogen for stress relief and physical stamina.",
     "description": "A revered medicinal herb in Ayurvedic traditions. Produces small bell flowers and papery husked orange berries; the roots and leaves are utilized for vitality and stress relief.",
-    "image": "/assets/images/plants/curry-leaf-tree.jpg",
+    "image": "/assets/images/plants/ashwagandha-withania-somnifera.jpg",
     "priceLabel": "₹180",
     "inStock": true,
     "featured": false,
@@ -3791,7 +3906,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water sparingly; drought-hardy once established.",
       "soilAndFertilizer": "Sandy, well-draining garden soil.",
       "proTip": "Roots mature for harvesting after 1 year of healthy outdoor growth."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-brahmi-memory-herb",
@@ -3823,7 +3939,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil very wet or submerged in shallow water; naturally aquatic.",
       "soilAndFertilizer": "Rich clay loam mixed with vermicompost.",
       "proTip": "Thrives beautifully alongside lucky bamboo or water lily basins."
-    }
+    },
+    "environment": "both"
   },
   {
     "id": "prod-culinary-thyme",
@@ -3855,7 +3972,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water when soil is dry; hates soggy roots.",
       "soilAndFertilizer": "Gritty, sandy alkaline soil.",
       "proTip": "Trim shoots frequently to prevent the center from becoming woody."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-fresh-ginger-plant",
@@ -3887,7 +4005,8 @@ export const PRODUCTS: Product[] =
       "watering": "Keep soil moist during summer growth; reduce in winter.",
       "soilAndFertilizer": "Rich, loose compost-heavy soil for rhizome expansion.",
       "proTip": "Leaves have a gentle mild ginger scent; steep them in boiling water for ginger tea."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-citronella-grass",
@@ -3919,7 +4038,8 @@ export const PRODUCTS: Product[] =
       "watering": "Water 2-3 times per week.",
       "soilAndFertilizer": "Standard garden soil with vermicompost.",
       "proTip": "Gently crush leaves between fingers to release natural mosquito-repelling oils."
-    }
+    },
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-classic-10",
@@ -3940,7 +4060,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "100% Natural Red Terracotta Earthenware",
     "dimensions": "Top Dia: 10\", Height: 9.5\", Base Dia: 6.5\"",
-    "potPairingAdvice": "Ideal for Desi Roses, Mogra, Hibiscus, and outdoor sun-loving shrubs."
+    "potPairingAdvice": "Ideal for Desi Roses, Mogra, Hibiscus, and outdoor sun-loving shrubs.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-fluted-12",
@@ -3961,7 +4082,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "High-Fired Porous Terracotta",
     "dimensions": "Top Dia: 12\", Height: 11\", Base Dia: 7.5\"",
-    "potPairingAdvice": "Perfect pairing for bougainvilleas, allamandas, and curry leaf trees."
+    "potPairingAdvice": "Perfect pairing for bougainvilleas, allamandas, and curry leaf trees.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-bonsai-dish-9",
@@ -3982,7 +4104,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Kiln-Fired Natural Clay",
     "dimensions": "Top Dia: 9\", Height: 3.5\", Base Dia: 7\"",
-    "potPairingAdvice": "Excellent for Ficus bonsai, Adenium caudex, and Haworthia clusters."
+    "potPairingAdvice": "Excellent for Ficus bonsai, Adenium caudex, and Haworthia clusters.",
+    "environment": "both"
   },
   {
     "id": "prod-terracotta-aztec-14",
@@ -4003,7 +4126,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Heavy Architectural Terracotta",
     "dimensions": "Top Dia: 14\", Height: 13.5\", Base Dia: 9\"",
-    "potPairingAdvice": "Outstanding pairing for Areca Palms, Fiddle Leaf Figs, and Plumeria Champa."
+    "potPairingAdvice": "Outstanding pairing for Areca Palms, Fiddle Leaf Figs, and Plumeria Champa.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-saucer-pot-8",
@@ -4025,7 +4149,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Porous Red Clay with Saucer",
     "dimensions": "Top Dia: 8\", Height: 7.5\", Saucer: 8.5\"",
-    "potPairingAdvice": "Pairs effortlessly with Money Plants, Jade plants, and culinary herbs."
+    "potPairingAdvice": "Pairs effortlessly with Money Plants, Jade plants, and culinary herbs.",
+    "environment": "both"
   },
   {
     "id": "prod-terracotta-bowl-etched",
@@ -4046,7 +4171,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Carved Natural Terracotta",
     "dimensions": "Top Dia: 8.5\", Height: 4.5\"",
-    "potPairingAdvice": "Wonderful for water lotus seeds, floating jasmine flowers, or zebra haworthias."
+    "potPairingAdvice": "Wonderful for water lotus seeds, floating jasmine flowers, or zebra haworthias.",
+    "environment": "indoor"
   },
   {
     "id": "prod-terracotta-strawberry-tower",
@@ -4067,7 +4193,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Heavy High-Fire Terracotta",
     "dimensions": "Height: 14\", Top Dia: 8\", Width: 11\"",
-    "potPairingAdvice": "Grow pudina, thyme, ajwain, and oregano simultaneously in vertical tiers."
+    "potPairingAdvice": "Grow pudina, thyme, ajwain, and oregano simultaneously in vertical tiers.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-hanging-bowl",
@@ -4088,7 +4215,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Porous Clay with Natural Jute Hanger",
     "dimensions": "Bowl Dia: 9\", Depth: 4.5\", Rope Drop: 28\"",
-    "potPairingAdvice": "Ideal for cascading Petunias, Portulaca moss rose, and String of Pearls."
+    "potPairingAdvice": "Ideal for cascading Petunias, Portulaca moss rose, and String of Pearls.",
+    "environment": "both"
   },
   {
     "id": "prod-terracotta-garden-tub-16",
@@ -4109,7 +4237,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Thick-Walled Reinforced Terracotta",
     "dimensions": "Top Dia: 16\", Height: 15\", Weight: 12kg",
-    "potPairingAdvice": "Specially suited for Dwarf Meyer Lemon, Rangoon Creeper, and mature Roses."
+    "potPairingAdvice": "Specially suited for Dwarf Meyer Lemon, Rangoon Creeper, and mature Roses.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-terracotta-bulb-pan",
@@ -4130,7 +4259,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Unglazed Natural Clay",
     "dimensions": "Top Dia: 11\", Height: 5\"",
-    "potPairingAdvice": "Perfect for Marigold seedlings, miniature Zinnia clumps, and Echeverias."
+    "potPairingAdvice": "Perfect for Marigold seedlings, miniature Zinnia clumps, and Echeverias.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-ceramic-sage-stoneware-8",
@@ -4152,7 +4282,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Heavy High-Fire Glazed Stoneware",
     "dimensions": "Dia: 8\", Height: 8.5\"",
-    "potPairingAdvice": "Flawless pairing with Peace Lilies, Calatheas, and Philodendron Birkin."
+    "potPairingAdvice": "Flawless pairing with Peace Lilies, Calatheas, and Philodendron Birkin.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-nordic-white-10",
@@ -4173,7 +4304,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Matte Glazed Heavy Porcelain Ceramic",
     "dimensions": "Dia: 10\", Height: 10\", Base: 9.8\"",
-    "potPairingAdvice": "Sublime companion for Monstera Deliciosa and Burgundy Rubber Tree."
+    "potPairingAdvice": "Sublime companion for Monstera Deliciosa and Burgundy Rubber Tree.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-succulent-bowl-8",
@@ -4194,7 +4326,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Hand-Dipped Reactive Glazed Stoneware",
     "dimensions": "Dia: 8.5\", Height: 3.8\"",
-    "potPairingAdvice": "Designed for Zebra Haworthia, Echeveria rosettes, and mini jade."
+    "potPairingAdvice": "Designed for Zebra Haworthia, Echeveria rosettes, and mini jade.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-cobalt-blue-12",
@@ -4215,7 +4348,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "High-Gloss Vitrified Ceramic",
     "dimensions": "Dia: 12\", Height: 11.5\"",
-    "potPairingAdvice": "Breathtaking with Allamanda yellow trumpets or Golden Money Plant."
+    "potPairingAdvice": "Breathtaking with Allamanda yellow trumpets or Golden Money Plant.",
+    "environment": "both"
   },
   {
     "id": "prod-ceramic-blush-pink-7",
@@ -4236,7 +4370,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Matte Glazed Ceramic",
     "dimensions": "Dia: 7\", Height: 6.8\"",
-    "potPairingAdvice": "Pairs like magic with Syngonium Pink Neon and Aglaonema Red Valentine."
+    "potPairingAdvice": "Pairs like magic with Syngonium Pink Neon and Aglaonema Red Valentine.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-dual-tone-9",
@@ -4257,7 +4392,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Two-Tone Stoneware Ceramic",
     "dimensions": "Dia: 9\", Height: 8.5\"",
-    "potPairingAdvice": "Complements ZZ Plant, Snake Plant, and Peperomia baby rubber."
+    "potPairingAdvice": "Complements ZZ Plant, Snake Plant, and Peperomia baby rubber.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-emerald-gloss-11",
@@ -4278,7 +4414,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Gloss Glazed Stoneware",
     "dimensions": "Dia: 11\", Height: 10.5\"",
-    "potPairingAdvice": "Magnificent with White Anthurium and Calla Lilies."
+    "potPairingAdvice": "Magnificent with White Anthurium and Calla Lilies.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-charcoal-black-10",
@@ -4299,7 +4436,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Volcanic Matte Stoneware",
     "dimensions": "Dia: 10\", Height: 9.5\"",
-    "potPairingAdvice": "Ideal match for Sansevieria Moonshine and Philodendron Ceylon Gold."
+    "potPairingAdvice": "Ideal match for Sansevieria Moonshine and Philodendron Ceylon Gold.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-warm-mustard-8",
@@ -4320,7 +4458,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Glazed Stoneware with Drainage Hole",
     "dimensions": "Dia: 8\", Height: 7.8\"",
-    "potPairingAdvice": "Pairs beautifully with dark green ZZ Plants and Heartleaf Philodendron."
+    "potPairingAdvice": "Pairs beautifully with dark green ZZ Plants and Heartleaf Philodendron.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-marbled-swirl-7",
@@ -4341,7 +4480,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Hand-Marbled Clay with Satin Glaze",
     "dimensions": "Dia: 7.2\", Height: 6.8\"",
-    "potPairingAdvice": "A stunning pedestal for Haworthia limifolia and compact jade."
+    "potPairingAdvice": "A stunning pedestal for Haworthia limifolia and compact jade.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-speckled-nordic-9",
@@ -4362,7 +4502,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Mineral-Speckled Heavy Ceramic",
     "dimensions": "Dia: 9\", Height: 8.8\"",
-    "potPairingAdvice": "Superb with Fiddle Leaf Fig and Schefflera umbrella plant."
+    "potPairingAdvice": "Superb with Fiddle Leaf Fig and Schefflera umbrella plant.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-bone-bamboo-8",
@@ -4383,7 +4524,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Matte Ceramic with Solid Bamboo Base",
     "dimensions": "Dia: 8\", Height: 7.5\", Saucer: 8.5\"",
-    "potPairingAdvice": "Pairs with Golden Hahnii Snake Plant and Lucky Bamboo spiral."
+    "potPairingAdvice": "Pairs with Golden Hahnii Snake Plant and Lucky Bamboo spiral.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-fluted-cream-10",
@@ -4404,7 +4546,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Fluted Vitrified Ceramic",
     "dimensions": "Dia: 10\", Height: 9.8\"",
-    "potPairingAdvice": "Classic pairing for Dendrobium Orchids and Areca Palm."
+    "potPairingAdvice": "Classic pairing for Dendrobium Orchids and Areca Palm.",
+    "environment": "indoor"
   },
   {
     "id": "prod-ceramic-bonsai-tray-glazed",
@@ -4425,7 +4568,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "High-Fired Glazed Stoneware with Cloud Feet",
     "dimensions": "Length: 10.5\", Width: 7.5\", Depth: 3.2\"",
-    "potPairingAdvice": "Essential container for S-curve Ficus Bonsai and Carmona microphylla."
+    "potPairingAdvice": "Essential container for S-curve Ficus Bonsai and Carmona microphylla.",
+    "environment": "both"
   },
   {
     "id": "prod-ceramic-desktop-trio",
@@ -4445,7 +4589,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Matte White Ceramic (3 pots) + Bamboo Tray",
     "dimensions": "Each Pot: 3.5\" x 3.5\", Tray: 11\" x 4\"",
-    "potPairingAdvice": "Accommodates Haworthia zebra, mini echeveria, and compact jade."
+    "potPairingAdvice": "Accommodates Haworthia zebra, mini echeveria, and compact jade.",
+    "environment": "indoor"
   },
   {
     "id": "prod-railing-pot-saddle-12",
@@ -4465,7 +4610,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "UV-Stabilized Virgin Polymer",
     "dimensions": "Length: 12\", Height: 10.5\", Railing Channel: 3\"",
-    "potPairingAdvice": "Ideal for cascading Petunias, Portulaca, Bougainvillea, and Pudina."
+    "potPairingAdvice": "Ideal for cascading Petunias, Portulaca, Bougainvillea, and Pudina.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-railing-box-heavy-16",
@@ -4486,7 +4632,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Reinforced Polymer + Powder-Coated Steel Brackets",
     "dimensions": "Length: 16\", Width: 7.5\", Depth: 7\"",
-    "potPairingAdvice": "Superb for creating dense privacy hedges of Vinca, Marigold, and Chillies."
+    "potPairingAdvice": "Superb for creating dense privacy hedges of Vinca, Marigold, and Chillies.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-self-watering-window-trough-18",
@@ -4507,7 +4654,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Double-Wall Food-Safe Polypropylene with Water Gauge",
     "dimensions": "Length: 18\", Width: 7.5\", Height: 7\", Reservoir: 2.2L",
-    "potPairingAdvice": "Perfect for kitchen herb gardens (basil, coriander, mint) and petunias."
+    "potPairingAdvice": "Perfect for kitchen herb gardens (basil, coriander, mint) and petunias.",
+    "environment": "both"
   },
   {
     "id": "prod-self-watering-cylinder-8",
@@ -4529,7 +4677,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Shatter-Resistant Polycarbonate + ABS Basket",
     "dimensions": "Dia: 8\", Height: 8\", Water Capacity: 800ml",
-    "potPairingAdvice": "Exceptional for Peace Lily, Spider Plant, and African Violets."
+    "potPairingAdvice": "Exceptional for Peace Lily, Spider Plant, and African Violets.",
+    "environment": "indoor"
   },
   {
     "id": "prod-railing-pot-terracotta-tone",
@@ -4549,7 +4698,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Textured Earthen Polymer",
     "dimensions": "Length: 14\", Width: 8\", Height: 8.5\"",
-    "potPairingAdvice": "Grow Sadabahar, French Marigolds, and aromatic Ajwain."
+    "potPairingAdvice": "Grow Sadabahar, French Marigolds, and aromatic Ajwain.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-vertical-pocket-planter",
@@ -4569,7 +4719,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Recycled Heavy-Duty Breathable Geotextile Felt",
     "dimensions": "Height: 24\", Width: 12\", 3 Pockets",
-    "potPairingAdvice": "Plant trailing Money Plants, Syngoniums, and English Ivy for full privacy."
+    "potPairingAdvice": "Plant trailing Money Plants, Syngoniums, and English Ivy for full privacy.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-railing-hanging-caddy",
@@ -4589,7 +4740,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Epoxy Rust-Proof Coated Steel Wire",
     "dimensions": "Length: 17\", Width: 8.5\", Depth: 6.5\"",
-    "potPairingAdvice": "Drop in standard 8-inch potted Indian Desi Roses or Gerbera daisies."
+    "potPairingAdvice": "Drop in standard 8-inch potted Indian Desi Roses or Gerbera daisies.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-balcony-vegetable-trough-24",
@@ -4610,7 +4762,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "High-Impact Virgin Polypropylene",
     "dimensions": "Length: 24\", Width: 11\", Depth: 10\", Volume: 25L",
-    "potPairingAdvice": "Grow juicy cherry tomatoes, green chillies, and ginger root clusters."
+    "potPairingAdvice": "Grow juicy cherry tomatoes, green chillies, and ginger root clusters.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-metal-brass-walnut-stand",
@@ -4631,7 +4784,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Spun Brass Finished Metal + Solid Teak/Walnut Wood",
     "dimensions": "Total Height: 18\", Pot Dia: 10\", Pot Depth: 9\"",
-    "potPairingAdvice": "Showcases Birds of Paradise, Fiddle Leaf Fig, and Burgundy Rubber Tree."
+    "potPairingAdvice": "Showcases Birds of Paradise, Fiddle Leaf Fig, and Burgundy Rubber Tree.",
+    "environment": "indoor"
   },
   {
     "id": "prod-metal-black-tripod-stand",
@@ -4652,7 +4806,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Rust-Proof Powder-Coated Heavy Iron",
     "dimensions": "Total Height: 20\", Pot Dia: 9\", Pot Depth: 8.5\"",
-    "potPairingAdvice": "Contrasts dramatically with Sansevieria Moonshine and Monstera."
+    "potPairingAdvice": "Contrasts dramatically with Sansevieria Moonshine and Monstera.",
+    "environment": "indoor"
   },
   {
     "id": "prod-metal-gold-pedestal-14",
@@ -4672,7 +4827,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Hammered Metal with Antique Gold Lacquer",
     "dimensions": "Dia: 14\", Height: 16\", Base Dia: 10\"",
-    "potPairingAdvice": "Magnificent container for giant Areca Palms and Split-Leaf Monstera."
+    "potPairingAdvice": "Magnificent container for giant Areca Palms and Split-Leaf Monstera.",
+    "environment": "indoor"
   },
   {
     "id": "prod-metal-wire-plant-stand",
@@ -4693,7 +4849,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Gold Plated Iron Wire Frame + Glazed Ceramic Pot",
     "dimensions": "Total Height: 10\", Pot Dia: 6.5\"",
-    "potPairingAdvice": "Ideal for Aglaonema Pink, Calathea Orbifolia, and Peperomia."
+    "potPairingAdvice": "Ideal for Aglaonema Pink, Calathea Orbifolia, and Peperomia.",
+    "environment": "indoor"
   },
   {
     "id": "prod-metal-two-tier-corner-stand",
@@ -4714,7 +4871,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Welded Heavy Tubular Steel",
     "dimensions": "Height: 28\", Lower Tier: 10\" Dia, Upper Tier: 8\" Dia",
-    "potPairingAdvice": "Place Heartleaf Philodendron on top and ZZ Plant on the lower tier."
+    "potPairingAdvice": "Place Heartleaf Philodendron on top and ZZ Plant on the lower tier.",
+    "environment": "indoor"
   },
   {
     "id": "prod-metal-three-step-ladder",
@@ -4735,7 +4893,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Powder-Coated Tubular Steel with Slat Shelves",
     "dimensions": "Length: 28\", Depth: 24\", Height: 26\", Weight Capacity: 60kg",
-    "potPairingAdvice": "Arranges 6 to 9 flowering rose, mogra, and herb pots in cascading tiers."
+    "potPairingAdvice": "Arranges 6 to 9 flowering rose, mogra, and herb pots in cascading tiers.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-metal-rolling-plant-caddy-12",
@@ -4757,7 +4916,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Coated Cast Iron Frame + Ball-Bearing Caster Wheels",
     "dimensions": "Dia: 12\", Height: 3\", Load Capacity: 75kg",
-    "potPairingAdvice": "Essential base for heavy Areca Palms, Fiddle Leaf Figs, and large clay tubs."
+    "potPairingAdvice": "Essential base for heavy Areca Palms, Fiddle Leaf Figs, and large clay tubs.",
+    "environment": "both"
   },
   {
     "id": "prod-soil-krishav-signature-5kg",
@@ -4778,7 +4938,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "5kg UV-Sealed Eco Bag",
-    "potPairingAdvice": "Universal potting mix suitable for Monsteras, Peace Lilies, Pothos, and Foliage."
+    "potPairingAdvice": "Universal potting mix suitable for Monsteras, Peace Lilies, Pothos, and Foliage.",
+    "environment": "both"
   },
   {
     "id": "prod-soil-balcony-flower-bloom-10kg",
@@ -4798,7 +4959,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "10kg Heavy Duty Bag",
-    "potPairingAdvice": "Engineered for Desi Roses, Mogra, Hibiscus, Bougainvillea, and Ixora."
+    "potPairingAdvice": "Engineered for Desi Roses, Mogra, Hibiscus, Bougainvillea, and Ixora.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-soil-chunky-aroid-5l",
@@ -4818,7 +4980,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "5 Liters Resealable Pouch",
-    "potPairingAdvice": "Crucial for Anthuriums, Monsteras, Philodendrons, Alocasias, and Orchids."
+    "potPairingAdvice": "Crucial for Anthuriums, Monsteras, Philodendrons, Alocasias, and Orchids.",
+    "environment": "indoor"
   },
   {
     "id": "prod-soil-gritty-bonsai-succulent-3kg",
@@ -4838,7 +5001,8 @@ export const PRODUCTS: Product[] =
       "desk-tabletop"
     ],
     "packageSize": "3kg Box",
-    "potPairingAdvice": "Must-have for Ficus Bonsai, Carmona, Jade, Echeveria, and Adeniums."
+    "potPairingAdvice": "Must-have for Ficus Bonsai, Carmona, Jade, Echeveria, and Adeniums.",
+    "environment": "both"
   },
   {
     "id": "prod-soil-acidic-blend-5kg",
@@ -4858,7 +5022,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "5kg Pack",
-    "potPairingAdvice": "Cures chlorosis and yellowing in Gardenia Gandharaj, Roses, and Ixora."
+    "potPairingAdvice": "Cures chlorosis and yellowing in Gardenia Gandharaj, Roses, and Ixora.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-soil-seed-germination-3kg",
@@ -4878,7 +5043,8 @@ export const PRODUCTS: Product[] =
       "desk-tabletop"
     ],
     "packageSize": "3kg Bag",
-    "potPairingAdvice": "Essential for germinating tomato, chilli, marigold, and basil seeds."
+    "potPairingAdvice": "Essential for germinating tomato, chilli, marigold, and basil seeds.",
+    "environment": "both"
   },
   {
     "id": "prod-soil-terrace-veggie-loam-10kg",
@@ -4898,7 +5064,8 @@ export const PRODUCTS: Product[] =
       "balcony"
     ],
     "packageSize": "10kg Bag",
-    "potPairingAdvice": "Ideal for 24-inch balcony troughs, grow bags, and vegetable tubs."
+    "potPairingAdvice": "Ideal for 24-inch balcony troughs, grow bags, and vegetable tubs.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-soil-epiphyte-fern-bark-5l",
@@ -4918,7 +5085,8 @@ export const PRODUCTS: Product[] =
       "balcony"
     ],
     "packageSize": "5 Liters Pack",
-    "potPairingAdvice": "Designed for Boston Ferns, Staghorn Ferns, and Dendrobium Orchids."
+    "potPairingAdvice": "Designed for Boston Ferns, Staghorn Ferns, and Dendrobium Orchids.",
+    "environment": "both"
   },
   {
     "id": "prod-soil-urban-red-compost-10kg",
@@ -4938,7 +5106,8 @@ export const PRODUCTS: Product[] =
       "balcony"
     ],
     "packageSize": "10kg Eco Bag",
-    "potPairingAdvice": "Traditional potting medium for Tulsi, Kadi Patta, and Fruit Trees."
+    "potPairingAdvice": "Traditional potting medium for Tulsi, Kadi Patta, and Fruit Trees.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-soil-indoor-low-odor-5kg",
@@ -4958,7 +5127,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "5kg Clean Pouch",
-    "potPairingAdvice": "Guarantees zero fungus gnats for indoor ZZ plants, Snake plants, and Pothos."
+    "potPairingAdvice": "Guarantees zero fungus gnats for indoor ZZ plants, Snake plants, and Pothos.",
+    "environment": "indoor"
   },
   {
     "id": "prod-mat-cocopeat-5kg-block",
@@ -4978,7 +5148,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "5kg Compressed Brick (Expands 70 Liters)",
-    "potPairingAdvice": "Mix with garden soil and vermicompost in equal 1:1:1 ratios for light containers."
+    "potPairingAdvice": "Mix with garden soil and vermicompost in equal 1:1:1 ratios for light containers.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-mat-perlite-5l",
@@ -4998,7 +5169,8 @@ export const PRODUCTS: Product[] =
       "balcony"
     ],
     "packageSize": "5 Liters Lightweight Bag",
-    "potPairingAdvice": "Add 20% to any potting mix to instantly prevent waterlogging and root rot."
+    "potPairingAdvice": "Add 20% to any potting mix to instantly prevent waterlogging and root rot.",
+    "environment": "both"
   },
   {
     "id": "prod-mat-leca-clay-pebbles-5l",
@@ -5018,7 +5190,8 @@ export const PRODUCTS: Product[] =
       "desk-tabletop"
     ],
     "packageSize": "5 Liters Pack (8mm-16mm balls)",
-    "potPairingAdvice": "Place a 1-inch layer at the bottom of every planter before adding soil."
+    "potPairingAdvice": "Place a 1-inch layer at the bottom of every planter before adding soil.",
+    "environment": "indoor"
   },
   {
     "id": "prod-mat-coir-husk-chips-5l",
@@ -5038,7 +5211,8 @@ export const PRODUCTS: Product[] =
       "living-room"
     ],
     "packageSize": "5 Liters Bag",
-    "potPairingAdvice": "Top mulch for pots to reduce summer watering frequency by 50%."
+    "potPairingAdvice": "Top mulch for pots to reduce summer watering frequency by 50%.",
+    "environment": "both"
   },
   {
     "id": "prod-mat-sphagnum-moss-100g",
@@ -5058,7 +5232,8 @@ export const PRODUCTS: Product[] =
       "balcony"
     ],
     "packageSize": "100g Compressed Block (Expands 5L)",
-    "potPairingAdvice": "Pack around climbing poles or use for rooting rare monstera cuttings."
+    "potPairingAdvice": "Pack around climbing poles or use for rooting rare monstera cuttings.",
+    "environment": "both"
   },
   {
     "id": "prod-mat-vermiculite-5l",
@@ -5078,7 +5253,8 @@ export const PRODUCTS: Product[] =
       "living-room"
     ],
     "packageSize": "5 Liters Bag",
-    "potPairingAdvice": "Mix with cocopeat for seed trays, Calatheas, and moisture-loving ferns."
+    "potPairingAdvice": "Mix with cocopeat for seed trays, Calatheas, and moisture-loving ferns.",
+    "environment": "both"
   },
   {
     "id": "prod-mat-charcoal-chips-3l",
@@ -5098,7 +5274,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "3 Liters Pouch",
-    "potPairingAdvice": "Crucial ingredient for closed glass terrariums and aroid potting mixes."
+    "potPairingAdvice": "Crucial ingredient for closed glass terrariums and aroid potting mixes.",
+    "environment": "indoor"
   },
   {
     "id": "prod-mat-coarse-sand-5kg",
@@ -5118,7 +5295,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "5kg Bag",
-    "potPairingAdvice": "Mix with red soil for desert roses, cacti, and flowering bougainvilleas."
+    "potPairingAdvice": "Mix with red soil for desert roses, cacti, and flowering bougainvilleas.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-mat-volcanic-pumice-3l",
@@ -5138,7 +5316,8 @@ export const PRODUCTS: Product[] =
       "living-room"
     ],
     "packageSize": "3 Liters Pack (3mm-6mm)",
-    "potPairingAdvice": "The gold standard substrate amendment for master Bonsai and rare Haworthias."
+    "potPairingAdvice": "The gold standard substrate amendment for master Bonsai and rare Haworthias.",
+    "environment": "both"
   },
   {
     "id": "prod-mat-activated-carbon-1kg",
@@ -5158,7 +5337,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "1kg Resealable Bag",
-    "potPairingAdvice": "Add a tablespoon to self-watering reservoirs and glass water propagation vases."
+    "potPairingAdvice": "Add a tablespoon to self-watering reservoirs and glass water propagation vases.",
+    "environment": "indoor"
   },
   {
     "id": "prod-fert-vermicompost-5kg",
@@ -5179,7 +5359,8 @@ export const PRODUCTS: Product[] =
       "living-room"
     ],
     "packageSize": "5kg Moisture-Proof Bag",
-    "potPairingAdvice": "Top dress 2 tablespoons around every plant once a month for vibrant new foliage."
+    "potPairingAdvice": "Top dress 2 tablespoons around every plant once a month for vibrant new foliage.",
+    "environment": "both"
   },
   {
     "id": "prod-fert-cow-manure-5kg",
@@ -5199,7 +5380,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "5kg Heavy Bag",
-    "potPairingAdvice": "Invaluable for heavy-feeding flowering roses, bougainvillea, and fruit trees."
+    "potPairingAdvice": "Invaluable for heavy-feeding flowering roses, bougainvillea, and fruit trees.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-fert-neem-oil-concentrate-250ml",
@@ -5220,7 +5402,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "250ml Bottle (Makes 50 Liters Spray)",
-    "potPairingAdvice": "Dilute 5ml neem oil + 2 drops mild dish soap per liter of water; spray every 15 days."
+    "potPairingAdvice": "Dilute 5ml neem oil + 2 drops mild dish soap per liter of water; spray every 15 days.",
+    "environment": "both"
   },
   {
     "id": "prod-fert-neem-cake-powder-2kg",
@@ -5240,7 +5423,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "2kg Pack",
-    "potPairingAdvice": "Mix 50g into every potting mix when repotting roses, hibiscuses, and adeniums."
+    "potPairingAdvice": "Mix 50g into every potting mix when repotting roses, hibiscuses, and adeniums.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-fert-bone-meal-1kg",
@@ -5260,7 +5444,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "1kg Pouch",
-    "potPairingAdvice": "Work 1 tablespoon into root zone soil of flowering roses, plumerias, and ixoras."
+    "potPairingAdvice": "Work 1 tablespoon into root zone soil of flowering roses, plumerias, and ixoras.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-fert-seaweed-tonic-500ml",
@@ -5281,7 +5466,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "500ml Concentrated Bottle",
-    "potPairingAdvice": "Dilute 3ml in 1 liter water and spray foliage every 10 days for lush deep greening."
+    "potPairingAdvice": "Dilute 3ml in 1 liter water and spray foliage every 10 days for lush deep greening.",
+    "environment": "both"
   },
   {
     "id": "prod-fert-epsom-salt-1kg",
@@ -5301,7 +5487,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "1kg Crystal Pouch",
-    "potPairingAdvice": "Dissolve 1 teaspoon in 1 liter water; spray roses, monsteras, and citrus trees."
+    "potPairingAdvice": "Dissolve 1 teaspoon in 1 liter water; spray roses, monsteras, and citrus trees.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-fert-mustard-cake-2kg",
@@ -5321,7 +5508,8 @@ export const PRODUCTS: Product[] =
       "terrace-outdoor"
     ],
     "packageSize": "2kg Pack",
-    "potPairingAdvice": "Unbeatable for giant Chrysanthemums (Shevanti), Dahlias, and Petunias."
+    "potPairingAdvice": "Unbeatable for giant Chrysanthemums (Shevanti), Dahlias, and Petunias.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-fert-trichoderma-viride-250g",
@@ -5341,7 +5529,8 @@ export const PRODUCTS: Product[] =
       "living-room"
     ],
     "packageSize": "250g Soluble Powder",
-    "potPairingAdvice": "Dust on bare roots during repotting or mix into monsoon potting mixes."
+    "potPairingAdvice": "Dust on bare roots during repotting or mix into monsoon potting mixes.",
+    "environment": "both"
   },
   {
     "id": "prod-fert-bio-enzyme-spray-500ml",
@@ -5361,7 +5550,8 @@ export const PRODUCTS: Product[] =
       "bedroom"
     ],
     "packageSize": "500ml Ready-to-Spray Mist Bottle",
-    "potPairingAdvice": "Spray directly onto Monstera, Fiddle Leaf Fig, and Rubber Tree leaves."
+    "potPairingAdvice": "Spray directly onto Monstera, Fiddle Leaf Fig, and Rubber Tree leaves.",
+    "environment": "indoor"
   },
   {
     "id": "prod-tool-bypass-pruner",
@@ -5382,7 +5572,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "SK5 High Carbon Steel Blade + Ergonomic Alloy Handles",
     "dimensions": "Total Length: 8.5\", Cutting Capacity: 20mm diameter",
-    "potPairingAdvice": "Essential tool for deadheading roses, shaping ficus bonsai, and harvesting herbs."
+    "potPairingAdvice": "Essential tool for deadheading roses, shaping ficus bonsai, and harvesting herbs.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-trowel-depth-marks",
@@ -5403,7 +5594,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Mirror-Polished Stainless Steel + Ash Wood Grip",
     "dimensions": "Length: 13\", Blade Width: 3.2\", Depth Ruler: 4 inches",
-    "potPairingAdvice": "Ideal for scooping soil into pots and transplanting delicate vegetable seedlings."
+    "potPairingAdvice": "Ideal for scooping soil into pots and transplanting delicate vegetable seedlings.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-three-prong-cultivator",
@@ -5424,7 +5616,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Heavy Stainless Steel Prongs + Ash Hardwood Handle",
     "dimensions": "Length: 12\", Claw Spread: 3.5\"",
-    "potPairingAdvice": "Use monthly to aerate topsoil around indoor monsteras, roses, and fruit pots."
+    "potPairingAdvice": "Use monthly to aerate topsoil around indoor monsteras, roses, and fruit pots.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-serrated-weeder",
@@ -5445,7 +5638,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Hardened Carbon Steel with Leverage Neck",
     "dimensions": "Length: 12.5\", V-Tip: 0.8\"",
-    "potPairingAdvice": "Keep terrace flower boxes and outdoor planters completely weed-free."
+    "potPairingAdvice": "Keep terrace flower boxes and outdoor planters completely weed-free.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-bonsai-precision-shears",
@@ -5466,7 +5660,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Drop-Forged High Carbon Tool Steel",
     "dimensions": "Length: 7.5\", Blade: 2.2\", Loop Dia: 3.5\"",
-    "potPairingAdvice": "Indispensable tool for Ficus bonsai, Adenium pruning, and culinary herb clipping."
+    "potPairingAdvice": "Indispensable tool for Ficus bonsai, Adenium pruning, and culinary herb clipping.",
+    "environment": "both"
   },
   {
     "id": "prod-tool-hori-hori-knife",
@@ -5487,7 +5682,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Full-Tang Stainless Steel + Rosewood Handle + Protective Sheath",
     "dimensions": "Blade Length: 7\", Overall Length: 12.5\"",
-    "potPairingAdvice": "Effortlessly divides clumping Peace Lilies, Sansevierias, and Areca Palms."
+    "potPairingAdvice": "Effortlessly divides clumping Peace Lilies, Sansevierias, and Areca Palms.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-anvil-branch-lopper",
@@ -5508,7 +5704,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Teflon-Coated High Carbon Blade + Tubular Steel Handles",
     "dimensions": "Length: 18\", Cut Capacity: 35mm",
-    "potPairingAdvice": "Prune thick woody canes of Bougainvillea, Plumeria, and mature Roses."
+    "potPairingAdvice": "Prune thick woody canes of Bougainvillea, Plumeria, and mature Roses.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-claw-gardening-gloves",
@@ -5529,7 +5726,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Breathable Nylon Knit + Natural Waterproof Latex + ABS Claws",
     "dimensions": "One Size Fits Most (Universal Stretch)",
-    "potPairingAdvice": "Shields hands while handling thorny bougainvilleas, cacti, and rose bushes."
+    "potPairingAdvice": "Shields hands while handling thorny bougainvilleas, cacti, and rose bushes.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-canvas-organizer-tote",
@@ -5550,7 +5748,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Waterproof 16oz Waxed Cotton Canvas",
     "dimensions": "Length: 14\", Width: 7\", Height: 10\", 8 Exterior Pockets",
-    "potPairingAdvice": "Keeps all your balcony gardening hand tools organized in one neat place."
+    "potPairingAdvice": "Keeps all your balcony gardening hand tools organized in one neat place.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-tool-folding-pruning-saw",
@@ -5571,7 +5770,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "SK5 Steel Blade with Triple-Bevel Teeth + Rubber Grip",
     "dimensions": "Blade Length: 7\", Folded: 9\", Extended: 16\"",
-    "potPairingAdvice": "Cuts dead hardwood branches on aged plumerias, citrus, and bougainvillea."
+    "potPairingAdvice": "Cuts dead hardwood branches on aged plumerias, citrus, and bougainvillea.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-wat-vintage-brass-mister",
@@ -5593,7 +5793,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "100% Solid Polished Brass",
     "dimensions": "Height: 6\", Diameter: 3.5\", Capacity: 300ml",
-    "potPairingAdvice": "Essential for misting Ficus Bonsai, Calathea foliage, and Orchids."
+    "potPairingAdvice": "Essential for misting Ficus Bonsai, Calathea foliage, and Orchids.",
+    "environment": "indoor"
   },
   {
     "id": "prod-wat-copper-watering-can-15l",
@@ -5615,7 +5816,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Stainless Steel with High-Polish Rose Copper Coating",
     "dimensions": "Length: 14\", Height: 7\", Capacity: 1.5 Liters",
-    "potPairingAdvice": "Water dense Monsteras, African Violets, and Bonsai trays with pinpoint accuracy."
+    "potPairingAdvice": "Water dense Monsteras, African Violets, and Bonsai trays with pinpoint accuracy.",
+    "environment": "both"
   },
   {
     "id": "prod-wat-pressure-pump-sprayer-2l",
@@ -5636,7 +5838,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Reinforced HDPE Body + Solid Brass Adjustable Nozzle",
     "dimensions": "Height: 13\", Capacity: 2 Liters, Pressure: 3 Bar",
-    "potPairingAdvice": "The professional tool for spraying neem oil and seaweed foliar tonics."
+    "potPairingAdvice": "The professional tool for spraying neem oil and seaweed foliar tonics.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-wat-soil-moisture-meter",
@@ -5658,7 +5861,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Analog Gauge with Dual Copper/Aluminum Probes (Zero Batteries)",
     "dimensions": "Probe Length: 8\", Overall Length: 11\"",
-    "potPairingAdvice": "Check moisture in Monsteras, Fiddle Leaf Figs, and ZZ plants before watering."
+    "potPairingAdvice": "Check moisture in Monsteras, Fiddle Leaf Figs, and ZZ plants before watering.",
+    "environment": "both"
   },
   {
     "id": "prod-wat-flexible-expanding-hose",
@@ -5679,7 +5883,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Multi-Layer Natural Latex Core + 3750D Fabric + Brass Connectors",
     "dimensions": "Expanded Length: 50ft (15m), Collapsed: 17ft (5m)",
-    "potPairingAdvice": "Waters entire balcony plant collections and washes floor tiles with ease."
+    "potPairingAdvice": "Waters entire balcony plant collections and washes floor tiles with ease.",
+    "environment": "outdoor"
   },
   {
     "id": "prod-wat-terracotta-spikes-set-4",
@@ -5700,7 +5905,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "100% Porous Terracotta Clay (Set of 4 Spikes)",
     "dimensions": "Length: 7\", Opening Dia: 1.8\" (Fits standard bottles)",
-    "potPairingAdvice": "Keep indoor monsteras and balcony roses watered while away on holiday."
+    "potPairingAdvice": "Keep indoor monsteras and balcony roses watered while away on holiday.",
+    "environment": "both"
   },
   {
     "id": "prod-acc-coir-moss-pole-3ft",
@@ -5721,7 +5927,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "100% Natural Coconut Coir Fiber + Solid Treated Wood Core",
     "dimensions": "Height: 36\" (90cm) each, Stackable up to 6ft",
-    "potPairingAdvice": "Mandatory companion for Monstera Deliciosa, Money Plant, and Philodendrons."
+    "potPairingAdvice": "Mandatory companion for Monstera Deliciosa, Money Plant, and Philodendrons.",
+    "environment": "indoor"
   },
   {
     "id": "prod-acc-bendable-coir-stake-4ft",
@@ -5742,7 +5949,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Heavy Bendable Galvanized Core + Organic Coir Wrap",
     "dimensions": "Length: 4ft (120cm), Diameter: 1.2\"",
-    "potPairingAdvice": "Train Golden Pothos and Syngonium vines into living sculptural heart shapes."
+    "potPairingAdvice": "Train Golden Pothos and Syngonium vines into living sculptural heart shapes.",
+    "environment": "both"
   },
   {
     "id": "prod-acc-white-marble-pebbles-5kg",
@@ -5764,7 +5972,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "100% Natural Polished Makrana White Marble (20mm-40mm)",
     "dimensions": "5kg Pack (Covers 3 large pots)",
-    "potPairingAdvice": "Top dress around Lucky Bamboo bowls, Bonsai trays, and Areca Palm pots."
+    "potPairingAdvice": "Top dress around Lucky Bamboo bowls, Bonsai trays, and Areca Palm pots.",
+    "environment": "both"
   },
   {
     "id": "prod-acc-river-pebbles-5kg",
@@ -5785,7 +5994,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Natural Water-Polished River Quartzite Stones",
     "dimensions": "5kg Heavy Duty Pack (15mm-30mm stones)",
-    "potPairingAdvice": "Fill humidity trays beneath Calatheas and Peace Lilies to boost transpiration."
+    "potPairingAdvice": "Fill humidity trays beneath Calatheas and Peace Lilies to boost transpiration.",
+    "environment": "both"
   },
   {
     "id": "prod-kit-deluxe-homeowner-box",
@@ -5806,7 +6016,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Gift Boxed: 3 Live Plants + 2 Ceramic Pots + Potting Mix + Shears",
     "dimensions": "Deluxe Botanical Wooden Gift Crate (22\" x 14\" x 12\")",
-    "potPairingAdvice": "All-in-one complete apartment greenery setup with zero extra tools needed."
+    "potPairingAdvice": "All-in-one complete apartment greenery setup with zero extra tools needed.",
+    "environment": "indoor"
   },
   {
     "id": "prod-kit-vastu-prosperity-duo",
@@ -5827,7 +6038,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Two Live Plants + 2 Brass-Finish Metal Pots + Sacred Red Ribbon",
     "dimensions": "Twin Plant Gift Pack",
-    "potPairingAdvice": "Place Tulsi in the Northeast and Money Plant in the Southeast quadrant."
+    "potPairingAdvice": "Place Tulsi in the Northeast and Money Plant in the Southeast quadrant.",
+    "environment": "both"
   },
   {
     "id": "prod-kit-clean-air-bedroom-trio",
@@ -5848,7 +6060,8 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Three Live Plants + 3 Matte White Designer Pots + Care Guide",
     "dimensions": "3-Pot Bedroom Air-Purifier Suite",
-    "potPairingAdvice": "Arrange on bedside tables and bedroom dresser for restorative sleep."
+    "potPairingAdvice": "Arrange on bedside tables and bedroom dresser for restorative sleep.",
+    "environment": "indoor"
   },
   {
     "id": "prod-kit-desktop-zen-bonsai-hamper",
@@ -5869,7 +6082,8192 @@ export const PRODUCTS: Product[] =
     ],
     "material": "Live Ficus Bonsai + Ceramic Cloud Tray + Japanese Shears + Brass Mister",
     "dimensions": "Premium Presentation Wood Gift Hamper",
-    "potPairingAdvice": "Commanding zen masterpiece for executive study desks and modern credenzas."
+    "potPairingAdvice": "Commanding zen masterpiece for executive study desks and modern credenzas.",
+    "environment": "indoor"
+  },
+  {
+    "id": "prod-grafted-alphonso-mango",
+    "slug": "grafted-alphonso-mango",
+    "sku": "KN-IND-215",
+    "name": "Grafted Alphonso Mango",
+    "botanicalName": "Mangifera indica 'Alphonso'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "The King of Mangoes, grafted for compact terrace containers",
+    "description": "Grafted Alphonso Mango brings Ratnagiri's prized, saffron-fleshed, aromatic fruit to sunny Indian terraces. Grafted saplings stay manageable in large containers and begin fruiting in 2 to 3 years with proper pruning.",
+    "image": "/assets/images/plants/grafted-alphonso-mango.jpg",
+    "priceLabel": "₹699",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 20 to 24-inch heavy-duty HDPE grow bag or terracotta drum with wide drainage holes.",
+    "careGuide": {
+      "sunlight": "Needs 6 to 8 hours of direct, unfiltered terrace sunlight daily for flowering and sweet fruit set.",
+      "watering": "Water deeply when the top 2 inches of soil dry out; reduce watering before winter flowering to trigger blooms.",
+      "soilAndFertilizer": "Use 40% garden soil, 30% vermicompost, 20% cocopeat, and 10% neem khali. Feed bone meal and potash pre-bloom.",
+      "proTip": "Pinch off panicles in the first year so the young grafted tree builds a strong woody canopy before bearing fruit."
+    }
+  },
+  {
+    "id": "prod-kesar-mango-dwarf",
+    "slug": "kesar-mango-dwarf",
+    "sku": "KN-IND-216",
+    "name": "Kesar Mango Dwarf",
+    "botanicalName": "Mangifera indica 'Kesar'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Saffron-sweet Gujarat mango adapted for pots",
+    "description": "Famous for its vibrant orange pulp and honeyed aroma, the grafted Kesar Mango adapts remarkably well to large terrace planters across India's warm climates.",
+    "image": "/assets/images/plants/kesar-mango-dwarf.jpg",
+    "priceLabel": "₹649",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Pair with an 18 to 24-inch UV-stabilized grow bag or stone planter for root stability against terrace winds.",
+    "careGuide": {
+      "sunlight": "Thrives in full scorching sun for 6+ hours daily.",
+      "watering": "Water thoroughly 2 to 3 times a week; avoid waterlogging during monsoon.",
+      "soilAndFertilizer": "Well-draining loamy mix enriched with cow dung manure and seaweed extract every 45 days.",
+      "proTip": "Prune central leader shoots after harvest to keep the tree compact at 5 to 6 feet."
+    }
+  },
+  {
+    "id": "prod-amrapali-dwarf-mango",
+    "slug": "amrapali-dwarf-mango",
+    "sku": "KN-IND-217",
+    "name": "Amrapali Dwarf Mango",
+    "botanicalName": "Mangifera indica 'Amrapali'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Ultra-dwarf regular-bearing mango ideal for terrace pots",
+    "description": "Developed by IARI New Delhi, Amrapali is naturally dwarf and bears sweet, deep-orange mangoes every single year without alternate-bearing gaps.",
+    "image": "/assets/images/plants/amrapali-dwarf-mango.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18-inch ceramic or heavy HDPE grow bag suits its compact root ball.",
+    "careGuide": {
+      "sunlight": "Requires 6 to 8 hours of direct sunlight daily.",
+      "watering": "Moderate watering; let the top layer dry between sessions.",
+      "soilAndFertilizer": "Rich organic potting mix with vermicompost, mustard cake, and rock phosphate.",
+      "proTip": "Spray organic neem oil on new tender flushes to prevent mango hopper and powdery mildew."
+    }
+  },
+  {
+    "id": "prod-allahabad-safeda-guava",
+    "slug": "allahabad-safeda-guava",
+    "sku": "KN-IND-218",
+    "name": "Allahabad Safeda Guava",
+    "botanicalName": "Psidium guajava 'Allahabad Safeda'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Crisp, fragrant white-fleshed desi amrood in a pot",
+    "description": "Allahabad Safeda is India's most beloved heirloom guava, prized for its thin skin, soft seeds, and intense aroma. Grafted plants fruit heavily twice a year in terrace containers.",
+    "image": "/assets/images/plants/allahabad-safeda-guava.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Use a 16 to 20-inch terracotta pot or sturdy 18x18 inch grow bag.",
+    "careGuide": {
+      "sunlight": "Full sun (6+ hours) produces sweeter fruits with fewer pest issues.",
+      "watering": "Keep soil evenly moist during fruit development; reduce slightly in peak winter.",
+      "soilAndFertilizer": "Loamy mix with 30% compost; top-dress with wood ash or banana peel fertilizer for sweetness.",
+      "proTip": "Bag young fruits in perforated paper bags to protect them from fruit flies naturally."
+    }
+  },
+  {
+    "id": "prod-taiwan-pink-guava",
+    "slug": "taiwan-pink-guava",
+    "sku": "KN-IND-219",
+    "name": "Taiwan Pink Guava",
+    "botanicalName": "Psidium guajava 'Taiwan Pink'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "High-yielding pink-fleshed dwarf guava with early fruiting",
+    "description": "Taiwan Pink Guava is a star performer for Indian terrace gardens, producing large, crunchy, rose-pink fruits within 12 to 18 months of planting.",
+    "image": "/assets/images/plants/taiwan-pink-guava.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 16 to 18-inch heavy-duty planter with bottom pebbles for drainage.",
+    "careGuide": {
+      "sunlight": "Needs 6 to 8 hours of direct sun daily.",
+      "watering": "Water 3 to 4 times a week in summer, less in winter.",
+      "soilAndFertilizer": "Balanced potting mix with vermicompost, cocopeat, and bone meal.",
+      "proTip": "Lightly tip-prune branches after each harvest to encourage multiple new fruiting shoots."
+    }
+  },
+  {
+    "id": "prod-bhagwa-pomegranate",
+    "slug": "bhagwa-pomegranate",
+    "sku": "KN-IND-220",
+    "name": "Bhagwa Pomegranate",
+    "botanicalName": "Punica granatum 'Bhagwa'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Ruby-red sweet anar built for hot Indian terraces",
+    "description": "Bhagwa is Maharashtra's premier pomegranate cultivar, celebrated for its glossy saffron-red rind, soft seeds, and drought-hardy nature in container gardens.",
+    "image": "/assets/images/plants/bhagwa-pomegranate.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "16 to 18-inch terracotta or fiber pot that allows roots to breathe.",
+    "careGuide": {
+      "sunlight": "Loves intense full sun for 6 to 8 hours daily.",
+      "watering": "Water regularly once fruits set to prevent skin cracking; never overwater.",
+      "soilAndFertilizer": "Sandy-loam mix with compost and neem cake; add micronutrients during flowering.",
+      "proTip": "Remove root suckers from the base to channel all energy into the main fruiting stems."
+    }
+  },
+  {
+    "id": "prod-kalipatti-chikoo-sapota",
+    "slug": "kalipatti-chikoo-sapota",
+    "sku": "KN-IND-221",
+    "name": "Kalipatti Chikoo / Sapota",
+    "botanicalName": "Manilkara zapota 'Kalipatti'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Brown-sugar sweet chikoo on an evergreen dwarf tree",
+    "description": "Kalipatti is an evergreen grafted sapota variety with lush dark-green foliage and oval, honey-sweet fruits that thrive in coastal and inland Indian terraces.",
+    "image": "/assets/images/plants/kalipatti-chikoo-sapota.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Needs a deep 20 to 24-inch container or drum with sturdy drainage holes.",
+    "careGuide": {
+      "sunlight": "Full direct sun for 6+ hours daily.",
+      "watering": "Moderate watering; drought-tolerant once established in a large pot.",
+      "soilAndFertilizer": "Well-drained loamy soil with farmyard manure and bone meal twice a year.",
+      "proTip": "Chikoo fruits ripen off the tree—harvest when skin turns dull brown and scratches reveal yellow, not green."
+    }
+  },
+  {
+    "id": "prod-custard-apple-sitaphal",
+    "slug": "custard-apple-sitaphal",
+    "sku": "KN-IND-222",
+    "name": "Custard Apple / Sitaphal",
+    "botanicalName": "Annona squamosa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Creamy, aromatic Sitaphal prized in Indian home gardens",
+    "description": "Grafted Sitaphal stays compact and produces segmented, custard-like sweet fruits every autumn. Naturally pest-resistant and hardy in dry heat.",
+    "image": "/assets/images/plants/custard-apple-sitaphal.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18-inch earthen pot or HDPE grow bag with sandy, fast-draining mix.",
+    "careGuide": {
+      "sunlight": "Full sun (6 hours minimum) for healthy flowering.",
+      "watering": "Low to moderate water; tolerates dry spells well.",
+      "soilAndFertilizer": "Sandy loam with vermicompost and neem cake; avoid soggy soil.",
+      "proTip": "Hand-pollinate flowers early morning with a soft brush to dramatically increase fruit set."
+    }
+  },
+  {
+    "id": "prod-ramphal-bullock-s-heart",
+    "slug": "ramphal-bullock-s-heart",
+    "sku": "KN-IND-223",
+    "name": "Ramphal / Bullock's Heart",
+    "botanicalName": "Annona reticulata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Heritage heart-shaped tropical fruit with rose-tinted sweetness",
+    "description": "Closely related to Sitaphal, Ramphal bears smooth, reddish-brown heart-shaped fruits with creamy, mildly granular sweet pulp rich in vitamin C.",
+    "image": "/assets/images/plants/ramphal-bullock-s-heart.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "20-inch deep container or large grow bag with strong vertical support.",
+    "careGuide": {
+      "sunlight": "6 hours of direct sunlight daily.",
+      "watering": "Water when top 2 inches feel dry; mist canopy in peak summer.",
+      "soilAndFertilizer": "Rich loamy soil with compost and rock phosphate.",
+      "proTip": "Prune lightly in late winter to keep height under 7 feet on a terrace."
+    }
+  },
+  {
+    "id": "prod-indian-jamun",
+    "slug": "indian-jamun",
+    "sku": "KN-IND-224",
+    "name": "Indian Jamun",
+    "botanicalName": "Syzygium cumini",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Grafted monsoon Jamun for tangy-sweet purple berries",
+    "description": "Grafted dwarf Jamun brings India's iconic antioxidant-rich monsoon berry to your terrace without needing a massive courtyard tree.",
+    "image": "/assets/images/plants/indian-jamun.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "20 to 24-inch heavy drum or grow bag to anchor its vigorous roots.",
+    "careGuide": {
+      "sunlight": "Full direct sun all day.",
+      "watering": "Regular watering during summer; thrives naturally during monsoon.",
+      "soilAndFertilizer": "Deep loamy mix with cow dung compost twice yearly.",
+      "proTip": "Choose a grafted sapling—seed-grown Jamun takes 8+ years to fruit, whereas grafted fruits in 2 to 3 years."
+    }
+  },
+  {
+    "id": "prod-white-jamun-rose-apple",
+    "slug": "white-jamun-rose-apple",
+    "sku": "KN-IND-225",
+    "name": "White Jamun / Rose Apple",
+    "botanicalName": "Syzygium samarangense",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Crisp, bell-shaped waxy white water apples",
+    "description": "Also called Wax Jambu or Chamba, White Jamun produces clusters of crunchy, hydrating, mildly sweet bell-shaped fruits with glossy ornamental foliage.",
+    "image": "/assets/images/plants/white-jamun-rose-apple.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18-inch ceramic or fiber planter with moisture-retentive cocopeat blend.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sun; tolerates light afternoon shade in scorching summers.",
+      "watering": "Loves consistent moisture; water daily in summer.",
+      "soilAndFertilizer": "Organic-rich potting mix with vermicompost and seaweed liquid every month.",
+      "proTip": "Mulch the pot surface with dry leaves to keep roots cool and prevent fruit drop."
+    }
+  },
+  {
+    "id": "prod-poona-fig-anjeer",
+    "slug": "poona-fig-anjeer",
+    "sku": "KN-IND-226",
+    "name": "Poona Fig / Anjeer",
+    "botanicalName": "Ficus carica 'Poona'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Honeyed purplish-red figs from a classic Indian cultivar",
+    "description": "Poona Fig is one of the easiest and fastest-fruiting terrace trees in India, yielding sweet, jammy figs right from its first year in a pot.",
+    "image": "/assets/images/plants/poona-fig-anjeer.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "14 to 16-inch terracotta pot or grow bag; figs love slightly snug roots.",
+    "careGuide": {
+      "sunlight": "Needs 6+ hours of bright direct sun for sweet fruits.",
+      "watering": "Water consistently when soil dries; excess water makes figs bland.",
+      "soilAndFertilizer": "Well-draining mix with compost and a pinch of wood ash for potassium.",
+      "proTip": "Pinch the growing tip after 5–6 leaves to force side branches and more fig buds."
+    }
+  },
+  {
+    "id": "prod-red-lady-papaya",
+    "slug": "red-lady-papaya",
+    "sku": "KN-IND-227",
+    "name": "Red Lady Papaya",
+    "botanicalName": "Carica papaya 'Red Lady'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Self-pollinating dwarf papaya loaded with sweet red fruit",
+    "description": "Red Lady 786 is a hermaphrodite dwarf papaya variety, meaning a single plant fruits abundantly in a terrace container within 9 months.",
+    "image": "/assets/images/plants/red-lady-papaya.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "20 to 24-inch wide grow bag with excellent drainage to prevent stem rot.",
+    "careGuide": {
+      "sunlight": "Full sun for 6 to 8 hours daily.",
+      "watering": "Water daily in hot weather, but never let water pool around the trunk base.",
+      "soilAndFertilizer": "Very rich organic mix; heavy feeder needing compost every 20 days.",
+      "proTip": "Plant slightly raised on a soil mound inside the pot so water drains away from the collar."
+    }
+  },
+  {
+    "id": "prod-dwarf-cavendish-banana",
+    "slug": "dwarf-cavendish-banana",
+    "sku": "KN-IND-228",
+    "name": "Dwarf Cavendish Banana",
+    "botanicalName": "Musa acuminata 'Dwarf Cavendish'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Lush tropical foliage and sweet bananas in a compact drum",
+    "description": "Growing only 5 to 6 feet tall, Dwarf Cavendish brings bold resort-style leaves and real bunches of sweet bananas to sunny Indian terraces.",
+    "image": "/assets/images/plants/dwarf-cavendish-banana.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "24-inch heavy drum or half-barrel planter to support its thick pseudostem.",
+    "careGuide": {
+      "sunlight": "Full sun; shelter from high-velocity winds that tear broad leaves.",
+      "watering": "Heavy drinker—water daily during warm months.",
+      "soilAndFertilizer": "Rich, moist mix fed with potassium-rich compost and cow dung.",
+      "proTip": "Keep only 1 main stem and 1 side sucker ('pup') per pot so energy stays focused on fruiting."
+    }
+  },
+  {
+    "id": "prod-dragon-fruit-red",
+    "slug": "dragon-fruit-red",
+    "sku": "KN-IND-229",
+    "name": "Dragon Fruit Red",
+    "botanicalName": "Selenicereus costaricensis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Striking climbing cactus bearing magenta superfood fruit",
+    "description": "Red-fleshed Dragon Fruit thrives in India's heat and sunshine, producing dramatic night-blooming white flowers followed by vibrant antioxidant-rich fruits.",
+    "image": "/assets/images/plants/dragon-fruit-red.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "16 to 18-inch wide pot fitted with a sturdy central PVC or wooden trellis pole.",
+    "careGuide": {
+      "sunlight": "6 to 8 hours of direct sun daily.",
+      "watering": "Water twice a week; cactus stems store moisture and hate soggy roots.",
+      "soilAndFertilizer": "Sandy cactus mix with 30% compost, perlite, and bone meal.",
+      "proTip": "Tie stems to a 4-foot vertical post and let the top umbrella out—hanging branches flower best."
+    }
+  },
+  {
+    "id": "prod-black-mulberry-shahtoot",
+    "slug": "black-mulberry-shahtoot",
+    "sku": "KN-IND-230",
+    "name": "Black Mulberry / Shahtoot",
+    "botanicalName": "Morus nigra",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Prolific sweet-tart Shahtoot berries all year round",
+    "description": "Black Mulberry is arguably the easiest berry tree for Indian pots. It tolerates hard pruning, loves heat, and produces hundreds of juicy dark berries.",
+    "image": "/assets/images/plants/black-mulberry-shahtoot.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "16 to 18-inch grow bag or terracotta planter.",
+    "careGuide": {
+      "sunlight": "Full sun (6+ hours) for maximum berry production.",
+      "watering": "Water daily in summer; dries quickly when fruiting.",
+      "soilAndFertilizer": "Fertile loamy mix with vermicompost every 30 days.",
+      "proTip": "Defoliate or prune back tips after a harvest flush to trigger an immediate new wave of berries."
+    }
+  },
+  {
+    "id": "prod-starfruit-kamrakh",
+    "slug": "starfruit-kamrakh",
+    "sku": "KN-IND-231",
+    "name": "Starfruit / Kamrakh",
+    "botanicalName": "Averrhoa carambola",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Golden five-pointed tangy-sweet Kamrakh for pots",
+    "description": "Grafted sweet Starfruit forms a graceful, feathery-leaved small tree that bears ribbed golden fruits and delicate pink blossoms multiple times a year.",
+    "image": "/assets/images/plants/starfruit-kamrakh.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "16 to 18-inch pot with slightly acidic, well-drained soil.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sun; appreciates light afternoon shade in peak May heat.",
+      "watering": "Keep soil lightly moist; avoid complete drying out.",
+      "soilAndFertilizer": "40% garden soil, 30% cocopeat, 30% compost plus Epsom salt twice a year.",
+      "proTip": "Feed iron and micronutrients if leaves turn pale yellow between veins."
+    }
+  },
+  {
+    "id": "prod-barbados-cherry",
+    "slug": "barbados-cherry",
+    "sku": "KN-IND-232",
+    "name": "Barbados Cherry",
+    "botanicalName": "Malpighia emarginata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Vitamin-C powerhouse shrub with bright red cherries",
+    "description": "Barbados Cherry (Acerola) is a compact, evergreen tropical shrub that thrives in Indian balconies and terraces, bursting with dainty pink blooms and tangy red cherries.",
+    "image": "/assets/images/plants/barbados-cherry.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "12 to 14-inch terracotta or ceramic pot; great for bonsai-style shaping too.",
+    "careGuide": {
+      "sunlight": "Full sun for heavy flowering and fruiting.",
+      "watering": "Moderate watering when top inch dries.",
+      "soilAndFertilizer": "Well-draining compost-rich mix; feed seaweed tonic monthly.",
+      "proTip": "Pollinators love the pink flowers—plant near marigolds to boost cherry yield."
+    }
+  },
+  {
+    "id": "prod-sweet-lime-mosambi",
+    "slug": "sweet-lime-mosambi",
+    "sku": "KN-IND-233",
+    "name": "Sweet Lime / Mosambi",
+    "botanicalName": "Citrus limetta",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Refreshing juice-filled Mosambi with fragrant citrus blossoms",
+    "description": "Grafted Mosambi brings fragrant white blossoms and sweet, mild citrus fruits to your terrace. Compact and highly rewarding in large containers.",
+    "image": "/assets/images/plants/sweet-lime-mosambi.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18-inch heavy pot or HDPE grow bag with superior drainage.",
+    "careGuide": {
+      "sunlight": "6 to 8 hours of direct sun daily.",
+      "watering": "Water deeply when top 2 inches dry; avoid wet feet.",
+      "soilAndFertilizer": "Citrus mix with compost, neem khali, and bone meal every 45 days.",
+      "proTip": "Spray neem oil on young shoots to ward off citrus leaf miner."
+    }
+  },
+  {
+    "id": "prod-nagpur-orange-santra",
+    "slug": "nagpur-orange-santra",
+    "sku": "KN-IND-234",
+    "name": "Nagpur Orange / Santra",
+    "botanicalName": "Citrus reticulata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Classic sweet-tangy Indian mandarin in a terrace pot",
+    "description": "Grafted Nagpur Santra produces aromatic white flowers followed by easy-to-peel, bright orange mandarins that light up winter terraces.",
+    "image": "/assets/images/plants/nagpur-orange-santra.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18-inch terracotta or breathable fabric pot.",
+    "careGuide": {
+      "sunlight": "Full sun (6+ hours daily).",
+      "watering": "Moderate, consistent watering; never let roots sit in standing water.",
+      "soilAndFertilizer": "Loamy, slightly acidic mix with compost and citrus micronutrients.",
+      "proTip": "Thin excess baby fruits if a young branch is overloaded so remaining oranges grow sweet and plump."
+    }
+  },
+  {
+    "id": "prod-kaffir-lime",
+    "slug": "kaffir-lime",
+    "sku": "KN-IND-235",
+    "name": "Kaffir Lime",
+    "botanicalName": "Citrus hystrix",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Double-lobed aromatic leaves prized in Thai & Asian cooking",
+    "description": "Grown primarily for its intensely fragrant figure-eight leaves and zesty bumpy limes, Kaffir Lime is compact, evergreen, and ideal for balconies.",
+    "image": "/assets/images/plants/kaffir-lime.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "12 to 14-inch ceramic or terracotta planter.",
+    "careGuide": {
+      "sunlight": "4 to 6 hours of direct sun or bright sunny balcony.",
+      "watering": "Water when top 1.5 inches of soil dry out.",
+      "soilAndFertilizer": "Well-draining potting soil with vermicompost and Epsom salt.",
+      "proTip": "Harvest mature dark-green leaves—they pack the strongest citrus aroma for curries and soups."
+    }
+  },
+  {
+    "id": "prod-calamondin-miniature-orange",
+    "slug": "calamondin-miniature-orange",
+    "sku": "KN-IND-236",
+    "name": "Calamondin / Miniature Orange",
+    "botanicalName": "Citrus x microcarpa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Ornamental miniature orange tree bursting with year-round fruit",
+    "description": "Also known as China Orange or Calamansi, this dwarf citrus stays compact at 3 to 4 feet and stays covered in fragrant blooms and bright orange mini-fruits.",
+    "image": "/assets/images/plants/calamondin-miniature-orange.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "12-inch decorative terracotta or glazed ceramic pot.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sun for continuous fruiting.",
+      "watering": "Water when topsoil feels dry.",
+      "soilAndFertilizer": "Rich, airy mix with compost and slow-release organic citrus feed.",
+      "proTip": "Use the tangy juice in iced teas, marinades, or marmalade while the tree doubles as decor."
+    }
+  },
+  {
+    "id": "prod-jackfruit-dwarf-kathal",
+    "slug": "jackfruit-dwarf-kathal",
+    "sku": "KN-IND-237",
+    "name": "Jackfruit Dwarf / Kathal",
+    "botanicalName": "Artocarpus heterophyllus 'Dwarf'",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Vietnam early-fruiting dwarf Kathal for large terrace drums",
+    "description": "Grafted Vietnam Early Dwarf Jackfruit starts bearing massive, sweet golden pods right on the lower trunk within 2 to 3 years in large containers.",
+    "image": "/assets/images/plants/jackfruit-dwarf-kathal.jpg",
+    "priceLabel": "₹549",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "24-inch heavy drum or 50L grow bag with sturdy drainage.",
+    "careGuide": {
+      "sunlight": "Full sun for 6+ hours daily.",
+      "watering": "Needs regular watering in summer; mulch well.",
+      "soilAndFertilizer": "Deep, fertile mix with farmyard manure, cocopeat, and bone meal.",
+      "proTip": "Support heavy developing jackfruits in a cloth sling tied to the main trunk."
+    }
+  },
+  {
+    "id": "prod-kokum",
+    "slug": "kokum",
+    "sku": "KN-IND-238",
+    "name": "Kokum",
+    "botanicalName": "Garcinia indica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Western Ghats native bearing cooling purple-red sour berries",
+    "description": "A prized Konkan and Malabar native, Kokum offers glossy evergreen foliage with crimson new flushes and tangy fruits used for solkadhi and cooling sherbets.",
+    "image": "/assets/images/plants/kokum.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "daily",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "18-inch deep container with rich, moisture-retentive lateritic or loamy mix.",
+    "careGuide": {
+      "sunlight": "Bright sun to partial afternoon shade in dry North Indian summers.",
+      "watering": "Likes humid conditions and regular watering.",
+      "soilAndFertilizer": "Cocopeat-rich organic mix with compost and leaf mold.",
+      "proTip": "Ask for a grafted female plant so you get guaranteed fruiting without needing a separate male pollinator."
+    }
+  },
+  {
+    "id": "prod-tamarind-imli",
+    "slug": "tamarind-imli",
+    "sku": "KN-IND-239",
+    "name": "Tamarind / Imli",
+    "botanicalName": "Tamarindus indica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Grafted sweet Thai Imli with delicate, feathery foliage",
+    "description": "Grafted sweet or tangy Tamarind adapts wonderfully to container pruning, offering graceful fern-like leaves and pods used across Indian kitchens.",
+    "image": "/assets/images/plants/tamarind-imli.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "18 to 20-inch terracotta or heavy grow bag.",
+    "careGuide": {
+      "sunlight": "Full direct sunlight all day.",
+      "watering": "Drought-tolerant; water moderately once topsoil dries.",
+      "soilAndFertilizer": "Well-drained loamy soil with minimal fertilizer needs.",
+      "proTip": "Prune annual shoots to maintain a compact, wind-resistant bonsai-like terrace canopy."
+    }
+  },
+  {
+    "id": "prod-drumstick-moringa",
+    "slug": "drumstick-moringa",
+    "sku": "KN-IND-240",
+    "name": "Drumstick / Moringa",
+    "botanicalName": "Moringa oleifera",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Fast-growing PKM-1 Moringa for superfood leaves and pods",
+    "description": "Moringa is India's miracle superfood tree. Dwarf PKM-1 varieties grow rapidly in terrace pots, supplying fresh drumsticks for sambar and nutrient-dense leaves.",
+    "image": "/assets/images/plants/drumstick-moringa.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "18 to 20-inch deep grow bag with fast-draining sandy loam.",
+    "careGuide": {
+      "sunlight": "Loves intense full sun (6 to 8 hours).",
+      "watering": "Low to moderate; overwatering rots its tuberous roots.",
+      "soilAndFertilizer": "Sandy soil with 25% compost; thrives even in lean soil.",
+      "proTip": "Top the main stem at 3 feet to encourage bushy branching and easy pod harvesting."
+    }
+  },
+  {
+    "id": "prod-passion-fruit",
+    "slug": "passion-fruit",
+    "sku": "KN-IND-241",
+    "name": "Passion Fruit",
+    "botanicalName": "Passiflora edulis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Exotic purple-fruited climber with intricate blooms",
+    "description": "A vigorous, evergreen vine that drapes terrace pergolas and railings with ornate purple-and-white flowers followed by intensely aromatic passion fruits.",
+    "image": "/assets/images/plants/passion-fruit.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "16 to 18-inch pot placed beside a sturdy trellis, mesh, or railing.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sun; roots appreciate shade.",
+      "watering": "Water daily in summer to keep vines lush and fruits juicy.",
+      "soilAndFertilizer": "Rich organic mix fed with compost and potash every 30 days.",
+      "proTip": "Prune back lateral vines after fruiting season to keep growth tidy and productive."
+    }
+  },
+  {
+    "id": "prod-winter-strawberry",
+    "slug": "winter-strawberry",
+    "sku": "KN-IND-242",
+    "name": "Winter Strawberry",
+    "botanicalName": "Fragaria x ananassa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Sweet, ruby-red berries in hanging baskets and window boxes",
+    "description": "Thriving across Indian winters from October to March, Strawberry plants produce dainty white flowers and juicy red berries right on sunny balconies.",
+    "image": "/assets/images/plants/winter-strawberry.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "8 to 10-inch hanging basket or wide rectangular railing planter.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of winter sun; move to partial shade if summer heat arrives.",
+      "watering": "Keep soil evenly moist; water at the base, not over fruits.",
+      "soilAndFertilizer": "Light cocopeat-compost-perlite mix with phosphorus-rich organic feed.",
+      "proTip": "Tuck dry straw or cocopeat mulch under ripening berries so they don't touch wet soil."
+    }
+  },
+  {
+    "id": "prod-cherry-tomato",
+    "slug": "cherry-tomato",
+    "sku": "KN-IND-243",
+    "name": "Cherry Tomato",
+    "botanicalName": "Solanum lycopersicum var. cerasiforme",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Bountiful clusters of candy-sweet cherry tomatoes",
+    "description": "Hardier and more prolific than standard tomatoes in Indian containers, Cherry Tomatoes yield dozens of bite-sized red or golden fruits per plant.",
+    "image": "/assets/images/plants/cherry-tomato.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "12-inch pot or grow bag with a 4-foot bamboo stake or tomato cage.",
+    "careGuide": {
+      "sunlight": "6+ hours of direct sunlight daily.",
+      "watering": "Water consistently every morning; irregular watering causes fruit splitting.",
+      "soilAndFertilizer": "Compost-rich mix with crushed eggshells or calcium to prevent blossom-end rot.",
+      "proTip": "Gently shake flowering stems in the morning to aid pollination and double fruit set."
+    }
+  },
+  {
+    "id": "prod-brinjal-baingan",
+    "slug": "brinjal-baingan",
+    "sku": "KN-IND-244",
+    "name": "Brinjal / Baingan",
+    "botanicalName": "Solanum melongena",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Glossy purple eggplants thriving year-round on Indian terraces",
+    "description": "One of the most reliable kitchen-garden crops for Indian summers and winters, producing glossy purple brinjals for bharta and curries.",
+    "image": "/assets/images/plants/brinjal-baingan.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "12 to 14-inch grow bag or terracotta pot (one plant per pot).",
+    "careGuide": {
+      "sunlight": "Full sun for 6+ hours daily.",
+      "watering": "Daily watering in summer; keep soil moist.",
+      "soilAndFertilizer": "Heavy feeder—mix 40% vermicompost and top-dress every 20 days.",
+      "proTip": "Spray diluted neem oil weekly underneath leaves to keep whiteflies and shoot borers away."
+    }
+  },
+  {
+    "id": "prod-okra-bhindi",
+    "slug": "okra-bhindi",
+    "sku": "KN-IND-245",
+    "name": "Okra / Bhindi",
+    "botanicalName": "Abelmoschus esculentus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Heat-loving kitchen staple yielding tender green bhindi",
+    "description": "Okra adores Indian summer heat and rewards terrace gardeners with hibiscus-like yellow blooms followed by crisp, tender pods every few days.",
+    "image": "/assets/images/plants/okra-bhindi.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "12x12 inch grow bag or rectangular trough for 2 to 3 plants.",
+    "careGuide": {
+      "sunlight": "6 to 8 hours of direct sunlight.",
+      "watering": "Water daily in hot weather.",
+      "soilAndFertilizer": "Fertile potting mix with cow dung compost and neem khali.",
+      "proTip": "Harvest pods when 3 to 4 inches long—picking regularly signals the plant to produce more."
+    }
+  },
+  {
+    "id": "prod-bottle-gourd-lauki",
+    "slug": "bottle-gourd-lauki",
+    "sku": "KN-IND-246",
+    "name": "Bottle Gourd / Lauki",
+    "botanicalName": "Lagenaria siceraria",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Vigorous vertical creeper for fresh homegrown lauki",
+    "description": "Trained up a terrace trellis or nylon net, Bottle Gourd saves floor space while producing tender, sweet green gourds for soups, sabzi, and raita.",
+    "image": "/assets/images/plants/bottle-gourd-lauki.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "18x18 inch or 24-inch large HDPE grow bag with a strong overhead creeper net.",
+    "careGuide": {
+      "sunlight": "Full sun (6+ hours) for strong vine growth.",
+      "watering": "Needs generous daily watering once vines spread.",
+      "soilAndFertilizer": "Rich mix with 40% compost; feed liquid mustard cake every 15 days.",
+      "proTip": "Use 3G cutting (pinching main vine at 10–12 leaves) to boost female flowers."
+    }
+  },
+  {
+    "id": "prod-bitter-gourd-karela",
+    "slug": "bitter-gourd-karela",
+    "sku": "KN-IND-247",
+    "name": "Bitter Gourd / Karela",
+    "botanicalName": "Momordica charantia",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Nutrient-rich climbing vine for crisp organic karela",
+    "description": "Easy to train along balcony railings or terrace trellises, Bitter Gourd thrives in warm weather and produces abundant ridged green gourds.",
+    "image": "/assets/images/plants/bitter-gourd-karela.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "15 to 18-inch grow bag with a vertical trellis.",
+    "careGuide": {
+      "sunlight": "6 hours of direct sun daily.",
+      "watering": "Keep soil consistently moist.",
+      "soilAndFertilizer": "Well-drained loamy soil with vermicompost and bone meal.",
+      "proTip": "Hand-pollinate morning female flowers if bees are scarce on high-rise balconies."
+    }
+  },
+  {
+    "id": "prod-ridge-gourd-turai",
+    "slug": "ridge-gourd-turai",
+    "sku": "KN-IND-248",
+    "name": "Ridge Gourd / Turai",
+    "botanicalName": "Luffa acutangula",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Fast-climbing summer & monsoon gourd for vertical gardens",
+    "description": "Turai grows rapidly on terrace nets, opening bright yellow evening flowers and yielding tender, sweet-tasting ridged gourds.",
+    "image": "/assets/images/plants/ridge-gourd-turai.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "18-inch grow bag paired with a sturdy bamboo or net trellis.",
+    "careGuide": {
+      "sunlight": "Full direct sun.",
+      "watering": "Daily watering in summer.",
+      "soilAndFertilizer": "Compost-rich potting mix with regular liquid fertilizer.",
+      "proTip": "Harvest gourds while ridges are still soft and tender; mature gourds turn fibrous."
+    }
+  },
+  {
+    "id": "prod-pumpkin-kaddu",
+    "slug": "pumpkin-kaddu",
+    "sku": "KN-IND-249",
+    "name": "Pumpkin / Kaddu",
+    "botanicalName": "Cucurbita moschata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Compact bush-type desi kaddu for sunny terrace beds",
+    "description": "Dwarf or bush Pumpkin varieties bring hearty golden-fleshed kaddu and edible blossoms to large terrace containers without taking over the whole roof.",
+    "image": "/assets/images/plants/pumpkin-kaddu.jpg",
+    "priceLabel": "₹169",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "20 to 24-inch wide grow bag or raised terrace bed.",
+    "careGuide": {
+      "sunlight": "6 to 8 hours of full sun.",
+      "watering": "Water deeply at the root zone daily to avoid powdery mildew on leaves.",
+      "soilAndFertilizer": "Very rich organic mix with aged cow dung and potash.",
+      "proTip": "Place a flat tile or cardboard under developing pumpkins so they stay dry and clean."
+    }
+  },
+  {
+    "id": "prod-sweet-potato-vine",
+    "slug": "sweet-potato-vine",
+    "sku": "KN-IND-250",
+    "name": "Sweet Potato Vine",
+    "botanicalName": "Ipomoea batatas",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Lush trailing greens with edible tubers below",
+    "description": "Dual-purpose ornamental and edible—Sweet Potato Vine cascades over planter edges with heart-shaped leaves while forming nutritious tubers in deep pots.",
+    "image": "/assets/images/plants/sweet-potato-vine.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "14 to 16-inch deep grow bag with loose, sandy soil for tuber expansion.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of sun for tubers; tolerates partial shade for foliage.",
+      "watering": "Moderate watering; avoid soggy soil.",
+      "soilAndFertilizer": "Sandy, loose mix with cocopeat and potash-rich compost.",
+      "proTip": "Harvest tubers after 4 months when lower leaves begin yellowing."
+    }
+  },
+  {
+    "id": "prod-pineapple",
+    "slug": "pineapple",
+    "sku": "KN-IND-251",
+    "name": "Pineapple",
+    "botanicalName": "Ananas comosus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Architectural bromeliad yielding sweet homegrown pineapples",
+    "description": "Pineapple makes a bold spiky statement on sunny terraces and balconies, eventually sending up a striking central crown that matures into a fragrant fruit.",
+    "image": "/assets/images/plants/pineapple.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "12 to 14-inch heavy terracotta pot so the spiky rosette doesn't tip over.",
+    "careGuide": {
+      "sunlight": "6 hours of direct sun daily.",
+      "watering": "Water moderately into the soil and lightly into the central leaf cup.",
+      "soilAndFertilizer": "Acidic, fast-draining sandy-cocopeat mix with monthly liquid seaweed.",
+      "proTip": "After harvesting the main fruit, keep the side pups ('slips')—they fruit faster than crowns."
+    }
+  },
+  {
+    "id": "prod-grafted-avocado",
+    "slug": "grafted-avocado",
+    "sku": "KN-IND-252",
+    "name": "Grafted Avocado",
+    "botanicalName": "Persea americana",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Creamy, nutrient-dense butter fruit on a grafted sapling",
+    "description": "Grafted Avocado varieties adapted to South and West Indian climates can be grown in large terrace containers, offering lush foliage and buttery fruits.",
+    "image": "/assets/images/plants/grafted-avocado.jpg",
+    "priceLabel": "₹799",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "22 to 24-inch deep container with ultra-fast drainage to prevent root rot.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of morning sun; shield young saplings from harsh 45°C afternoon heat.",
+      "watering": "Water deeply only when top 2 to 3 inches dry out.",
+      "soilAndFertilizer": "Coarse, airy mix with perlite, cocopeat, pine bark, and compost.",
+      "proTip": "Mulch generously with dry leaves to protect shallow avocado feeder roots from heat."
+    }
+  },
+  {
+    "id": "prod-shahi-litchi",
+    "slug": "shahi-litchi",
+    "sku": "KN-IND-253",
+    "name": "Shahi Litchi",
+    "botanicalName": "Litchi chinensis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Air-layered sweet summer litchi with glossy evergreen leaves",
+    "description": "Air-layered Shahi Litchi stays compact enough for large terrace drums in North and East India, rewarding patience with juicy, rose-scented summer fruits.",
+    "image": "/assets/images/plants/shahi-litchi.jpg",
+    "priceLabel": "₹549",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "22 to 24-inch drum or grow bag with slightly acidic, moist mix.",
+    "careGuide": {
+      "sunlight": "Full sun; protect from hot dry loo winds in May.",
+      "watering": "Likes consistent moisture and higher humidity.",
+      "soilAndFertilizer": "Rich loamy mix with cocopeat, leaf mold, and vermicompost.",
+      "proTip": "Cool winter nights followed by warm spring days trigger the best litchi flowering."
+    }
+  },
+  {
+    "id": "prod-karonda-natal-plum",
+    "slug": "karonda-natal-plum",
+    "sku": "KN-IND-254",
+    "name": "Karonda / Natal Plum",
+    "botanicalName": "Carissa carandas",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Hardy desi berry bush for tangy pickles and chutneys",
+    "description": "Karonda is an ultra-hardy Indian thorny shrub with fragrant star-like white flowers and clusters of pink-to-black berries prized for pickles and jams.",
+    "image": "/assets/images/plants/karonda-natal-plum.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "14 to 16-inch terracotta pot; thrives even in tough terrace conditions.",
+    "careGuide": {
+      "sunlight": "Full scorching sun all day.",
+      "watering": "Very drought-hardy; water moderately.",
+      "soilAndFertilizer": "Ordinary garden soil with 25% compost.",
+      "proTip": "Place near terrace edges or corners where its thorny branches double as a natural privacy hedge."
+    }
+  },
+  {
+    "id": "prod-phalsa",
+    "slug": "phalsa",
+    "sku": "KN-IND-255",
+    "name": "Phalsa",
+    "botanicalName": "Grewia asiatica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Refreshing purple summer sherbet berry bush",
+    "description": "Phalsa is a classic North Indian summer fruit bush that thrives in pots, producing sweet-tart purple berries rich in cooling antioxidants.",
+    "image": "/assets/images/plants/phalsa.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "16 to 18-inch grow bag or terracotta pot.",
+    "careGuide": {
+      "sunlight": "Full direct sunlight.",
+      "watering": "Moderate; water regularly during fruiting in May–June.",
+      "soilAndFertilizer": "Loamy mix with farmyard manure once in spring.",
+      "proTip": "Prune Phalsa back hard in January—it fruits on fresh new spring shoots."
+    }
+  },
+  {
+    "id": "prod-apple-ber-indian-jujube",
+    "slug": "apple-ber-indian-jujube",
+    "sku": "KN-IND-256",
+    "name": "Apple Ber / Indian Jujube",
+    "botanicalName": "Ziziphus mauritiana",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Crisp, apple-sized sweet Ber fruiting in winter pots",
+    "description": "Grafted Thai Apple Ber is a sensation for Indian terrace gardens—drought-tolerant, fast-growing, and loaded with crunchy, apple-like sweet berries every winter.",
+    "image": "/assets/images/plants/apple-ber-indian-jujube.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "18-inch heavy pot or grow bag with stake support when fruiting.",
+    "careGuide": {
+      "sunlight": "Full sun (6 to 8 hours).",
+      "watering": "Low to moderate; reduce watering once fruits mature for crisp sweetness.",
+      "soilAndFertilizer": "Sandy-loam mix with compost and potash.",
+      "proTip": "Prune heavily in April–May after harvest to keep the bush compact and productive."
+    }
+  },
+  {
+    "id": "prod-bilimbi-tree-sorrel",
+    "slug": "bilimbi-tree-sorrel",
+    "sku": "KN-IND-257",
+    "name": "Bilimbi / Tree Sorrel",
+    "botanicalName": "Averrhoa bilimbi",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Prolific trunk-fruiting sour delicacy for coastal curries & pickles",
+    "description": "A tropical cousin of Starfruit, Bilimbi produces clusters of crisp, tangy cucumber-like fruits directly along its trunk and branches—a staple in Kerala and Goan kitchens.",
+    "image": "/assets/images/plants/bilimbi-tree-sorrel.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "18-inch container with moisture-retentive organic mix.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of sun; appreciates light shade in dry heat.",
+      "watering": "Needs regular watering; dislikes prolonged drought.",
+      "soilAndFertilizer": "Rich organic mix with compost and cow dung.",
+      "proTip": "Protect from frost in North India; thrives year-round in humid coastal cities."
+    }
+  },
+  {
+    "id": "prod-wood-apple-bael",
+    "slug": "wood-apple-bael",
+    "sku": "KN-IND-258",
+    "name": "Wood Apple / Bael",
+    "botanicalName": "Aegle marmelos",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Sacred, drought-hardy Bael tree for cooling summer sharbat",
+    "description": "Revered in Indian tradition and Ayurveda, grafted Bael bears aromatic, hard-shelled fruits prized for digestive summer Bael sharbat, alongside sacred trifoliate leaves.",
+    "image": "/assets/images/plants/wood-apple-bael.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "20-inch terracotta or cement planter.",
+    "careGuide": {
+      "sunlight": "Full scorching sun.",
+      "watering": "Very low water needs once established.",
+      "soilAndFertilizer": "Adaptable to most soils; add compost twice a year.",
+      "proTip": "Choose a grafted sweet variety for faster fruiting and larger pulp-rich fruits."
+    }
+  },
+  {
+    "id": "prod-cape-gooseberry-rasbhari",
+    "slug": "cape-gooseberry-rasbhari",
+    "sku": "KN-IND-259",
+    "name": "Cape Gooseberry / Rasbhari",
+    "botanicalName": "Physalis peruviana",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Golden tangy-sweet berries wrapped in papery husks",
+    "description": "Rasbhari is a nostalgic Indian garden favorite that grows effortlessly in terrace pots, producing lantern-like papery husks hiding bright golden berries.",
+    "image": "/assets/images/plants/cape-gooseberry-rasbhari.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "12-inch pot or grow bag with light bamboo support.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sun.",
+      "watering": "Moderate watering when topsoil dries.",
+      "soilAndFertilizer": "Well-drained loamy mix with light compost; avoid over-fertilizing.",
+      "proTip": "Harvest when the outer papery husk turns dry, tan, and papery."
+    }
+  },
+  {
+    "id": "prod-indian-gooseberry-amla",
+    "slug": "indian-gooseberry-amla",
+    "sku": "KN-IND-260",
+    "name": "Indian Gooseberry / Amla",
+    "botanicalName": "Phyllanthus emblica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Grafted Ayurvedic vitamin-C superfruit for sunny terraces",
+    "description": "Grafted Banarasi or NA-7 Amla brings feathery foliage and translucent green berries packed with vitamin C, ideal for pickles, murabba, and fresh juice.",
+    "image": "/assets/images/plants/indian-gooseberry-amla.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "20-inch drum or heavy grow bag.",
+    "careGuide": {
+      "sunlight": "Full direct sun all day.",
+      "watering": "Drought-tolerant; water moderately.",
+      "soilAndFertilizer": "Loamy mix with vermicompost and neem cake twice a year.",
+      "proTip": "Leaves naturally shed in late winter before fresh green spring growth and blooms emerge."
+    }
+  },
+  {
+    "id": "prod-palak-indian-spinach",
+    "slug": "palak-indian-spinach",
+    "sku": "KN-IND-261",
+    "name": "Palak / Indian Spinach",
+    "botanicalName": "Spinacia oleracea",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Fast-growing iron-rich leafy greens for shallow trays",
+    "description": "Palak is one of the fastest kitchen-garden harvests, ready for its first cut in just 30 days from shallow balcony troughs or terrace grow bags.",
+    "image": "/assets/images/plants/palak-indian-spinach.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Wide, 6 to 8-inch deep rectangular planter or trough.",
+    "careGuide": {
+      "sunlight": "3 to 5 hours of gentle morning sun; appreciates shade in summer.",
+      "watering": "Keep soil consistently moist for tender, non-bitter leaves.",
+      "soilAndFertilizer": "Nitrogen-rich mix with 40% vermicompost.",
+      "proTip": "Snip outer leaves 1 inch above soil—the center crown keeps regrowing for 3 to 4 harvests."
+    }
+  },
+  {
+    "id": "prod-desi-cucumber-kheera",
+    "slug": "desi-cucumber-kheera",
+    "sku": "KN-IND-262",
+    "name": "Desi Cucumber / Kheera",
+    "botanicalName": "Cucumis sativus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Crisp, cooling salad cucumbers on a vertical balcony trellis",
+    "description": "Kheera vines climb quickly on terrace nets and balcony trellises, producing crisp, hydrating green cucumbers in just 50 to 60 days.",
+    "image": "/assets/images/plants/desi-cucumber-kheera.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "14 to 16-inch pot or grow bag with a vertical climbing net.",
+    "careGuide": {
+      "sunlight": "5 to 6 hours of direct sunlight.",
+      "watering": "Water daily; dry soil causes bitter cucumbers.",
+      "soilAndFertilizer": "Rich organic mix with compost and liquid seaweed feed every 15 days.",
+      "proTip": "Grow parthenocarpic (self-pollinating) varieties on enclosed balconies for effortless fruiting."
+    }
+  },
+  {
+    "id": "prod-parijat-harsingar-night-flowering-jasmine",
+    "slug": "parijat-harsingar-night-flowering-jasmine",
+    "sku": "KN-IND-263",
+    "name": "Parijat / Harsingar (Night-Flowering Jasmine)",
+    "botanicalName": "Nyctanthes arbor-tristis",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Sacred star-shaped white blooms with coral stems that shower at dawn",
+    "description": "Revered in Indian courtyards and temples, Parijat produces intensely fragrant, snowy-white flowers with bright orange-red tubes that open at dusk and carpet the ground by morning.",
+    "image": "/assets/images/plants/parijat-harsingar-night-flowering-jasmine.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 16–18 inch terracotta or heavy earthen pot for terraces so its woody roots stay cool and anchored.",
+    "careGuide": {
+      "sunlight": "Thrives in 6+ hours of direct morning and afternoon sunlight.",
+      "watering": "Water when the top 2 inches of soil dry out; avoid waterlogging during monsoons.",
+      "soilAndFertilizer": "Loamy garden soil with 30% vermicompost and neem cake; feed bone meal before autumn.",
+      "proTip": "Prune lightly right after the winter bloom cycle to keep it compact for terrace containers."
+    }
+  },
+  {
+    "id": "prod-aparajita-blue-butterfly-pea-vine",
+    "slug": "aparajita-blue-butterfly-pea-vine",
+    "sku": "KN-IND-264",
+    "name": "Aparajita (Blue Butterfly Pea Vine)",
+    "botanicalName": "Clitoria ternatea",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Electric cobalt-blue edible blooms cascading along sunny balcony trellises",
+    "description": "A fast-growing sacred Indian climber prized for its vivid sapphire-blue flowers used in puja and herbal blue tea. Blooms profusely from summer through post-monsoon.",
+    "image": "/assets/images/plants/aparajita-blue-butterfly-pea-vine.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair a 10–12 inch rectangular planter with a bamboo or metal balcony grill trellis for effortless climbing.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct sun for maximum flowering.",
+      "watering": "Water every 1–2 days in summer; keep soil evenly moist without sogginess.",
+      "soilAndFertilizer": "Well-draining mix of cocopeat, garden soil, and compost; feed seaweed extract monthly.",
+      "proTip": "Harvest spent flowers daily—picking blooms triggers twice as many fresh buds."
+    }
+  },
+  {
+    "id": "prod-gulmohar-royal-poinciana-sapling",
+    "slug": "gulmohar-royal-poinciana-sapling",
+    "sku": "KN-IND-265",
+    "name": "Gulmohar (Royal Poinciana Sapling)",
+    "botanicalName": "Delonix regia",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Iconic fiery scarlet-orange summer canopy with feathery fern-like foliage",
+    "description": "India's quintessential summer avenue tree, famous for its blazing crimson-orange flower clusters against delicate, airy emerald leaves. Young saplings can be shaped in large terrace drums.",
+    "image": "/assets/images/plants/gulmohar-royal-poinciana-sapling.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Grow in a 20+ inch FRP planter or ground bed; keep in a sunny, open terrace corner.",
+    "careGuide": {
+      "sunlight": "Requires full, unfiltered Indian summer sunlight all day.",
+      "watering": "Water deeply twice a week once established; drought-tolerant in dry heat.",
+      "soilAndFertilizer": "Sandy-loam soil with good drainage; apply cow dung manure twice a year.",
+      "proTip": "Slightly withhold water in late winter to encourage a dramatic spring-summer floral burst."
+    }
+  },
+  {
+    "id": "prod-amaltas-golden-shower-tree",
+    "slug": "amaltas-golden-shower-tree",
+    "sku": "KN-IND-266",
+    "name": "Amaltas (Golden Shower Tree)",
+    "botanicalName": "Cassia fistula",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Cascading chandeliers of luminous canary-yellow summer blossoms",
+    "description": "Known as the Indian Laburnum and celebrated during Vishu as Kani Konna, Amaltas drapes itself in foot-long pendulous racemes of golden-yellow blooms during peak summer.",
+    "image": "/assets/images/plants/amaltas-golden-shower-tree.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Best suited for ground planting or an extra-large 22-inch stone-finish outdoor planter.",
+    "careGuide": {
+      "sunlight": "Full direct sun for 6–8 hours daily.",
+      "watering": "Deep watering once every 4–5 days; thrives on minimal water once rooted.",
+      "soilAndFertilizer": "Adaptable to most Indian soils; enrich with compost annually before monsoon.",
+      "proTip": "Expect natural leaf drop in late winter right before its golden flower chandeliers emerge."
+    }
+  },
+  {
+    "id": "prod-sita-ashok-sacred-ashoka-tree",
+    "slug": "sita-ashok-sacred-ashoka-tree",
+    "sku": "KN-IND-267",
+    "name": "Sita Ashok (Sacred Ashoka Tree)",
+    "botanicalName": "Saraca asoca",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Evergreen sacred tree with fragrant orange-scarlet pompom flower clusters",
+    "description": "Unlike the tall mast tree, true Sita Ashok is a compact evergreen tree featuring coppery-pink drooping new foliage and vibrant clusters of fragrant orange-red spring flowers.",
+    "image": "/assets/images/plants/sita-ashok-sacred-ashoka-tree.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Use an 18-inch breathable terracotta or ceramic drum pot placed in dappled terrace shade.",
+    "careGuide": {
+      "sunlight": "Prefers bright morning sun with protection from harsh afternoon heat.",
+      "watering": "Keep soil consistently moist; water 3–4 times a week in summer.",
+      "soilAndFertilizer": "Rich, slightly acidic loamy soil with leaf mould and vermicompost.",
+      "proTip": "Mulch the base with dry leaves to retain moisture and mimic its native forest floor."
+    }
+  },
+  {
+    "id": "prod-kadamba-burflower-tree",
+    "slug": "kadamba-burflower-tree",
+    "sku": "KN-IND-268",
+    "name": "Kadamba (Burflower Tree)",
+    "botanicalName": "Neolamarckia cadamba",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Velvety golden-orange spherical blooms with a sweet monsoon perfume",
+    "description": "Deeply woven into Indian folklore, Kadamba is a fast-growing ornamental tree that bursts into golf-ball-sized, sweetly scented golden-orange flowers during the rainy season.",
+    "image": "/assets/images/plants/kadamba-burflower-tree.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Start in an 18-inch nursery tub or transplant directly into a spacious courtyard garden.",
+    "careGuide": {
+      "sunlight": "Full sun to light afternoon shade.",
+      "watering": "Loves regular moisture, especially during dry summer months.",
+      "soilAndFertilizer": "Fertile, moisture-retentive garden soil enriched with well-rotted manure.",
+      "proTip": "Tip-prune young saplings to encourage a balanced, umbrella-like shade canopy."
+    }
+  },
+  {
+    "id": "prod-yellow-oleander-peela-kaner",
+    "slug": "yellow-oleander-peela-kaner",
+    "sku": "KN-IND-269",
+    "name": "Yellow Oleander (Peela Kaner)",
+    "botanicalName": "Cascabela thevetia",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Sun-worshipping hardy shrub with glossy foliage and bell-shaped yellow blooms",
+    "description": "A staple of Indian avenues and temple gardens, Peela Kaner delivers year-round trumpet-shaped golden flowers with a mild fragrance and virtually zero fuss in scorching heat.",
+    "image": "/assets/images/plants/yellow-oleander-peela-kaner.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Looks striking in a 14-inch matte charcoal or terracotta cylinder pot on sunny terraces.",
+    "careGuide": {
+      "sunlight": "Thrives in intense, all-day direct sunlight.",
+      "watering": "Drought-hardy; water every 3–4 days once established.",
+      "soilAndFertilizer": "Porous sandy-loam mix; feed NPK 19:19:19 once every two months.",
+      "proTip": "Wear gloves when pruning as the milky sap is toxic if ingested or rubbed on skin."
+    }
+  },
+  {
+    "id": "prod-snow-white-bougainvillea",
+    "slug": "snow-white-bougainvillea",
+    "sku": "KN-IND-270",
+    "name": "Snow White Bougainvillea",
+    "botanicalName": "Bougainvillea glabra 'Alba'",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Crisp papery white bracts cascading like summer snow over sunny railings",
+    "description": "An elegant, luminous cultivar of Bougainvillea that drapes balconies and gates in dense sheets of pure white papery bracts, glowing beautifully under evening porch lights.",
+    "image": "/assets/images/plants/snow-white-bougainvillea.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Slightly root-bound in a 12-inch terracotta pot with a slim iron trellis produces the heaviest bloom.",
+    "careGuide": {
+      "sunlight": "Minimum 6 hours of direct sun; blooms drop in shade.",
+      "watering": "Let soil dry completely between waterings—mild drought stress triggers heavy flowering.",
+      "soilAndFertilizer": "Well-draining gritty soil; use phosphorus-rich fertilizer like bone meal.",
+      "proTip": "Avoid over-fertilizing with nitrogen, which produces leafy growth at the expense of white bracts."
+    }
+  },
+  {
+    "id": "prod-sunset-orange-bougainvillea",
+    "slug": "sunset-orange-bougainvillea",
+    "sku": "KN-IND-271",
+    "name": "Sunset Orange Bougainvillea",
+    "botanicalName": "Bougainvillea 'Orange King'",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Fiery tangerine-orange bracts built for scorching Indian balconies",
+    "description": "A showstopping warm-toned Bougainvillea variety whose vibrant tangerine bracts deepen to coral-apricot in bright sunlight. Tough, salt-tolerant, and ideal for coastal Mumbai or dry Delhi summers.",
+    "image": "/assets/images/plants/sunset-orange-bougainvillea.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a rustic whitewashed ceramic or concrete pot to make the tangerine bracts pop.",
+    "careGuide": {
+      "sunlight": "Full scorching sun for 6–8 hours daily.",
+      "watering": "Water sparingly; allow top 3 inches of soil to dry out.",
+      "soilAndFertilizer": "60% garden soil, 20% sand, 20% compost; feed potash monthly during bloom.",
+      "proTip": "Hard-prune right after a bloom wave ends to stimulate dense new flowering shoots."
+    }
+  },
+  {
+    "id": "prod-red-flag-bush-mussaenda",
+    "slug": "red-flag-bush-mussaenda",
+    "sku": "KN-IND-272",
+    "name": "Red Flag Bush (Mussaenda)",
+    "botanicalName": "Mussaenda erythrophylla",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Velvety crimson-red sepals framing tiny star-like creamy flowers",
+    "description": "A lush tropical shrub adored across Mumbai, Pune, and Bangalore nurseries for its striking blood-red modified leaves that stay vibrant for months through monsoon and winter.",
+    "image": "/assets/images/plants/red-flag-bush-mussaenda.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 12–14 inch breathable terracotta pot to keep its humid-loving roots aerated.",
+    "careGuide": {
+      "sunlight": "Bright morning sun with filtered afternoon shade; harsh Delhi sun can scorch leaves.",
+      "watering": "Keep soil evenly moist; water every alternate day in summer.",
+      "soilAndFertilizer": "Slightly acidic mix with cocopeat, pine bark, and vermicompost.",
+      "proTip": "Mist foliage on dry afternoons and feed Epsom salt quarterly to prevent leaf yellowing."
+    }
+  },
+  {
+    "id": "prod-star-cluster-pentas-egyptian-star",
+    "slug": "star-cluster-pentas-egyptian-star",
+    "sku": "KN-IND-273",
+    "name": "Star Cluster Pentas (Egyptian Star)",
+    "botanicalName": "Pentas lanceolata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Pollinator-magnet domes of star-shaped pink, red, and lavender blooms",
+    "description": "A compact, nonstop-blooming shrublet that turns any sunny balcony into a butterfly sanctuary. Each rounded cluster holds dozens of tiny five-pointed star flowers.",
+    "image": "/assets/images/plants/star-cluster-pentas-egyptian-star.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks charming in 8–10 inch pastel ceramic pots or grouped in balcony railing planters.",
+    "careGuide": {
+      "sunlight": "4–6 hours of direct sunlight daily for continuous blooming.",
+      "watering": "Water when the top inch of soil feels dry; avoid soggy roots.",
+      "soilAndFertilizer": "Rich, well-draining potting mix; feed liquid NPK every 15 days.",
+      "proTip": "Deadhead faded flower domes promptly to keep the bush compact and covered in fresh buds."
+    }
+  },
+  {
+    "id": "prod-tropical-lantana-camara-raimuniya",
+    "slug": "tropical-lantana-camara-raimuniya",
+    "sku": "KN-IND-274",
+    "name": "Tropical Lantana Camara (Raimuniya)",
+    "botanicalName": "Lantana camara",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Multicolor confetti flower clusters that laugh at Indian heatwaves",
+    "description": "One of the toughest flowering shrubs available in Indian nurseries, producing bi-colored bouquets of yellow, orange, and magenta-pink on a single umbel while attracting butterflies.",
+    "image": "/assets/images/plants/tropical-lantana-camara-raimuniya.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal for hanging baskets (trailing varieties) or 10-inch terracotta balcony pots.",
+    "careGuide": {
+      "sunlight": "Full direct sunlight for 6+ hours.",
+      "watering": "Low to moderate water; tolerates dry spells better than overwatering.",
+      "soilAndFertilizer": "Ordinary well-drained garden soil; minimal fertilizer needed.",
+      "proTip": "Pinch back leggy stems every month to maintain a dense, floriferous mound."
+    }
+  },
+  {
+    "id": "prod-spicy-jatropha-peregrina",
+    "slug": "spicy-jatropha-peregrina",
+    "sku": "KN-IND-275",
+    "name": "Spicy Jatropha (Peregrina)",
+    "botanicalName": "Jatropha integerrima",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Ruby-red star clusters blooming relentlessly 365 days a year",
+    "description": "A sleek, evergreen ornamental shrub with violin-shaped leaves and bright scarlet-pink star flowers that bloom continuously across every Indian season, even in peak May heat.",
+    "image": "/assets/images/plants/spicy-jatropha-peregrina.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Thrives in a 14-inch sandstone or terracotta planter as a focal terrace accent.",
+    "careGuide": {
+      "sunlight": "Full sun for heavy blooming; tolerates light shade.",
+      "watering": "Water twice a week; highly drought-resilient once settled.",
+      "soilAndFertilizer": "Sandy-loam mix with compost; feed vermicompost every two months.",
+      "proTip": "Prune into a mini lollipop standard tree for a clean, designer terrace look."
+    }
+  },
+  {
+    "id": "prod-scarlet-firebush-hamelia",
+    "slug": "scarlet-firebush-hamelia",
+    "sku": "KN-IND-276",
+    "name": "Scarlet Firebush (Hamelia)",
+    "botanicalName": "Hamelia patens",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Tubular fiery-orange blossoms loved by sunbirds and butterflies",
+    "description": "A fast-growing tropical shrub featuring bronze-tinged foliage and glowing orange-red tubular flowers. Extremely popular in Bangalore and Pune home gardens for attracting sunbirds.",
+    "image": "/assets/images/plants/scarlet-firebush-hamelia.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Use a 14-inch matte earthen pot or plant in a terrace border bed.",
+    "careGuide": {
+      "sunlight": "Full sun to light afternoon shade.",
+      "watering": "Water 3 times a week in summer; reduce slightly in winter.",
+      "soilAndFertilizer": "Well-draining garden soil with compost; very low feeder.",
+      "proTip": "Cut back by one-third in February to trigger lush spring foliage and dense blooms."
+    }
+  },
+  {
+    "id": "prod-chandni-pinwheel-flower-crape-jasmine",
+    "slug": "chandni-pinwheel-flower-crape-jasmine",
+    "sku": "KN-IND-277",
+    "name": "Chandni Pinwheel Flower (Crape Jasmine)",
+    "botanicalName": "Tabernaemontana divaricata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Glossy dark-green shrub dotted with pure white pinwheel blossoms",
+    "description": "A beloved Indian courtyard and puja shrub bearing crisp, five-petaled pinwheel flowers that glow against deep emerald leaves and release a delicate evening scent.",
+    "image": "/assets/images/plants/chandni-pinwheel-flower-crape-jasmine.jpg",
+    "priceLabel": "₹169",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Looks timeless in a 12-inch traditional terracotta pot or white fiberglass planter.",
+    "careGuide": {
+      "sunlight": "4–6 hours of direct sunlight; tolerates bright partial shade.",
+      "watering": "Water when top 1–2 inches of soil dry out; loves regular moisture.",
+      "soilAndFertilizer": "Rich garden soil with 30% compost; add banana peel fertilizer for more buds.",
+      "proTip": "Wipe leaves occasionally or rinse with water to keep its glossy foliage dust-free."
+    }
+  },
+  {
+    "id": "prod-pride-of-india-crape-myrtle-sawani",
+    "slug": "pride-of-india-crape-myrtle-sawani",
+    "sku": "KN-IND-278",
+    "name": "Pride of India / Crape Myrtle (Sawani)",
+    "botanicalName": "Lagerstroemia indica",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Ruffled crepe-paper panicles in magenta, pink, and lilac all monsoon",
+    "description": "Known locally as Sawani, this sculptural deciduous shrub or small tree erupts into voluminous, crinkled clusters of bright pink or purple flowers throughout the Indian monsoon.",
+    "image": "/assets/images/plants/pride-of-india-crape-myrtle-sawani.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 16-inch heavy ceramic or concrete planter to showcase its smooth mottled bark.",
+    "careGuide": {
+      "sunlight": "Needs full, unobstructed sun (6+ hours) to prevent powdery mildew and maximize bloom.",
+      "watering": "Water deeply 2–3 times a week during summer.",
+      "soilAndFertilizer": "Well-draining loamy soil; feed balanced NPK in spring.",
+      "proTip": "Prune hard in late winter—Sawani flowers exclusively on fresh new season's growth."
+    }
+  },
+  {
+    "id": "prod-purple-orchid-tree-kachnar",
+    "slug": "purple-orchid-tree-kachnar",
+    "sku": "KN-IND-279",
+    "name": "Purple Orchid Tree (Kachnar)",
+    "botanicalName": "Bauhinia purpurea",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Exotic orchid-like mauve blossoms paired with butterfly-wing leaves",
+    "description": "A cherished Indian ornamental tree featuring distinctive twin-lobed leaves and showy, fragrant lavender-purple flowers resembling tropical orchids from autumn through winter.",
+    "image": "/assets/images/plants/purple-orchid-tree-kachnar.jpg",
+    "priceLabel": "₹379",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 18–20 inch outdoor drum planter or open lawn border.",
+    "careGuide": {
+      "sunlight": "Full direct sunlight for best flower color.",
+      "watering": "Moderate; water twice a week once established.",
+      "soilAndFertilizer": "Well-drained loamy soil enriched with organic compost.",
+      "proTip": "Stake young saplings in windy terrace corners until the main trunk thickens."
+    }
+  },
+  {
+    "id": "prod-kamini-orange-jessamine-madhu-kamini",
+    "slug": "kamini-orange-jessamine-madhu-kamini",
+    "sku": "KN-IND-280",
+    "name": "Kamini / Orange Jessamine (Madhu Kamini)",
+    "botanicalName": "Murraya paniculata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Intoxicatingly sweet citrus-scented white blooms on compact glossy foliage",
+    "description": "A classic Indian fragrance shrub that fills entire balconies with a rich honey-jasmine aroma after every rain shower. Tiny glossy leaves make it ideal for neat hedges or dwarf bonsai.",
+    "image": "/assets/images/plants/kamini-orange-jessamine-madhu-kamini.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Thrives in a 10–12 inch glazed ceramic or terracotta pot near seating areas.",
+    "careGuide": {
+      "sunlight": "Bright direct sun for 4–6 hours; adapts to bright partial shade.",
+      "watering": "Water when top inch feels dry; avoid letting soil stay waterlogged.",
+      "soilAndFertilizer": "Well-draining mix with compost and a pinch of Epsom salt monthly.",
+      "proTip": "Lightly trim after each bloom flush to keep it bushy and trigger synchronized flowering."
+    }
+  },
+  {
+    "id": "prod-star-jasmine-creeper",
+    "slug": "star-jasmine-creeper",
+    "sku": "KN-IND-281",
+    "name": "Star Jasmine Creeper",
+    "botanicalName": "Trachelospermum jasminoides",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Twining evergreen vine covered in pinwheel star blooms with vanilla-jasmine scent",
+    "description": "A refined woody climber prized by Bangalore and Pune landscapers for pergolas and balcony privacy screens. Bears hundreds of fragrant, creamy-white star flowers in spring and summer.",
+    "image": "/assets/images/plants/star-jasmine-creeper.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Pair a 14-inch rectangular trough planter with a vertical wooden or wire trellis.",
+    "careGuide": {
+      "sunlight": "Morning sun to dappled afternoon shade; thrives in bright balconies.",
+      "watering": "Keep soil evenly moist, watering 3 times a week in warm weather.",
+      "soilAndFertilizer": "Humus-rich well-draining potting mix; feed bone meal in spring.",
+      "proTip": "Guide young twining shoots around your trellis early; once woody, it holds its shape."
+    }
+  },
+  {
+    "id": "prod-garlic-vine-lahsuniya-bel",
+    "slug": "garlic-vine-lahsuniya-bel",
+    "sku": "KN-IND-282",
+    "name": "Garlic Vine (Lahsuniya Bel)",
+    "botanicalName": "Mansoa alliacea",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Lavish lavender-purple trumpet cascades that turn entire walls lilac",
+    "description": "Named for the faint garlicky scent of its crushed leaves, this vigorous Indian climber bursts simultaneously into breathtaking curtains of violet-lavender trumpet flowers twice a year.",
+    "image": "/assets/images/plants/garlic-vine-lahsuniya-bel.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Needs a sturdy 16-inch pot anchored beside a terrace pergola or balcony arch.",
+    "careGuide": {
+      "sunlight": "Full sun (5–6 hours) for explosive purple bloom flushes.",
+      "watering": "Moderate watering; allow top 2 inches of soil to dry between waterings.",
+      "soilAndFertilizer": "Fertile garden soil with compost; feed bloom booster before monsoon and winter.",
+      "proTip": "Do not worry if flowers fade to pale white—that natural two-tone ombré effect is its signature."
+    }
+  },
+  {
+    "id": "prod-krishna-kamal-purple-passion-flower",
+    "slug": "krishna-kamal-purple-passion-flower",
+    "sku": "KN-IND-283",
+    "name": "Krishna Kamal (Purple Passion Flower)",
+    "botanicalName": "Passiflora incarnata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Intricate sacred violet-and-white crown blossoms on a vigorous tendril vine",
+    "description": "Celebrated in India as Krishna Kamal for its symbolic floral crown structure, this fast-climbing vine produces mesmerizing purple-fringed exotic flowers on sunny trellises.",
+    "image": "/assets/images/plants/krishna-kamal-purple-passion-flower.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a deep 14–16 inch pot with a strong trellis or railing mesh to grip onto.",
+    "careGuide": {
+      "sunlight": "4–6 hours of direct sunlight daily.",
+      "watering": "Regular watering; keep soil moist during summer heat.",
+      "soilAndFertilizer": "Loamy, compost-rich soil; feed organic potash monthly.",
+      "proTip": "Prune lightly in spring to encourage vigorous new flowering vines."
+    }
+  },
+  {
+    "id": "prod-blue-morning-glory-neeli-bel",
+    "slug": "blue-morning-glory-neeli-bel",
+    "sku": "KN-IND-284",
+    "name": "Blue Morning Glory (Neeli Bel)",
+    "botanicalName": "Ipomoea purpurea",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Luminous sky-blue and violet trumpet blooms opening fresh every sunrise",
+    "description": "A cheerful, fast-twining climber that greets every morning with velvety, funnel-shaped blooms in electric blue, magenta, and white before gently curling closed in the afternoon.",
+    "image": "/assets/images/plants/blue-morning-glory-neeli-bel.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Great in an 8–10 inch railing planter where it can climb up balcony strings or grills.",
+    "careGuide": {
+      "sunlight": "Needs bright morning sun to unfurl its buds.",
+      "watering": "Water every 1–2 days; keep soil lightly moist.",
+      "soilAndFertilizer": "Average well-draining soil; avoid rich nitrogen fertilizers or leaves overtake blooms.",
+      "proTip": "Collect dry brown seed pods at season's end to effortlessly regrow next monsoon."
+    }
+  },
+  {
+    "id": "prod-king-s-mantle-bush-clock-vine",
+    "slug": "king-s-mantle-bush-clock-vine",
+    "sku": "KN-IND-285",
+    "name": "King's Mantle (Bush Clock Vine)",
+    "botanicalName": "Thunbergia erecta",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Compact evergreen bush studded with royal-purple and gold-throated trumpets",
+    "description": "Unlike its climbing cousins, King's Mantle forms a neat, upright flowering shrub packed with deep velvety-violet blooms lit by bright golden throats—ideal for urban balconies.",
+    "image": "/assets/images/plants/king-s-mantle-bush-clock-vine.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks crisp in a 10–12 inch white ceramic or light grey planter.",
+    "careGuide": {
+      "sunlight": "Thrives in morning sun and bright partial shade.",
+      "watering": "Keep soil consistently moist; droops dramatically if thirsty but perks right back up.",
+      "soilAndFertilizer": "Cocopeat-enriched loamy soil; feed vermicompost every 30 days.",
+      "proTip": "Shear lightly into a rounded topiary ball after flowering flushes."
+    }
+  },
+  {
+    "id": "prod-blue-sky-vine-bengal-clock-vine",
+    "slug": "blue-sky-vine-bengal-clock-vine",
+    "sku": "KN-IND-286",
+    "name": "Blue Sky Vine (Bengal Clock Vine)",
+    "botanicalName": "Thunbergia grandiflora",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Dramatic hanging racemes of pale powder-blue orchid-like blooms",
+    "description": "A lush, tropical Indian climber native to Bengal and the Eastern Himalayas, draping pergolas and terrace trellises in cascading clusters of large, sky-blue trumpet flowers.",
+    "image": "/assets/images/plants/blue-sky-vine-bengal-clock-vine.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Requires a spacious 16–18 inch planter positioned under a terrace pergola or arch.",
+    "careGuide": {
+      "sunlight": "Full sun to bright filtered shade.",
+      "watering": "Water generously during summer and active growth.",
+      "soilAndFertilizer": "Rich garden soil with compost; mulch base in peak summer.",
+      "proTip": "Give it strong overhead support—its flower clusters hang down beautifully when viewed from below."
+    }
+  },
+  {
+    "id": "prod-firecracker-fountain-plant-coralblow",
+    "slug": "firecracker-fountain-plant-coralblow",
+    "sku": "KN-IND-287",
+    "name": "Firecracker Fountain Plant (Coralblow)",
+    "botanicalName": "Russellia equisetiformis",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Weeping emerald rush-like stems exploding with scarlet-coral tubular blooms",
+    "description": "A graceful cascading shrublet whose arching, leafless green stems look like a living fountain showered in bright red firecracker flowers—a hummingbird and sunbird favorite.",
+    "image": "/assets/images/plants/firecracker-fountain-plant-coralblow.jpg",
+    "priceLabel": "₹169",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Stunning in elevated hanging baskets, pedestal urns, or 10-inch balcony ledge pots.",
+    "careGuide": {
+      "sunlight": "4–6 hours of direct sun; tolerates light shade with fewer blooms.",
+      "watering": "Water twice a week; handles heat and brief dry spells effortlessly.",
+      "soilAndFertilizer": "Well-draining sandy mix; light compost feeding every two months.",
+      "proTip": "Trim dead brown stems at the base once a year to keep the green fountain fresh."
+    }
+  },
+  {
+    "id": "prod-blue-plumbago-neela-chitrak",
+    "slug": "blue-plumbago-neela-chitrak",
+    "sku": "KN-IND-288",
+    "name": "Blue Plumbago (Neela Chitrak)",
+    "botanicalName": "Plumbago auriculata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Cool periwinkle-blue phlox-like flower clusters that soothe hot terraces",
+    "description": "A sprawling, evergreen Indian garden favorite prized for its rare, cooling sky-blue flower clusters that bloom nonstop from spring through late autumn.",
+    "image": "/assets/images/plants/blue-plumbago-neela-chitrak.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a 12-inch terracotta pot; can sprawl as a shrub or tie loosely to a low trellis.",
+    "careGuide": {
+      "sunlight": "Full sun to light afternoon shade.",
+      "watering": "Water every 2 days in summer; drought-tolerant once rooted.",
+      "soilAndFertilizer": "Well-drained loamy soil; feed balanced fertilizer monthly.",
+      "proTip": "Cut back straggly branches by half in late winter for a compact summer mound."
+    }
+  },
+  {
+    "id": "prod-golden-dewdrop-pigeon-berry",
+    "slug": "golden-dewdrop-pigeon-berry",
+    "sku": "KN-IND-289",
+    "name": "Golden Dewdrop (Pigeon Berry)",
+    "botanicalName": "Duranta erecta",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Dainty violet-blue flower sprays followed by shimmering golden berries",
+    "description": "A versatile ornamental shrub widely sold across Indian nurseries for balcony privacy hedges, sporting cascading lavender-blue blooms edged in white and clusters of glossy golden beads.",
+    "image": "/assets/images/plants/golden-dewdrop-pigeon-berry.jpg",
+    "priceLabel": "₹159",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Ideal for rectangular 14-inch trough planters to create a lush balcony privacy screen.",
+    "careGuide": {
+      "sunlight": "Full sun for dense foliage, flowers, and golden berries.",
+      "watering": "Water 3 times a week; tolerates brief dryness.",
+      "soilAndFertilizer": "Standard garden soil with compost; very low maintenance.",
+      "proTip": "Keep out of reach of curious pets as its berries and leaves are toxic if eaten."
+    }
+  },
+  {
+    "id": "prod-jhumka-gudhal-coral-hibiscus",
+    "slug": "jhumka-gudhal-coral-hibiscus",
+    "sku": "KN-IND-290",
+    "name": "Jhumka Gudhal (Coral Hibiscus)",
+    "botanicalName": "Hibiscus schizopetalus",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Intricately fringed coral-red lantern blooms dangling like traditional jhumkas",
+    "description": "An architectural, gracefully arching Hibiscus species whose pendulous, lacy crimson petals curl backward like delicate Indian jhumka earrings swaying in the breeze.",
+    "image": "/assets/images/plants/jhumka-gudhal-coral-hibiscus.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 14-inch tall pot so its arching branches can dangle its lantern blooms freely.",
+    "careGuide": {
+      "sunlight": "5–6 hours of direct sunlight.",
+      "watering": "Water every 1–2 days in summer; keep soil evenly moist.",
+      "soilAndFertilizer": "Rich, well-draining soil; feed potassium-rich banana peel compost monthly.",
+      "proTip": "Spritz with neem oil biweekly to keep mealybugs off tender flower buds."
+    }
+  },
+  {
+    "id": "prod-white-champa-frangipani-singapore-plumeria",
+    "slug": "white-champa-frangipani-singapore-plumeria",
+    "sku": "KN-IND-291",
+    "name": "White Champa Frangipani (Singapore Plumeria)",
+    "botanicalName": "Plumeria obtusa",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Evergreen rounded glossy leaves crowned with fragrant snow-white blooms",
+    "description": "Unlike deciduous frangipanis, Singapore Champa keeps its lush, spoon-shaped dark green leaves almost year-round while producing waxy, yellow-centered white flowers with a heavenly scent.",
+    "image": "/assets/images/plants/white-champa-frangipani-singapore-plumeria.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Looks architectural in a 16-inch wide-rimmed sandstone or terracotta urn.",
+    "careGuide": {
+      "sunlight": "Full direct sun for 6+ hours.",
+      "watering": "Water sparingly—only when the top 3 inches of soil are completely dry.",
+      "soilAndFertilizer": "Fast-draining sandy cactus-like mix; feed bone meal before summer.",
+      "proTip": "Never let water pool in the saucer during monsoons to prevent stem rot."
+    }
+  },
+  {
+    "id": "prod-sonchafa-golden-champaca",
+    "slug": "sonchafa-golden-champaca",
+    "sku": "KN-IND-292",
+    "name": "Sonchafa (Golden Champaca)",
+    "botanicalName": "Magnolia champaca",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "India's most prized golden-amber temple flower with an unforgettable perfume",
+    "description": "Revered from Maharashtra to Karnataka as Sonchafa, this grafted dwarf-friendly variety produces sleek, golden-apricot blossoms whose intoxicating fragrance perfumes an entire home.",
+    "image": "/assets/images/plants/sonchafa-golden-champaca.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Choose a grafted plant for a 16–18 inch heavy earthen drum pot on a sunny terrace.",
+    "careGuide": {
+      "sunlight": "Full morning sun with bright afternoon light.",
+      "watering": "Keep soil moist and well-drained; water 3–4 times a week in summer.",
+      "soilAndFertilizer": "Slightly acidic loamy mix with cocopeat, leaf mould, and mustard cake.",
+      "proTip": "Always buy a grafted Sonchafa sapling—seed-grown trees take 7+ years to flower."
+    }
+  },
+  {
+    "id": "prod-white-champaca-safed-champa",
+    "slug": "white-champaca-safed-champa",
+    "sku": "KN-IND-293",
+    "name": "White Champaca (Safed Champa)",
+    "botanicalName": "Magnolia x alba",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Slender ivory-white petals radiating a crisp, sweet tropical perfume",
+    "description": "A highly sought-after collector's tree in Mumbai and Bangalore nurseries, bearing slender, ivory-white blossoms with an enchanting sweet-fruity fragrance, especially at dusk.",
+    "image": "/assets/images/plants/white-champaca-safed-champa.jpg",
+    "priceLabel": "₹649",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 18-inch breathable terracotta drum pot with rich organic mulch.",
+    "careGuide": {
+      "sunlight": "5–6 hours of direct sunlight; shield young leaves from scorching May winds.",
+      "watering": "Consistent moisture without waterlogging; check top inch daily.",
+      "soilAndFertilizer": "Acidic, airy potting mix with pine bark, cocopeat, and vermicompost.",
+      "proTip": "Use chelated iron twice a year if new leaves show pale green veins."
+    }
+  },
+  {
+    "id": "prod-gomphrena-globe-amaranth-button-flower",
+    "slug": "gomphrena-globe-amaranth-button-flower",
+    "sku": "KN-IND-294",
+    "name": "Gomphrena Globe Amaranth (Button Flower)",
+    "botanicalName": "Gomphrena globosa",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Everlasting clover-like magenta and violet pompom blooms that never wilt",
+    "description": "A tough, sun-loving Indian summer annual whose papery magenta, pink, and white globe flowers last for weeks on the plant and dry cleanly for natural home decor.",
+    "image": "/assets/images/plants/gomphrena-globe-amaranth-button-flower.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Cluster three plants together in a 10-inch terracotta bowl or balcony window box.",
+    "careGuide": {
+      "sunlight": "Full direct sun all day.",
+      "watering": "Water every 2–3 days; highly heat and drought tolerant.",
+      "soilAndFertilizer": "Well-draining garden soil; light compost at planting is plenty.",
+      "proTip": "Snip blooms at peak color and hang upside down to make everlasting dried bouquets."
+    }
+  },
+  {
+    "id": "prod-murga-phool-cockscomb-celosia",
+    "slug": "murga-phool-cockscomb-celosia",
+    "sku": "KN-IND-295",
+    "name": "Murga Phool (Cockscomb Celosia)",
+    "botanicalName": "Celosia cristata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Sculptural velvety crests in electric crimson, gold, and hot pink",
+    "description": "A flamboyant Indian garden classic featuring brain-like or plume-shaped velvety flower heads in jewel tones that thrive in warm monsoon and post-monsoon sunshine.",
+    "image": "/assets/images/plants/murga-phool-cockscomb-celosia.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Display in 8-inch matte black or white pots to highlight its neon-velvet crests.",
+    "careGuide": {
+      "sunlight": "6 hours of direct sunlight daily.",
+      "watering": "Water at soil level when top inch dries; avoid wetting the velvety flower heads.",
+      "soilAndFertilizer": "Light, well-draining potting mix with vermicompost.",
+      "proTip": "Pinch the central stem early if you prefer multiple smaller plumes over one giant crest."
+    }
+  },
+  {
+    "id": "prod-mexican-aster-cosmos",
+    "slug": "mexican-aster-cosmos",
+    "sku": "KN-IND-296",
+    "name": "Mexican Aster (Cosmos)",
+    "botanicalName": "Cosmos bipinnatus",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Airy, daisy-like pastel pink and white blooms dancing on feathery stems",
+    "description": "A breezy, effortless winter-to-spring bloomer in Indian gardens that sways gracefully in balcony winds, bringing a meadow-like softness and attracting bees.",
+    "image": "/assets/images/plants/mexican-aster-cosmos.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Sow or plant in 10-inch rustic terracotta pots or long balcony troughs.",
+    "careGuide": {
+      "sunlight": "Full sun for sturdy stems and abundant daisies.",
+      "watering": "Moderate to low; avoid overwatering.",
+      "soilAndFertilizer": "Poor to average well-draining soil—too much fertilizer causes floppy stems.",
+      "proTip": "Deadhead spent flowers regularly to keep new buds coming for months."
+    }
+  },
+  {
+    "id": "prod-golden-sunflower-surajmukhi",
+    "slug": "golden-sunflower-surajmukhi",
+    "sku": "KN-IND-297",
+    "name": "Golden Sunflower (Surajmukhi)",
+    "botanicalName": "Helianthus annuus",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Radiant golden-rayed flower faces that follow the Indian sun",
+    "description": "Dwarf and medium ornamental Surajmukhi varieties bring instant cheer to sunny balconies and terraces with bold golden petals surrounding dark chocolate-brown centers.",
+    "image": "/assets/images/plants/golden-sunflower-surajmukhi.jpg",
+    "priceLabel": "₹159",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Use a deep 10–12 inch heavy pot so top-heavy flower heads don't tip in wind.",
+    "careGuide": {
+      "sunlight": "Minimum 6–8 hours of direct sunlight.",
+      "watering": "Water deeply every 1–2 days in summer; never let pots bone-dry during bud formation.",
+      "soilAndFertilizer": "Rich garden soil with vermicompost; feed phosphorus when buds appear.",
+      "proTip": "Choose dwarf 'Sunspot' or 'Teddy Bear' nursery varieties for compact balcony railings."
+    }
+  },
+  {
+    "id": "prod-wishbone-flower-torenia",
+    "slug": "wishbone-flower-torenia",
+    "sku": "KN-IND-298",
+    "name": "Wishbone Flower (Torenia)",
+    "botanicalName": "Torenia fournieri",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "both",
+    "tagline": "Velvety two-tone violet-and-gold blooms built for shady balconies",
+    "description": "One of the best shade-tolerant flowering plants in Indian nurseries, Torenia thrives in humid monsoons and dappled balconies where sun-loving flowers refuse to bloom.",
+    "image": "/assets/images/plants/wishbone-flower-torenia.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Gorgeous in 8-inch hanging baskets or bright windowsill ceramic planters.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or gentle morning sun; shields well from harsh afternoon glare.",
+      "watering": "Keep soil consistently moist; droops quickly if dry.",
+      "soilAndFertilizer": "Cocopeat-rich airy potting mix; feed weak liquid fertilizer biweekly.",
+      "proTip": "Look closely inside the flower throat to spot the tiny yellow wishbone-shaped stamens."
+    }
+  },
+  {
+    "id": "prod-summer-snapdragon-angelonia",
+    "slug": "summer-snapdragon-angelonia",
+    "sku": "KN-IND-299",
+    "name": "Summer Snapdragon (Angelonia)",
+    "botanicalName": "Angelonia angustifolia",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Upright spikes of orchid-like purple and white blooms that thrive in heat",
+    "description": "A tireless tropical perennial sold across Indian nurseries for summer-monsoon borders, offering tall spires of crisp lavender, pink, or white blooms with zero wilting in humidity.",
+    "image": "/assets/images/plants/summer-snapdragon-angelonia.jpg",
+    "priceLabel": "₹159",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant 2–3 spikes in a 10-inch minimalist planter for an instant vertical floral accent.",
+    "careGuide": {
+      "sunlight": "Full sun (5–6 hours) for upright, sturdy flower spikes.",
+      "watering": "Water every 2 days; tolerates heat and monsoon rain alike.",
+      "soilAndFertilizer": "Well-draining potting soil; feed balanced NPK monthly.",
+      "proTip": "Cut spent flower spikes back to the foliage to trigger a fresh wave of blooms in two weeks."
+    }
+  },
+  {
+    "id": "prod-mexican-heather-false-heather",
+    "slug": "mexican-heather-false-heather",
+    "sku": "KN-IND-300",
+    "name": "Mexican Heather (False Heather)",
+    "botanicalName": "Cuphea hyssopifolia",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Lush dwarf evergreen cushion sprinkled with hundreds of tiny lilac stars",
+    "description": "A neat, finely textured border shrublet that stays compact without constant pruning, covering its ferny dark-green canopy in dainty lavender-pink or white star blossoms year-round.",
+    "image": "/assets/images/plants/mexican-heather-false-heather.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Perfect as a neat mound in an 8–10 inch shallow terracotta bowl or pathway border.",
+    "careGuide": {
+      "sunlight": "Full morning sun to partial afternoon shade.",
+      "watering": "Keep soil evenly moist; avoid prolonged drying out.",
+      "soilAndFertilizer": "Loamy, humus-rich mix; feed vermicompost every 6 weeks.",
+      "proTip": "Ideal 'spiller' companion plant around taller terrace shrubs like Hibiscus or Plumeria."
+    }
+  },
+  {
+    "id": "prod-garden-verbena-trailing",
+    "slug": "garden-verbena-trailing",
+    "sku": "KN-IND-301",
+    "name": "Garden Verbena Trailing",
+    "botanicalName": "Glandularia x hybrida",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Carpeting clusters of vibrant scarlet, violet, and pink umbels",
+    "description": "A favorite winter-spring balcony trailer in Delhi, Pune, and Bangalore, spilling gracefully over pot edges with tight bouquets of starry, brightly colored flowers.",
+    "image": "/assets/images/plants/garden-verbena-trailing.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Best showcased in hanging baskets or balcony railing planters where stems can trail.",
+    "careGuide": {
+      "sunlight": "5–6 hours of direct sun daily.",
+      "watering": "Water when top inch dries; ensure sharp drainage to avoid root rot.",
+      "soilAndFertilizer": "Well-drained potting mix; feed liquid bloom fertilizer every 15 days.",
+      "proTip": "Snip off faded flower heads just above a leaf node to keep it blooming till May."
+    }
+  },
+  {
+    "id": "prod-treasure-flower-gazania",
+    "slug": "treasure-flower-gazania",
+    "sku": "KN-IND-302",
+    "name": "Treasure Flower (Gazania)",
+    "botanicalName": "Gazania rigens",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Sun-activated striped daisy blooms in blazing orange, gold, and bronze",
+    "description": "A low-growing, drought-tough beauty whose boldly patterned, metallic-sheen daisies open wide in bright sunshine and close like sleeping treasures at dusk.",
+    "image": "/assets/images/plants/treasure-flower-gazania.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Thrives in wide, shallow 8–10 inch terracotta bowls on sunny balcony ledges.",
+    "careGuide": {
+      "sunlight": "Full direct sun—flowers will remain closed on overcast days or in shade.",
+      "watering": "Low water; allow soil to dry between waterings.",
+      "soilAndFertilizer": "Sandy, fast-draining soil; light feeding once a month.",
+      "proTip": "Great for dry, west-facing Indian balconies that bake in afternoon sun."
+    }
+  },
+  {
+    "id": "prod-sweet-william-pink-dianthus",
+    "slug": "sweet-william-pink-dianthus",
+    "sku": "KN-IND-303",
+    "name": "Sweet William Pink (Dianthus)",
+    "botanicalName": "Dianthus chinensis",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Fringed, spicy-sweet pink and ruby blooms on neat silvery-green tufts",
+    "description": "A classic Indian winter-to-spring nursery staple boasting serrated, lacy petals in concentric rings of crimson, rose, and white with a subtle clove-like scent.",
+    "image": "/assets/images/plants/sweet-william-pink-dianthus.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in 8-inch terracotta pots or group several in a sunny windowsill trough.",
+    "careGuide": {
+      "sunlight": "4–6 hours of bright winter/spring sun; give afternoon shade once summer hits.",
+      "watering": "Water when top inch is dry; never let crown sit in soggy soil.",
+      "soilAndFertilizer": "Light, slightly alkaline well-draining mix with compost.",
+      "proTip": "Deadhead spent blooms right down to the base to extend flowering well into spring."
+    }
+  },
+  {
+    "id": "prod-scarlet-sage-salvia-splendens",
+    "slug": "scarlet-sage-salvia-splendens",
+    "sku": "KN-IND-304",
+    "name": "Scarlet Sage (Salvia Splendens)",
+    "botanicalName": "Salvia splendens",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Velvety flame-red floral spires standing tall above deep green foliage",
+    "description": "An unmistakable winter showstopper in Delhi and Bangalore parks, sending up dense, velvety spikes of vivid scarlet-red tubular flowers that glow against dark emerald leaves.",
+    "image": "/assets/images/plants/scarlet-sage-salvia-splendens.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks dramatic in an 8–10 inch matte white planter for crisp red-and-white contrast.",
+    "careGuide": {
+      "sunlight": "Morning sun to full winter sun; prefers light shade in warm coastal afternoons.",
+      "watering": "Keep soil evenly moist; avoid drying out completely.",
+      "soilAndFertilizer": "Rich, well-draining mix with vermicompost; feed biweekly during bloom.",
+      "proTip": "Pinch out faded spikes promptly so side shoots produce a second wave of scarlet spires."
+    }
+  },
+  {
+    "id": "prod-mexican-petunia-ruellia",
+    "slug": "mexican-petunia-ruellia",
+    "sku": "KN-IND-305",
+    "name": "Mexican Petunia (Ruellia)",
+    "botanicalName": "Ruellia simplex",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Indestructible grassy-leaved shrublet with royal-violet morning trumpets",
+    "description": "One of the most resilient flowering perennials in India—thriving in monsoon floods and summer heatwaves alike while opening fresh violet, pink, or white trumpet flowers every morning.",
+    "image": "/assets/images/plants/mexican-petunia-ruellia.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Great in 10–12 inch terracotta pots or terrace borders; dwarf varieties stay neat in small pots.",
+    "careGuide": {
+      "sunlight": "Full sun to partial shade; blooms heavily in bright sun.",
+      "watering": "Adaptable—handles both regular moisture and occasional dry spells.",
+      "soilAndFertilizer": "Any ordinary garden soil; minimal fertilizer required.",
+      "proTip": "Cut back tall stems periodically to keep dwarf and standard forms lush and tidy."
+    }
+  },
+  {
+    "id": "prod-blue-eranthemum-bansa",
+    "slug": "blue-eranthemum-bansa",
+    "sku": "KN-IND-306",
+    "name": "Blue Eranthemum (Bansa)",
+    "botanicalName": "Eranthemum pulchellum",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "both",
+    "tagline": "Rare gentian-blue winter blossoms framed by textured veined bracts",
+    "description": "A cherished winter-flowering Indian native shrub that lights up shaded balconies and garden understories with intensely saturated cobalt-blue flowers from December to March.",
+    "image": "/assets/images/plants/blue-eranthemum-bansa.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a 12-inch cream ceramic or terracotta pot in a shaded east-facing balcony.",
+    "careGuide": {
+      "sunlight": "Filtered sunlight or bright indirect light; dislikes harsh afternoon sun.",
+      "watering": "Water when top 1–2 inches feel dry; enjoys humidity.",
+      "soilAndFertilizer": "Humus-rich well-draining soil with leaf mould and compost.",
+      "proTip": "Prune back by half in April after winter blooms finish to keep it compact."
+    }
+  },
+  {
+    "id": "prod-philippine-violet-vajradanti",
+    "slug": "philippine-violet-vajradanti",
+    "sku": "KN-IND-307",
+    "name": "Philippine Violet (Vajradanti)",
+    "botanicalName": "Barleria cristata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Delicate funnel-shaped lilac-violet blooms on a hardy Ayurvedic shrub",
+    "description": "Known across India as Vajradanti or December Flower, this tough native shrub bursts into masses of soft violet, pink, or white flowers during cool autumn and winter months.",
+    "image": "/assets/images/plants/philippine-violet-vajradanti.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Suits a 12-inch earthen pot on sunny balconies or terrace perimeters.",
+    "careGuide": {
+      "sunlight": "Full sun to light afternoon shade.",
+      "watering": "Low to moderate; drought-hardy once established.",
+      "soilAndFertilizer": "Well-draining garden soil; top-dress with compost before monsoon.",
+      "proTip": "Trim back hard in spring after flowering to encourage dense branching for winter."
+    }
+  },
+  {
+    "id": "prod-coral-shrimp-plant",
+    "slug": "coral-shrimp-plant",
+    "sku": "KN-IND-308",
+    "name": "Coral Shrimp Plant",
+    "botanicalName": "Justicia brandegeeana",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "both",
+    "tagline": "Quirky arching coral-pink bract cascades peeking with tiny white blooms",
+    "description": "A conversation-starting tropical shrublet popular in Pune and Bangalore nurseries, featuring overlapping terracotta-pink bracts shaped like curved shrimp tails that last for months.",
+    "image": "/assets/images/plants/coral-shrimp-plant.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks charming in a 10-inch terracotta pot on a bright porch or covered balcony.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or gentle morning sun.",
+      "watering": "Keep soil lightly moist; water 2–3 times a week.",
+      "soilAndFertilizer": "Airy potting mix with cocopeat and compost; feed monthly.",
+      "proTip": "Pinch growing tips regularly to prevent legginess and double the number of coral bracts."
+    }
+  },
+  {
+    "id": "prod-yellow-alder-damiana",
+    "slug": "yellow-alder-damiana",
+    "sku": "KN-IND-309",
+    "name": "Yellow Alder (Damiana)",
+    "botanicalName": "Turnera ulmifolia",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Buttercup-yellow morning blossoms on a tough coastal-hardy shrublet",
+    "description": "A tireless tropical perennial widely seen in Mumbai and Goa gardens, opening cheerful butter-yellow flowers with dark throats every morning across all seasons.",
+    "image": "/assets/images/plants/yellow-alder-damiana.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Grow in a 10-inch terracotta pot or sunny terrace border bed.",
+    "careGuide": {
+      "sunlight": "Full sun to bright light; needs morning sun for flowers to open.",
+      "watering": "Moderate; water every 2 days in summer.",
+      "soilAndFertilizer": "Sandy-loam well-draining soil; light compost every two months.",
+      "proTip": "Self-seeds gently in nearby pots—great for filling bare balcony corners."
+    }
+  },
+  {
+    "id": "prod-creeping-daisy-wedelia",
+    "slug": "creeping-daisy-wedelia",
+    "sku": "KN-IND-310",
+    "name": "Creeping Daisy (Wedelia)",
+    "botanicalName": "Sphagneticola trilobata",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Lush emerald groundcover carpet studded with cheerful golden daisies",
+    "description": "A fast-trailing evergreen creeper adored for hanging baskets, balcony ledges, and terrace groundcover, forming a dense green mat dotted with bright yellow miniature sunflowers.",
+    "image": "/assets/images/plants/creeping-daisy-wedelia.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Cascades dramatically from 10-inch hanging baskets or tall pedestal planters.",
+    "careGuide": {
+      "sunlight": "Full sun to partial shade; flowers best with 4+ hours of sun.",
+      "watering": "Water 3 times a week; loves monsoon humidity.",
+      "soilAndFertilizer": "Ordinary well-drained soil; minimal fertilizer needed.",
+      "proTip": "Trim trailing runners cleanly along pot edges whenever you want a manicured look."
+    }
+  },
+  {
+    "id": "prod-mysore-clock-vine-lady-s-slipper-vine",
+    "slug": "mysore-clock-vine-lady-s-slipper-vine",
+    "sku": "KN-IND-311",
+    "name": "Mysore Clock Vine (Lady's Slipper Vine)",
+    "botanicalName": "Thunbergia mysorensis",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Pendulous 2-foot garlands of burgundy-and-gold orchid-like blooms",
+    "description": "Native to the Western Ghats of Karnataka, this breathtaking collector's vine hangs from pergolas in dramatic chandeliers of maroon-and-yellow flowers that mesmerize sunbirds.",
+    "image": "/assets/images/plants/mysore-clock-vine-lady-s-slipper-vine.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 16–18 inch pot beneath a high pergola or overhead trellis so racemes hang freely.",
+    "careGuide": {
+      "sunlight": "Bright filtered sunlight or morning sun; protect from scorching dry winds.",
+      "watering": "Keep soil consistently moist; appreciates high humidity.",
+      "soilAndFertilizer": "Rich organic mix with leaf mould, cocopeat, and compost.",
+      "proTip": "Thrives best in Bangalore, Pune, and coastal climates; mist regularly in dry summers."
+    }
+  },
+  {
+    "id": "prod-flame-vine-pyrostegia-sankrant-bel",
+    "slug": "flame-vine-pyrostegia-sankrant-bel",
+    "sku": "KN-IND-312",
+    "name": "Flame Vine (Pyrostegia / Sankrant Bel)",
+    "botanicalName": "Pyrostegia venusta",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Winter curtains of blazing tangerine-orange tubular blossoms",
+    "description": "Called Sankrant Bel because it erupts right around Makar Sankranti, this vigorous climber transforms compound walls and pergolas into solid sheets of fiery orange.",
+    "image": "/assets/images/plants/flame-vine-pyrostegia-sankrant-bel.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Needs a sturdy 16-inch pot and strong grill or pergola support.",
+    "careGuide": {
+      "sunlight": "Full direct sun for heavy winter flowering.",
+      "watering": "Water 2–3 times a week; tolerates brief dryness once mature.",
+      "soilAndFertilizer": "Well-draining garden soil; feed bone meal in autumn before bud set.",
+      "proTip": "Prune back vigorously right after spring blooms fade to keep size manageable."
+    }
+  },
+  {
+    "id": "prod-juhi-jasmine-jui",
+    "slug": "juhi-jasmine-jui",
+    "sku": "KN-IND-313",
+    "name": "Juhi Jasmine (Jui)",
+    "botanicalName": "Jasminum auriculatum",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Delicate starry white clusters with a sweet, lingering traditional perfume",
+    "description": "A cherished Indian fragrant climber and bush prized for gajras and evening puja, bearing airy sprays of petite, intensely perfumed white star flowers from monsoon through winter.",
+    "image": "/assets/images/plants/juhi-jasmine-jui.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 12-inch terracotta pot with a small hoop trellis on a sunny balcony.",
+    "careGuide": {
+      "sunlight": "5–6 hours of direct sunlight daily.",
+      "watering": "Water every 1–2 days in summer; keep soil moist but well-drained.",
+      "soilAndFertilizer": "Fertile garden soil with vermicompost; feed mustard cake monthly.",
+      "proTip": "Lightly prune after winter to encourage dozens of fresh flowering shoots."
+    }
+  },
+  {
+    "id": "prod-chameli-spanish-jasmine",
+    "slug": "chameli-spanish-jasmine",
+    "sku": "KN-IND-314",
+    "name": "Chameli (Spanish Jasmine)",
+    "botanicalName": "Jasminum grandiflorum",
+    "category": "flowers-plants",
+    "subCategory": "Flowering & Balcony",
+    "environment": "outdoor",
+    "tagline": "Graceful scrambling vine with pink-tinged buds and intoxicating white stars",
+    "description": "Celebrated across India as Chameli and prized in traditional perfumery, this airy, weeping jasmine produces large, five-petaled starry blooms with a rich sweet fragrance at dusk.",
+    "image": "/assets/images/plants/chameli-spanish-jasmine.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Pair a 12–14 inch breathable terracotta pot with a balcony railing or arch trellis.",
+    "careGuide": {
+      "sunlight": "Full sun for maximum bud production.",
+      "watering": "Moderate; water when top 1–2 inches of soil dry out.",
+      "soilAndFertilizer": "Well-draining loamy soil enriched with cow dung manure and bone meal.",
+      "proTip": "Pluck spent flowers daily and prune in February for lush monsoon-to-autumn blooms."
+    }
+  },
+  {
+    "id": "prod-marble-queen-pothos",
+    "slug": "marble-queen-pothos",
+    "sku": "KN-IND-315",
+    "name": "Marble Queen Pothos",
+    "botanicalName": "Epipremnum aureum 'Marble Queen'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Creamy-white marbled money plant that brightens shaded corners.",
+    "description": "A prized variegated cultivar of the classic Indian money plant featuring heart-shaped leaves splashed with creamy white and emerald green. Thrives effortlessly in Indian apartments and trails gracefully from shelves or hanging baskets.",
+    "image": "/assets/images/plants/marble-queen-pothos.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a matte charcoal or terracotta hanging pot to make the creamy-white variegation pop.",
+    "careGuide": {
+      "sunlight": "Bright indirect light preserves the white marbling; too little light turns leaves solid green.",
+      "watering": "Water once a week or when the top 2 inches of soil feel dry.",
+      "soilAndFertilizer": "Well-draining cocopeat, perlite, and vermicompost mix; feed monthly with diluted seaweed liquid fertilizer.",
+      "proTip": "Prune leggy vines above a node and root cuttings in water to create a fuller pot."
+    }
+  },
+  {
+    "id": "prod-neon-pothos",
+    "slug": "neon-pothos",
+    "sku": "KN-IND-316",
+    "name": "Neon Pothos",
+    "botanicalName": "Epipremnum aureum 'Neon'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Electric chartreuse foliage that glows in dim Indian rooms.",
+    "description": "Known for its vibrant lime-green, heart-shaped leaves, Neon Pothos adds an instant pop of tropical brightness to bookshelves, study desks, and shaded balconies without demanding fussy care.",
+    "image": "/assets/images/plants/neon-pothos.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks stunning in a deep navy ceramic planter or natural woven cane basket.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light; tolerates medium indoor light with slightly softer lime tones.",
+      "watering": "Water thoroughly when the top inch of soil dries out; avoid soggy roots.",
+      "soilAndFertilizer": "Porous aroid mix of garden soil, cocopeat, and perlite; apply balanced NPK every 4–6 weeks in summer.",
+      "proTip": "Wipe leaves with a damp cloth monthly to keep the neon sheen dust-free."
+    }
+  },
+  {
+    "id": "prod-n-joy-pothos",
+    "slug": "n-joy-pothos",
+    "sku": "KN-IND-317",
+    "name": "N'Joy Pothos",
+    "botanicalName": "Epipremnum aureum 'N'Joy'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Crisp white-and-green variegated compact trailing vine.",
+    "description": "A compact, slow-growing pothos cultivar with distinct patches of pure white and deep green. Ideal for small study desks, bedside tables, and minimalist urban shelves.",
+    "image": "/assets/images/plants/n-joy-pothos.jpg",
+    "priceLabel": "₹279",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "A compact 4-inch white ceramic or pastel stoneware pot highlights its crisp leaf edges.",
+    "careGuide": {
+      "sunlight": "Needs bright filtered light to keep the white variegation crisp and prevent browning.",
+      "watering": "Allow the top 50% of soil to dry before watering; less thirsty than Golden Pothos.",
+      "soilAndFertilizer": "Light, airy potting mix with extra perlite; feed lightly once a month during monsoon and summer.",
+      "proTip": "Avoid harsh afternoon sun, which can scorch the delicate white patches."
+    }
+  },
+  {
+    "id": "prod-manjula-pothos",
+    "slug": "manjula-pothos",
+    "sku": "KN-IND-318",
+    "name": "Manjula Pothos",
+    "botanicalName": "Epipremnum aureum 'Manjula'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Broad, wavy leaves painted in silver, cream, and jade.",
+    "description": "A collector-favorite pothos developed with broad, slightly cupped leaves featuring swirling shades of cream, silver, and green. A statement tabletop or shelf plant in Indian homes.",
+    "image": "/assets/images/plants/manjula-pothos.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "bedroom"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a neutral speckled ceramic pot or brass-finish planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light near an east- or north-facing window keeps variegation rich.",
+      "watering": "Water when the top 2 inches are dry; overwatering causes brown spots on white areas.",
+      "soilAndFertilizer": "Chunky cocopeat, bark, and perlite mix; feed monthly with diluted humic acid or seaweed extract.",
+      "proTip": "Trim back any completely white leaves if the vine slows down, as they lack chlorophyll."
+    }
+  },
+  {
+    "id": "prod-satin-pothos-silver-vine",
+    "slug": "satin-pothos-silver-vine",
+    "sku": "KN-IND-319",
+    "name": "Satin Pothos (Silver Vine)",
+    "botanicalName": "Scindapsus pictus 'Argyraeus'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Velvety matte-green leaves dusted with metallic silver.",
+    "description": "Often called Silk Pothos in Indian nurseries, this trailing vine boasts thick, velvety dark-green leaves speckled with shimmering silver markings that catch indoor ambient light.",
+    "image": "/assets/images/plants/satin-pothos-silver-vine.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a matte black or slate-grey planter to accentuate the silver speckles.",
+    "careGuide": {
+      "sunlight": "Prefers bright to medium indirect light; tolerates shaded corners better than variegated pothos.",
+      "watering": "Wait until leaves slightly curl inward or the top 2 inches of soil dry out.",
+      "soilAndFertilizer": "Well-draining aroid mix; fertilize lightly once every 6 weeks.",
+      "proTip": "Let it climb a moss pole for larger leaves or trail freely from a wall planter."
+    }
+  },
+  {
+    "id": "prod-monstera-adansonii-swiss-cheese-vine",
+    "slug": "monstera-adansonii-swiss-cheese-vine",
+    "sku": "KN-IND-320",
+    "name": "Monstera Adansonii (Swiss Cheese Vine)",
+    "botanicalName": "Monstera adansonii",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Iconic perforated trailing vine for modern tropical interiors.",
+    "description": "Beloved by Indian plant enthusiasts for its natural oval fenestrations, this fast-growing climbing aroid brings effortless jungle texture to living rooms and shaded balconies.",
+    "image": "/assets/images/plants/monstera-adansonii-swiss-cheese-vine.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Grow in a terracotta pot with a coir moss stick so aerial roots can anchor and climb.",
+    "careGuide": {
+      "sunlight": "Bright indirect light encourages larger leaves and more dramatic holes.",
+      "watering": "Keep soil lightly moist but never waterlogged; water twice a week in peak summer.",
+      "soilAndFertilizer": "Chunky mix of cocopeat, pine bark, perlite, and vermicompost; feed biweekly in growing season.",
+      "proTip": "Mist occasionally during dry North Indian summers to prevent crispy leaf tips."
+    }
+  },
+  {
+    "id": "prod-rhaphidophora-tetrasperma-mini-monstera",
+    "slug": "rhaphidophora-tetrasperma-mini-monstera",
+    "sku": "KN-IND-321",
+    "name": "Rhaphidophora Tetrasperma (Mini Monstera)",
+    "botanicalName": "Rhaphidophora tetrasperma",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Compact split-leaf climber with Monstera charm for small spaces.",
+    "description": "Despite its nickname, this fast-growing Malaysian aroid stays compact enough for apartments while delivering dramatic, deeply split leaves that scale up a moss pole quickly.",
+    "image": "/assets/images/plants/rhaphidophora-tetrasperma-mini-monstera.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Use a tall, stable ceramic pot paired with a slender bamboo or coir trellis.",
+    "careGuide": {
+      "sunlight": "Bright, filtered light keeps internodes tight and leaf splits pronounced.",
+      "watering": "Water when the top 1–2 inches of potting mix feel dry to the touch.",
+      "soilAndFertilizer": "Aerated aroid mix with charcoal, perlite, and cocopeat; feed monthly with liquid NPK.",
+      "proTip": "Pinch the top growing tip if it gets too tall to encourage bushy side shoots."
+    }
+  },
+  {
+    "id": "prod-philodendron-brasil",
+    "slug": "philodendron-brasil",
+    "sku": "KN-IND-322",
+    "name": "Philodendron Brasil",
+    "botanicalName": "Philodendron hederaceum 'Brasil'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Heart-shaped leaves painted in emerald, lime, and gold.",
+    "description": "A resilient, fast-trailing philodendron featuring glossy heart-shaped leaves with vibrant yellow-green central stripes. Thrives in hanging planters and AC rooms alike.",
+    "image": "/assets/images/plants/philodendron-brasil.jpg",
+    "priceLabel": "₹279",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Hang in a macrame planter or terracotta bowl to show off its cascading bicolor trails.",
+    "careGuide": {
+      "sunlight": "Medium to bright indirect light keeps the golden-lime variegation bold.",
+      "watering": "Water once a week when the top 2 inches of soil dry out.",
+      "soilAndFertilizer": "Cocopeat, perlite, and compost blend; feed monthly during spring and monsoon.",
+      "proTip": "Rotate the pot every two weeks so all sides receive even light."
+    }
+  },
+  {
+    "id": "prod-philodendron-pink-princess",
+    "slug": "philodendron-pink-princess",
+    "sku": "KN-IND-323",
+    "name": "Philodendron Pink Princess",
+    "botanicalName": "Philodendron erubescens 'Pink Princess'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Collector aroid with dark burgundy leaves and bubblegum-pink splashes.",
+    "description": "Once an ultra-rare collector's gem, now tissue-cultured in Indian nurseries. Its deep chocolate-green foliage contrasted with vivid pink variegation makes it a prized centerpiece.",
+    "image": "/assets/images/plants/philodendron-pink-princess.jpg",
+    "priceLabel": "₹899",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "collector",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a sleek off-white or blush-toned ceramic pot with a subtle moss pole.",
+    "careGuide": {
+      "sunlight": "Needs bright indirect light (never harsh direct sun) to sustain pink variegation.",
+      "watering": "Keep soil evenly moist but airy; water when the top 1.5 inches dry out.",
+      "soilAndFertilizer": "Chunky aroid substrate with orchid bark, perlite, charcoal, and cocopeat; feed biweekly at half strength.",
+      "proTip": "Keep humidity above 55% so new unfurling leaves don't get stuck in their sheaths."
+    }
+  },
+  {
+    "id": "prod-philodendron-xanadu",
+    "slug": "philodendron-xanadu",
+    "sku": "KN-IND-324",
+    "name": "Philodendron Xanadu",
+    "botanicalName": "Thaumatophyllum xanadu",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Sculptural, deeply lobed tropical shrub for floor corners.",
+    "description": "A dense, self-heading philodendron forming a lush mound of deeply lobed, glossy green leaves. Equally at home in bright living room corners and shaded verandah gardens.",
+    "image": "/assets/images/plants/philodendron-xanadu.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a wide 10-inch fluted terracotta or concrete floor planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or morning sun/partial shade on a balcony.",
+      "watering": "Water twice weekly in summer and weekly in winter; ensure good drainage.",
+      "soilAndFertilizer": "Rich, well-draining garden soil with cocopeat and vermicompost; feed monthly.",
+      "proTip": "Remove older yellowing outer fronds at the base to keep the rosette tidy."
+    }
+  },
+  {
+    "id": "prod-philodendron-prince-of-orange",
+    "slug": "philodendron-prince-of-orange",
+    "sku": "KN-IND-325",
+    "name": "Philodendron Prince of Orange",
+    "botanicalName": "Philodendron 'Prince of Orange'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Self-heading rosette whose new leaves emerge fiery copper-orange.",
+    "description": "A compact, non-climbing philodendron celebrated for its color-shifting foliage: new leaves unfurl bright tangerine-orange before maturing through apricot into deep emerald green.",
+    "image": "/assets/images/plants/philodendron-prince-of-orange.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "bedroom"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Contrast the fiery new leaves with a matte olive-green or dark slate ceramic pot.",
+    "careGuide": {
+      "sunlight": "Bright indirect light produces the most intense copper-orange new growth.",
+      "watering": "Water when the top 2 inches of soil are dry; avoid standing water in the saucer.",
+      "soilAndFertilizer": "Loose cocopeat, perlite, and compost mix; apply balanced liquid fertilizer monthly.",
+      "proTip": "Keep away from cold AC drafts to maintain steady, colorful leaf production."
+    }
+  },
+  {
+    "id": "prod-philodendron-micans-velvet-leaf",
+    "slug": "philodendron-micans-velvet-leaf",
+    "sku": "KN-IND-326",
+    "name": "Philodendron Micans (Velvet Leaf)",
+    "botanicalName": "Philodendron hederaceum var. hederaceum 'Micans'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Iridescent bronze-velvet heart leaves with a coppery underside.",
+    "description": "A stunning trailing philodendron whose soft, velvety leaves shift from deep olive-green to iridescent bronze depending on the angle of light.",
+    "image": "/assets/images/plants/philodendron-micans-velvet-leaf.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a warm terracotta or brass-accented hanging planter.",
+    "careGuide": {
+      "sunlight": "Medium to bright indirect light preserves its velvety bronze sheen.",
+      "watering": "Water when the top 2 inches of soil feel dry.",
+      "soilAndFertilizer": "Chunky, well-draining aroid mix; feed once a month with diluted organic fertilizer.",
+      "proTip": "Avoid misting leaves under direct light, as droplets can spot the velvety surface."
+    }
+  },
+  {
+    "id": "prod-calathea-makoyana-peacock-plant",
+    "slug": "calathea-makoyana-peacock-plant",
+    "sku": "KN-IND-327",
+    "name": "Calathea Makoyana (Peacock Plant)",
+    "botanicalName": "Goeppertia makoyana",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Feather-patterned prayer leaves that fold upward every night.",
+    "description": "Named for its intricate dark-green peacock-feather markings on silvery-green leaves with purple undersides. Completely pet-safe and responsive to day-night light cycles.",
+    "image": "/assets/images/plants/calathea-makoyana-peacock-plant.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "A plum or cream ceramic pot echoes the burgundy undersides of its leaves.",
+    "careGuide": {
+      "sunlight": "Medium to low indirect light; direct sun fades the delicate feather patterns.",
+      "watering": "Keep soil consistently lightly moist using filtered or RO water to prevent tip burn.",
+      "soilAndFertilizer": "Moisture-retentive yet airy cocopeat and perlite mix; feed monthly at half strength.",
+      "proTip": "Use RO or rainwater rather than hard tap water to avoid crispy brown leaf edges."
+    }
+  },
+  {
+    "id": "prod-calathea-medallion",
+    "slug": "calathea-medallion",
+    "sku": "KN-IND-328",
+    "name": "Calathea Medallion",
+    "botanicalName": "Goeppertia veitchiana 'Medallion'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Painterly broad leaves with concentric emerald and silver rings.",
+    "description": "One of the showiest prayer plants sold in Indian nurseries, featuring broad, rounded leaves brushed with feathery silver-green medallions above and rich maroon beneath.",
+    "image": "/assets/images/plants/calathea-medallion.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Place in a wide ceramic planter with a pebble humidity tray underneath.",
+    "careGuide": {
+      "sunlight": "Soft, dappled indoor light; keep out of direct afternoon sun.",
+      "watering": "Water when the top inch feels slightly dry; never let the rootball dry out completely.",
+      "soilAndFertilizer": "Cocopeat, perlite, and leaf mold mix; feed lightly once a month during monsoon and summer.",
+      "proTip": "Group with other foliage plants to naturally boost ambient humidity."
+    }
+  },
+  {
+    "id": "prod-calathea-rattlesnake",
+    "slug": "calathea-rattlesnake",
+    "sku": "KN-IND-329",
+    "name": "Calathea Rattlesnake",
+    "botanicalName": "Goeppertia insignis",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Wavy lance-shaped leaves with bold dark-green spots and purple backs.",
+    "description": "Hardier than most Calatheas, the Rattlesnake Plant grows upright with long, ruffled lime-green leaves patterned in alternating dark-green blotches and velvety purple undersides.",
+    "image": "/assets/images/plants/calathea-rattlesnake.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks sleek in a tall cylindrical white or terracotta planter.",
+    "careGuide": {
+      "sunlight": "Thrives in medium to low indirect light.",
+      "watering": "Keep evenly moist with filtered water; tolerates slightly drier air than Medallion.",
+      "soilAndFertilizer": "Well-draining cocopeat and vermicompost blend; feed every 4–6 weeks.",
+      "proTip": "Don't be alarmed when the leaves stand upright at dusk—that's its natural prayer movement."
+    }
+  },
+  {
+    "id": "prod-calathea-zebrina-zebra-plant",
+    "slug": "calathea-zebrina-zebra-plant",
+    "sku": "KN-IND-330",
+    "name": "Calathea Zebrina (Zebra Plant)",
+    "botanicalName": "Goeppertia zebrina",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Plush, velvety emerald leaves with lime-green zebra stripes.",
+    "description": "Prized for its touchably soft, velvet-textured foliage marked with alternating light and dark green stripes. Adds lush rainforest drama to shaded living rooms.",
+    "image": "/assets/images/plants/calathea-zebrina-zebra-plant.jpg",
+    "priceLabel": "₹429",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a textured stoneware or cane-wrapped pot to complement its velvety leaves.",
+    "careGuide": {
+      "sunlight": "Filtered indirect light or shaded room corners.",
+      "watering": "Maintain even moisture using RO water; avoid soggy soil.",
+      "soilAndFertilizer": "Rich cocopeat, perlite, and compost mix; fertilize gently once a month.",
+      "proTip": "Dust leaves gently with a soft dry brush instead of wiping hard, to protect the velvet."
+    }
+  },
+  {
+    "id": "prod-aglaonema-pink-dalmatian",
+    "slug": "aglaonema-pink-dalmatian",
+    "sku": "KN-IND-331",
+    "name": "Aglaonema Pink Dalmatian",
+    "botanicalName": "Aglaonema 'Pink Dalmatian'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Glossy green leaves speckled with playful bubblegum-pink spots.",
+    "description": "A low-maintenance Chinese Evergreen cultivar featuring lush green foliage dappled with bright pink-and-cream spots. Thrives in low-light Indian bedrooms and AC offices.",
+    "image": "/assets/images/plants/aglaonema-pink-dalmatian.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "A matte white or soft grey pot lets the pink speckles take center stage.",
+    "careGuide": {
+      "sunlight": "Medium to bright indirect light intensifies the pink spots; tolerates low light well.",
+      "watering": "Water once a week when the top 2 inches of soil are dry.",
+      "soilAndFertilizer": "Well-draining cocopeat, perlite, and garden soil mix; feed every 6 weeks.",
+      "proTip": "Snip off small spathe flowers if they appear so the plant puts energy into colorful leaves."
+    }
+  },
+  {
+    "id": "prod-aglaonema-snow-white",
+    "slug": "aglaonema-snow-white",
+    "sku": "KN-IND-332",
+    "name": "Aglaonema Snow White",
+    "botanicalName": "Aglaonema 'Snow White'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Crisp white-speckled foliage that brightens dim office desks.",
+    "description": "A hardy, air-purifying Chinese Evergreen with broad dark-green leaves heavily frosted in snowy white. One of the most reliable indoor plants for Indian homes and workspaces.",
+    "image": "/assets/images/plants/aglaonema-snow-white.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a sleek black or terracotta pot for crisp contrast.",
+    "careGuide": {
+      "sunlight": "Thrives in low to medium indirect light; avoid harsh direct sun.",
+      "watering": "Allow the top 2 inches of soil to dry between waterings.",
+      "soilAndFertilizer": "Loose, aerated potting mix; apply slow-release or liquid fertilizer once a month.",
+      "proTip": "Extremely forgiving of occasional missed waterings and indoor AC."
+    }
+  },
+  {
+    "id": "prod-aglaonema-emerald-bay",
+    "slug": "aglaonema-emerald-bay",
+    "sku": "KN-IND-333",
+    "name": "Aglaonema Emerald Bay",
+    "botanicalName": "Aglaonema 'Emerald Bay'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Lush silver-and-jade foliage built for low-light corners.",
+    "description": "A vigorous, bushy Aglaonema with large lance-shaped leaves combining deep emerald edges and silvery-grey centers. Handles dim hallways and office cabins effortlessly.",
+    "image": "/assets/images/plants/aglaonema-emerald-bay.jpg",
+    "priceLabel": "₹329",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal in a self-watering tabletop pot or brushed ceramic floor planter.",
+    "careGuide": {
+      "sunlight": "Grows happily in low to medium indirect indoor light.",
+      "watering": "Water weekly or when the top half of the pot feels dry.",
+      "soilAndFertilizer": "Well-draining cocopeat and compost mix; feed every 6–8 weeks.",
+      "proTip": "Great starter plant for windowless corners lit only by warm indoor LEDs."
+    }
+  },
+  {
+    "id": "prod-ficus-benjamina-weeping-fig",
+    "slug": "ficus-benjamina-weeping-fig",
+    "sku": "KN-IND-334",
+    "name": "Ficus Benjamina (Weeping Fig)",
+    "botanicalName": "Ficus benjamina",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Graceful miniature indoor tree with arching glossy foliage.",
+    "description": "A timeless Indian nursery staple often braided at the trunk, Ficus Benjamina forms an elegant indoor tree with cascading branches of small, glossy green leaves.",
+    "image": "/assets/images/plants/ficus-benjamina-weeping-fig.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a heavy 10- to 12-inch terracotta or stone planter to anchor its canopy.",
+    "careGuide": {
+      "sunlight": "Needs bright indirect light near a window or shaded balcony.",
+      "watering": "Water when the top 2 inches of soil dry out; keep a consistent routine.",
+      "soilAndFertilizer": "Rich garden soil with vermicompost and sand; feed monthly in spring and monsoon.",
+      "proTip": "Pick one bright spot and leave it there—Weeping Figs drop leaves if moved frequently."
+    }
+  },
+  {
+    "id": "prod-ficus-elastica-tineke",
+    "slug": "ficus-elastica-tineke",
+    "sku": "KN-IND-335",
+    "name": "Ficus Elastica Tineke",
+    "botanicalName": "Ficus elastica 'Tineke'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Painterly rubber plant in cream, sage green, and soft blush.",
+    "description": "A showstopping variegated rubber tree featuring thick, leathery leaves marbled in creamy white, olive green, and rosy-pink new growth. Elevates modern Indian living rooms.",
+    "image": "/assets/images/plants/ficus-elastica-tineke.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a warm beige or terracotta floor planter to echo its rosy-cream tones.",
+    "careGuide": {
+      "sunlight": "Needs bright indirect light to keep the creamy variegation crisp and vibrant.",
+      "watering": "Water every 7–10 days when the top 2–3 inches of soil are dry.",
+      "soilAndFertilizer": "Well-draining mix of cocopeat, perlite, and compost; feed monthly in summer.",
+      "proTip": "Wipe its broad leaves regularly so they can photosynthesize efficiently."
+    }
+  },
+  {
+    "id": "prod-ficus-elastica-ruby",
+    "slug": "ficus-elastica-ruby",
+    "sku": "KN-IND-336",
+    "name": "Ficus Elastica Ruby",
+    "botanicalName": "Ficus elastica 'Ruby'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Striking rubber plant flushed with ruby-pink and cream marbling.",
+    "description": "Closely related to Tineke but bolder in color, Ruby Rubber Plant unfurls vivid crimson-pink new leaves that mature into rich green, cream, and rose variegation.",
+    "image": "/assets/images/plants/ficus-elastica-ruby.jpg",
+    "priceLabel": "₹549",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a minimalist off-white or charcoal ceramic pot.",
+    "careGuide": {
+      "sunlight": "Bright indirect light brings out the richest ruby-pink leaf margins.",
+      "watering": "Allow top 2–3 inches of soil to dry between waterings; never leave waterlogged.",
+      "soilAndFertilizer": "Aerated potting mix with perlite and bark; fertilize monthly during active growth.",
+      "proTip": "Notch or prune the main stem in spring to encourage fuller branching."
+    }
+  },
+  {
+    "id": "prod-rhapis-palm-lady-palm",
+    "slug": "rhapis-palm-lady-palm",
+    "sku": "KN-IND-337",
+    "name": "Rhapis Palm (Lady Palm)",
+    "botanicalName": "Rhapis excelsa",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Architectural, pet-safe fan palm for shaded living rooms.",
+    "description": "A slow-growing, multi-stemmed bamboo-like palm with dark glossy fan-shaped fronds. Widely favored in Indian homes and lobbies for its durability and air-purifying power.",
+    "image": "/assets/images/plants/rhapis-palm-lady-palm.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks regal in a tall ceramic, brass, or concrete floor planter.",
+    "careGuide": {
+      "sunlight": "Thrives in medium to low indirect light; shield from harsh afternoon sun.",
+      "watering": "Water twice a week in summer, weekly in winter; dislikes bone-dry soil.",
+      "soilAndFertilizer": "Loamy garden soil with cocopeat and vermicompost; feed every 2 months.",
+      "proTip": "Trim any brown frond tips cleanly at an angle following the natural leaf shape."
+    }
+  },
+  {
+    "id": "prod-parlor-palm-chamaedorea",
+    "slug": "parlor-palm-chamaedorea",
+    "sku": "KN-IND-338",
+    "name": "Parlor Palm (Chamaedorea)",
+    "botanicalName": "Chamaedorea elegans",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Compact, feathery, pet-friendly palm for desks and bedrooms.",
+    "description": "A dainty, slow-growing indoor palm with delicate arching green fronds that stay tabletop-sized for years. Safe for cats and dogs and tolerant of dim indoor light.",
+    "image": "/assets/images/plants/parlor-palm-chamaedorea.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom",
+      "living-room"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a 6-inch terracotta or ribbed ceramic tabletop pot.",
+    "careGuide": {
+      "sunlight": "Prefers low to medium indirect light; direct sun bleaches the delicate fronds.",
+      "watering": "Water when the top inch of soil feels dry; avoid soggy saucers.",
+      "soilAndFertilizer": "Light cocopeat and perlite mix; feed lightly once every 6 weeks.",
+      "proTip": "Mist fronds occasionally in dry weather to keep spider mites away."
+    }
+  },
+  {
+    "id": "prod-kentia-palm",
+    "slug": "kentia-palm",
+    "sku": "KN-IND-339",
+    "name": "Kentia Palm",
+    "botanicalName": "Howea forsteriana",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Elegant, arching luxury palm that thrives in low indoor light.",
+    "description": "A prized, graceful indoor palm with slender stems and sweeping dark-green feathery fronds. More tolerant of shade and dry AC air than Areca palms, making it ideal for upscale interiors.",
+    "image": "/assets/images/plants/kentia-palm.jpg",
+    "priceLabel": "₹999",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Elevate in a tall matte white or woven seagrass floor planter.",
+    "careGuide": {
+      "sunlight": "Adapts beautifully to low or medium indirect indoor light.",
+      "watering": "Water when the top 2 inches of soil dry out; dislikes overwatering.",
+      "soilAndFertilizer": "Well-draining sandy loam with cocopeat; feed 3–4 times a year.",
+      "proTip": "Keep slightly root-bound—Kentia Palms resent frequent repotting."
+    }
+  },
+  {
+    "id": "prod-ruffled-fan-palm-licuala",
+    "slug": "ruffled-fan-palm-licuala",
+    "sku": "KN-IND-340",
+    "name": "Ruffled Fan Palm (Licuala)",
+    "botanicalName": "Licuala grandis",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Pleated circular fan leaves with scalloped tropical edges.",
+    "description": "A striking collector palm featuring glossy, accordion-pleated circular fronds that look like sculpted green parasols. Thrives in humid coastal Indian cities and shaded verandas.",
+    "image": "/assets/images/plants/ruffled-fan-palm-licuala.jpg",
+    "priceLabel": "₹799",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Showcase in a wide, understated stone or terracotta planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or dappled shade; direct sun scorches the pleated fans.",
+      "watering": "Keep soil consistently lightly moist, never soggy.",
+      "soilAndFertilizer": "Rich organic soil with cocopeat and perlite; feed monthly during monsoon and summer.",
+      "proTip": "Protect from strong hot winds and mist regularly in dry inland climates."
+    }
+  },
+  {
+    "id": "prod-bamboo-palm",
+    "slug": "bamboo-palm",
+    "sku": "KN-IND-341",
+    "name": "Bamboo Palm",
+    "botanicalName": "Chamaedorea seifrizii",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Clustering reed-like palm that ranks top for indoor air purification.",
+    "description": "A lush, multi-stemmed palm with slender green bamboo-like canes and airy feathery fronds. Naturally humidifies dry rooms and filters indoor toxins effectively.",
+    "image": "/assets/images/plants/bamboo-palm.jpg",
+    "priceLabel": "₹549",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Use a sturdy 10-inch ceramic or fiberstone floor pot for privacy screening.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or shaded balcony corners.",
+      "watering": "Water twice weekly in warm weather so soil stays lightly moist.",
+      "soilAndFertilizer": "Well-draining loamy mix; apply organic palm fertilizer every 2 months.",
+      "proTip": "Wipe or shower the fronds monthly to keep them lush and pest-free."
+    }
+  },
+  {
+    "id": "prod-ponytail-palm",
+    "slug": "ponytail-palm",
+    "sku": "KN-IND-342",
+    "name": "Ponytail Palm",
+    "botanicalName": "Beaucarnea recurvata",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Sculptural bulbous trunk crowned with cascading curly ribbons.",
+    "description": "Actually a drought-tolerant succulent rather than a true palm, this conversation-starter stores water in its elephant-foot trunk and sends out fountains of slender, arching leaves.",
+    "image": "/assets/images/plants/ponytail-palm.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a shallow terracotta bowl to highlight its bulbous caudex base.",
+    "careGuide": {
+      "sunlight": "Loves bright indirect light or a sunny windowsill/balcony spot.",
+      "watering": "Water sparingly every 10–14 days once the soil is completely dry.",
+      "soilAndFertilizer": "Gritty cactus/succulent mix with coarse sand and perlite; feed twice a year.",
+      "proTip": "Never overwater—its swollen trunk holds plenty of reserve moisture."
+    }
+  },
+  {
+    "id": "prod-sago-palm-cycas",
+    "slug": "sago-palm-cycas",
+    "sku": "KN-IND-343",
+    "name": "Sago Palm (Cycas)",
+    "botanicalName": "Cycas revoluta",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Prehistoric rosette of stiff, symmetrical feathery fronds.",
+    "description": "An architectural, slow-growing cycad widely used in Indian homes and courtyards. Its rugged pineapple-like trunk and symmetrical crown of glossy dark-green fronds bring timeless structure.",
+    "image": "/assets/images/plants/sago-palm-cycas.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Best in a heavy concrete, stone, or thick terracotta pot; keep out of reach of pets.",
+    "careGuide": {
+      "sunlight": "Bright light indoors or partial-to-full sun on an open balcony.",
+      "watering": "Allow soil to dry out well between waterings; drought-tolerant once established.",
+      "soilAndFertilizer": "Sandy, fast-draining soil; feed in spring with balanced fertilizer.",
+      "proTip": "Wait for a flush of new fronds once a year—don't prune until old fronds fully yellow."
+    }
+  },
+  {
+    "id": "prod-maidenhair-fern",
+    "slug": "maidenhair-fern",
+    "sku": "KN-IND-344",
+    "name": "Maidenhair Fern",
+    "botanicalName": "Adiantum raddianum",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Lacy, fan-shaped emerald leaflets on delicate black stems.",
+    "description": "A romantic, airy fern with wiry jet-black stems and delicate bright-green pinnae that flutter in the slightest breeze. Loves humid Indian bathrooms and shaded indoor nooks.",
+    "image": "/assets/images/plants/maidenhair-fern.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Use a self-watering ceramic pot or glazed terracotta planter to retain moisture.",
+    "careGuide": {
+      "sunlight": "Soft, indirect light or shaded room corners; zero direct sun.",
+      "watering": "Never let soil dry out completely; keep evenly moist like a wrung-out sponge.",
+      "soilAndFertilizer": "Moisture-retentive cocopeat, leaf mold, and perlite; feed monthly at quarter strength.",
+      "proTip": "If fronds dry up, cut them to the base and keep watering—new fiddleheads will sprout."
+    }
+  },
+  {
+    "id": "prod-bird-s-nest-fern",
+    "slug": "bird-s-nest-fern",
+    "sku": "KN-IND-345",
+    "name": "Bird's Nest Fern",
+    "botanicalName": "Asplenium nidus",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Wavy apple-green rosette that thrives in shaded bathrooms and rooms.",
+    "description": "Unlike feathery ferns, Bird's Nest Fern grows broad, rippling banana-like fronds in a neat central rosette. Pet-friendly and adaptable to low-light Indian interiors.",
+    "image": "/assets/images/plants/bird-s-nest-fern.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a textured concrete or ceramic pot; avoid pouring water into the central crown.",
+    "careGuide": {
+      "sunlight": "Low to medium indirect light; direct sun yellows the glossy fronds.",
+      "watering": "Water around the edges of the soil when the top inch dries, never into the center nest.",
+      "soilAndFertilizer": "Chunky cocopeat, bark, and perlite mix; feed monthly with diluted liquid fertilizer.",
+      "proTip": "More humidity makes the fronds delightfully wavy and ruffled."
+    }
+  },
+  {
+    "id": "prod-staghorn-fern",
+    "slug": "staghorn-fern",
+    "sku": "KN-IND-346",
+    "name": "Staghorn Fern",
+    "botanicalName": "Platycerium bifurcatum",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Living wall sculpture with antler-shaped epiphytic fronds.",
+    "description": "A dramatic epiphytic fern featuring shield fronds at the base and arching, antler-like fertile fronds. Can be grown in hanging baskets or mounted on wooden plaques as living wall art.",
+    "image": "/assets/images/plants/staghorn-fern.jpg",
+    "priceLabel": "₹699",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Mount on a teak wood plaque with sphagnum moss or grow in a slatted orchid basket.",
+    "careGuide": {
+      "sunlight": "Bright filtered light; morning sun on a shaded balcony is ideal.",
+      "watering": "Soak the rootball or moss mount in water for 10–15 minutes once a week.",
+      "soilAndFertilizer": "Needs no regular soil—use sphagnum moss and orchid bark; mist with weak fertilizer monthly.",
+      "proTip": "Do not remove the brown papery shield fronds at the base; they protect the roots."
+    }
+  },
+  {
+    "id": "prod-asparagus-fern",
+    "slug": "asparagus-fern",
+    "sku": "KN-IND-347",
+    "name": "Asparagus Fern",
+    "botanicalName": "Asparagus setaceus",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Cloud-like, feathery plumosa foliage for airy tabletops and balconies.",
+    "description": "Soft, mist-like green plumes give this classic Indian nursery favorite an ethereal texture. Works wonderfully in hanging pots, shaded balconies, and bright indoor windowsills.",
+    "image": "/assets/images/plants/asparagus-fern.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "A simple terracotta pot or hanging wire basket with coir liner suits its airy form.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or partial balcony shade.",
+      "watering": "Keep soil lightly moist; water 2–3 times a week in peak Indian summer.",
+      "soilAndFertilizer": "Well-draining garden soil with cocopeat and compost; feed monthly.",
+      "proTip": "Trim out any yellowing stems at soil level to keep the cloud-like canopy fresh."
+    }
+  },
+  {
+    "id": "prod-table-kamini-dwarf-orange-jasmine",
+    "slug": "table-kamini-dwarf-orange-jasmine",
+    "sku": "KN-IND-348",
+    "name": "Table Kamini (Dwarf Orange Jasmine)",
+    "botanicalName": "Murraya paniculata 'Minima'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Dense, bonsai-like mound of tiny glossy leaves loved in Indian homes.",
+    "description": "A beloved dwarf cultivar of Indian Kamini that naturally forms a compact, cloud-pruned green dome. Thrives on bright windowsills, study desks, and sunny balconies.",
+    "image": "/assets/images/plants/table-kamini-dwarf-orange-jasmine.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a shallow ceramic bonsai tray or classic terracotta pot.",
+    "careGuide": {
+      "sunlight": "Needs bright indirect light or 2–3 hours of gentle morning sun daily.",
+      "watering": "Water when the top inch of soil feels dry; avoid letting it wilt.",
+      "soilAndFertilizer": "Well-draining loamy soil with vermicompost; feed monthly with organic compost.",
+      "proTip": "Lightly trim stray shoots to preserve its neat, manicured cushion shape."
+    }
+  },
+  {
+    "id": "prod-ming-aralia",
+    "slug": "ming-aralia",
+    "sku": "KN-IND-349",
+    "name": "Ming Aralia",
+    "botanicalName": "Polyscias fruticosa",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Sculptural bonsai-like stems with feathery parsley-cut foliage.",
+    "description": "An elegant, woody-stemmed indoor shrub with delicate, deeply divided emerald leaves that lend an instant Zen aesthetic to living rooms, foyers, and shaded balconies.",
+    "image": "/assets/images/plants/ming-aralia.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks refined in a glazed ceramic bonsai pot or tall stoneware cylinder.",
+    "careGuide": {
+      "sunlight": "Bright indirect light keeps foliage dense and prevents stem stretching.",
+      "watering": "Water when the top 1–2 inches of soil dry out; avoid wet feet.",
+      "soilAndFertilizer": "Porous garden soil, cocopeat, and sand mix; feed every 4–6 weeks.",
+      "proTip": "Avoid sudden temperature swings or placing directly under an AC vent."
+    }
+  },
+  {
+    "id": "prod-balfour-aralia",
+    "slug": "balfour-aralia",
+    "sku": "KN-IND-350",
+    "name": "Balfour Aralia",
+    "botanicalName": "Polyscias balfouriana",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Rounded, creamy-edged leaves on sturdy upright woody canes.",
+    "description": "A popular Indian office and home plant featuring glossy, coin-shaped leaves edged in creamy white. Grows upright and compact, making it effortless to style in corners.",
+    "image": "/assets/images/plants/balfour-aralia.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a matte charcoal or terracotta pot to highlight the cream leaf margins.",
+    "careGuide": {
+      "sunlight": "Bright indirect light preserves the crisp white-bordered variegation.",
+      "watering": "Water when the top 2 inches of potting mix feel dry.",
+      "soilAndFertilizer": "Well-draining cocopeat and compost mix; feed monthly in growing season.",
+      "proTip": "Pinch growing tips in spring to encourage a fuller, bushier crown."
+    }
+  },
+  {
+    "id": "prod-dracaena-fragrans-corn-plant",
+    "slug": "dracaena-fragrans-corn-plant",
+    "sku": "KN-IND-351",
+    "name": "Dracaena Fragrans (Corn Plant)",
+    "botanicalName": "Dracaena fragrans 'Massangeana'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Bold cane-stemmed indoor tree with golden-striped arching leaves.",
+    "description": "Often sold as Mass Cane in Indian nurseries, this architectural air purifier features thick woody canes topped with rosettes of broad green leaves painted with a sunny lime-gold center stripe.",
+    "image": "/assets/images/plants/dracaena-fragrans-corn-plant.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Anchor in a heavy 10-inch ceramic or stone floor planter.",
+    "careGuide": {
+      "sunlight": "Adapts to low or medium indirect light; bright filtered light keeps stripes vivid.",
+      "watering": "Water every 7–10 days using filtered water when the top 2 inches dry out.",
+      "soilAndFertilizer": "Fast-draining cocopeat and perlite mix; feed once every 6–8 weeks.",
+      "proTip": "Sensitive to fluoride in tap water—use RO water if leaf tips turn brown."
+    }
+  },
+  {
+    "id": "prod-dracaena-compacta-janet-craig",
+    "slug": "dracaena-compacta-janet-craig",
+    "sku": "KN-IND-352",
+    "name": "Dracaena Compacta (Janet Craig)",
+    "botanicalName": "Dracaena deremensis 'Compacta'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Tight, pineapple-like rosette of glossy deep-green leaves.",
+    "description": "A ultra-compact, slow-growing Dracaena with dense spirals of dark emerald foliage. Built for low-light bedrooms, study desks, and air-conditioned offices.",
+    "image": "/assets/images/plants/dracaena-compacta-janet-craig.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom",
+      "living-room"
+    ],
+    "light": "low-light",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks sharp in a minimalist white or brushed-metal desktop planter.",
+    "careGuide": {
+      "sunlight": "Thrives in low to medium indirect light; keep out of direct sun.",
+      "watering": "Water sparingly every 7–10 days; prefers slightly dry soil over soggy roots.",
+      "soilAndFertilizer": "Light, porous potting mix; feed lightly once every 2 months.",
+      "proTip": "One of the best plants for beginners who tend to forget watering."
+    }
+  },
+  {
+    "id": "prod-cordyline-fruticosa-ti-plant",
+    "slug": "cordyline-fruticosa-ti-plant",
+    "sku": "KN-IND-353",
+    "name": "Cordyline Fruticosa (Ti Plant)",
+    "botanicalName": "Cordyline fruticosa",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Fiery magenta, burgundy, and emerald tropical palm-like foliage.",
+    "description": "Known as the Good Luck Plant across Indian nurseries, Cordyline brings dramatic splashes of hot pink, crimson, and deep burgundy to bright living rooms and verandas.",
+    "image": "/assets/images/plants/cordyline-fruticosa-ti-plant.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Contrast the vibrant crimson leaves with a crisp white or stone-grey planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or morning sun keeps the pink and red pigments intense.",
+      "watering": "Keep soil lightly moist; water twice a week in summer.",
+      "soilAndFertilizer": "Well-draining garden soil with compost and cocopeat; feed monthly.",
+      "proTip": "Mist leaves regularly to keep red spider mites at bay during dry summers."
+    }
+  },
+  {
+    "id": "prod-green-spider-plant",
+    "slug": "green-spider-plant",
+    "sku": "KN-IND-354",
+    "name": "Green Spider Plant",
+    "botanicalName": "Chlorophytum comosum 'Green'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Lush solid-emerald arching blades with cascading baby plantlets.",
+    "description": "The solid-green cousin of the variegated spider plant, prized for its rapid growth, pet-safe foliage, and exceptional ability to filter indoor formaldehyde and xylene.",
+    "image": "/assets/images/plants/green-spider-plant.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "bedroom",
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Hang in a white or terracotta basket so its baby spiderettes can cascade freely.",
+    "careGuide": {
+      "sunlight": "Bright indirect light encourages abundant baby plantlets; tolerates low light.",
+      "watering": "Water when the top inch of soil dries; fleshy roots store extra moisture.",
+      "soilAndFertilizer": "All-purpose cocopeat and compost mix; feed monthly during monsoon and summer.",
+      "proTip": "Snip off baby plantlets once they grow roots and pot them up as gifts."
+    }
+  },
+  {
+    "id": "prod-chinese-money-plant-pilea",
+    "slug": "chinese-money-plant-pilea",
+    "sku": "KN-IND-355",
+    "name": "Chinese Money Plant (Pilea)",
+    "botanicalName": "Pilea peperomioides",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Playful coin-shaped leaves on slender stems for modern desks.",
+    "description": "Also called the Pancake or UFO Plant, this pet-safe favorite charms with perfectly round, bright-green leaves held aloft on delicate petioles and produces easy-to-share offsets.",
+    "image": "/assets/images/plants/chinese-money-plant-pilea.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room",
+      "bedroom"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a minimalist pastel ceramic or matte terracotta pot.",
+    "careGuide": {
+      "sunlight": "Bright indirect light near a window; rotate weekly so the stem grows straight.",
+      "watering": "Water when the top 2 inches of soil are dry; leaves droop slightly when thirsty.",
+      "soilAndFertilizer": "Fast-draining cocopeat and perlite mix; feed monthly at half strength.",
+      "proTip": "Separate baby pups from the base once they reach 2–3 inches tall."
+    }
+  },
+  {
+    "id": "prod-watermelon-peperomia",
+    "slug": "watermelon-peperomia",
+    "sku": "KN-IND-356",
+    "name": "Watermelon Peperomia",
+    "botanicalName": "Peperomia argyreia",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Silver-and-emerald striped leaves resembling miniature watermelons.",
+    "description": "A compact, pet-safe tabletop gem with plump, tear-shaped leaves striped in silver and dark green atop rosy-red stems. Ideal for study desks and bedside tables.",
+    "image": "/assets/images/plants/watermelon-peperomia.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "A shallow 5-inch terracotta pot prevents overwatering its delicate roots.",
+    "careGuide": {
+      "sunlight": "Bright indirect light keeps the watermelon striping crisp and stems sturdy.",
+      "watering": "Wait until the top 2 inches are dry; overwatering causes root rot.",
+      "soilAndFertilizer": "Chunky, airy mix with extra perlite and cocopeat; feed lightly once a month.",
+      "proTip": "You can propagate a whole new plant from just a single cut leaf!"
+    }
+  },
+  {
+    "id": "prod-fittonia-nerve-plant",
+    "slug": "fittonia-nerve-plant",
+    "sku": "KN-IND-357",
+    "name": "Fittonia (Nerve Plant)",
+    "botanicalName": "Fittonia albivenis",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Jewel-like miniature foliage veined in crisp white, pink, or crimson.",
+    "description": "A low-creeping, pet-friendly terrarium favorite with intricate, mosaic-like leaf veining. Compact enough for the tiniest desk corner and dramatic when it signals thirst.",
+    "image": "/assets/images/plants/fittonia-nerve-plant.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal in a glass terrarium, shallow ceramic dish, or tiny glazed pot.",
+    "careGuide": {
+      "sunlight": "Low to medium indirect light; direct sun scorches the delicate leaves.",
+      "watering": "Keep soil evenly moist; if it faints dramatically, a good soak revives it within hours.",
+      "soilAndFertilizer": "Moisture-retentive cocopeat and perlite mix; feed lightly once a month.",
+      "proTip": "Pinch off tiny flower spikes to keep the foliage compact and lush."
+    }
+  },
+  {
+    "id": "prod-polka-dot-plant-hypoestes",
+    "slug": "polka-dot-plant-hypoestes",
+    "sku": "KN-IND-358",
+    "name": "Polka Dot Plant (Hypoestes)",
+    "botanicalName": "Hypoestes phyllostachya",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Cheerful speckled leaves splashed in pink, red, or snowy white.",
+    "description": "A vibrant, pet-safe miniature foliage plant whose leaves look hand-splattered with confetti dots. Adds instant color to bright desks, kitchen windowsills, and shaded balconies.",
+    "image": "/assets/images/plants/polka-dot-plant-hypoestes.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a crisp white 4- or 5-inch ceramic pot.",
+    "careGuide": {
+      "sunlight": "Bright indirect light keeps the polka-dot patterns vivid and prevents legginess.",
+      "watering": "Keep lightly moist; water when the top inch of soil dries out.",
+      "soilAndFertilizer": "Well-draining cocopeat and compost mix; feed monthly in growing season.",
+      "proTip": "Pinch back tall stems regularly to encourage a bushy, colorful mound."
+    }
+  },
+  {
+    "id": "prod-tradescantia-zebrina-inch-plant",
+    "slug": "tradescantia-zebrina-inch-plant",
+    "sku": "KN-IND-359",
+    "name": "Tradescantia Zebrina (Inch Plant)",
+    "botanicalName": "Tradescantia zebrina",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Shimmering silver-and-purple striped trailing vine.",
+    "description": "A fast-growing, effortless trailing plant with metallic silver-striped green leaves and deep royal-purple undersides. Cascading stems sparkle in bright indoor light and balcony baskets.",
+    "image": "/assets/images/plants/tradescantia-zebrina-inch-plant.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Hang in a white ceramic or terracotta basket to show off its purple undersides.",
+    "careGuide": {
+      "sunlight": "Bright indirect light keeps the purple and silver tones vibrant.",
+      "watering": "Water when the top inch of soil feels dry; avoid splashing water on the crown.",
+      "soilAndFertilizer": "Standard well-draining potting mix; feed lightly once a month.",
+      "proTip": "Trim leggy stems and poke cuttings straight back into the pot for instant fullness."
+    }
+  },
+  {
+    "id": "prod-rhoeo-moses-in-the-cradle",
+    "slug": "rhoeo-moses-in-the-cradle",
+    "sku": "KN-IND-360",
+    "name": "Rhoeo (Moses-in-the-Cradle)",
+    "botanicalName": "Tradescantia spathacea",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Bicolor sword-shaped rosette in emerald green and royal purple.",
+    "description": "An indestructible Indian nursery staple forming dense rosettes of lance-shaped leaves—deep green or striped cream above and rich violet underneath—with tiny boat-shaped white blooms.",
+    "image": "/assets/images/plants/rhoeo-moses-in-the-cradle.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks great in a wide terracotta bowl or modern rectangular balcony trough.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or partial sun on a balcony.",
+      "watering": "Water when the top 1–2 inches of soil dry out; quite drought-tolerant.",
+      "soilAndFertilizer": "Well-draining garden soil and cocopeat; needs minimal fertilizer.",
+      "proTip": "Offsets multiply quickly—divide clumps every year to fill new pots."
+    }
+  },
+  {
+    "id": "prod-poinsettia-christmas-star",
+    "slug": "poinsettia-christmas-star",
+    "sku": "KN-IND-361",
+    "name": "Poinsettia (Christmas Star)",
+    "botanicalName": "Euphorbia pulcherrima",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Festive winter foliage crowned with velvety crimson bracts.",
+    "description": "A winter-season showstopper in Indian nurseries, prized for its star-like clusters of bright red, pink, or cream bracts surrounding tiny golden flowers.",
+    "image": "/assets/images/plants/poinsettia-christmas-star.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a matte gold, white, or classic terracotta festive planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light near a sunny window or sheltered balcony.",
+      "watering": "Water when the top inch of soil is dry; drain excess water immediately.",
+      "soilAndFertilizer": "Light, porous cocopeat and compost mix; feed monthly after winter bloom.",
+      "proTip": "Keep away from cold drafts and hot radiators to make the colorful bracts last for months."
+    }
+  },
+  {
+    "id": "prod-norfolk-island-pine",
+    "slug": "norfolk-island-pine",
+    "sku": "KN-IND-362",
+    "name": "Norfolk Island Pine",
+    "botanicalName": "Araucaria heterophylla",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Soft-needled living evergreen tree for festive and year-round decor.",
+    "description": "Popularly sold as the living Christmas Tree in Indian nurseries, this symmetrical conifer features tiered branches of soft, bright-green needles that thrive in bright rooms and verandas.",
+    "image": "/assets/images/plants/norfolk-island-pine.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a sturdy terracotta or woven basket floor planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light; rotate weekly so tiers grow evenly on all sides.",
+      "watering": "Keep soil lightly moist; water when the top inch dries out.",
+      "soilAndFertilizer": "Slightly acidic, well-draining cocopeat and loam mix; feed monthly in summer.",
+      "proTip": "Mist needles occasionally during dry winters to keep lower branches lush."
+    }
+  },
+  {
+    "id": "prod-caladium-bicolor-angel-wings",
+    "slug": "caladium-bicolor-angel-wings",
+    "sku": "KN-IND-363",
+    "name": "Caladium Bicolor (Angel Wings)",
+    "botanicalName": "Caladium bicolor",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "both",
+    "tagline": "Paper-thin heart leaves painted in crimson, rose, and frosty white.",
+    "description": "A tropical tuberous beauty that bursts into dazzling color during Indian summers and monsoons, offering heart-shaped leaves patterned like stained glass in bright indoor spots.",
+    "image": "/assets/images/plants/caladium-bicolor-angel-wings.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "living-room",
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a neutral stone or terracotta pot so the vivid foliage steals the spotlight.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or dappled shade; harsh sun burns the delicate leaves.",
+      "watering": "Keep soil evenly moist during active summer/monsoon growth.",
+      "soilAndFertilizer": "Rich cocopeat, leaf mold, and perlite mix; feed biweekly in growing season.",
+      "proTip": "Tubers naturally go dormant in winter—reduce watering and store dry until spring."
+    }
+  },
+  {
+    "id": "prod-syngonium-berry-allusion",
+    "slug": "syngonium-berry-allusion",
+    "sku": "KN-IND-364",
+    "name": "Syngonium Berry Allusion",
+    "botanicalName": "Syngonium podophyllum 'Berry Allusion'",
+    "category": "flowers-plants",
+    "subCategory": "Indoor & Air Purifiers",
+    "environment": "indoor",
+    "tagline": "Olive-green arrowhead leaves delicately brushed with dusty-pink veins.",
+    "description": "A compact, bushy Arrowhead Plant cultivar combining soft sage-green foliage with subtle rose-pink venation. Effortless to grow on desks, shelves, and shaded corners.",
+    "image": "/assets/images/plants/syngonium-berry-allusion.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "bedroom",
+      "living-room"
+    ],
+    "light": "low-light",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks charming in a blush, cream, or terracotta tabletop planter.",
+    "careGuide": {
+      "sunlight": "Medium to bright indirect light highlights the rosy veins; tolerates low light.",
+      "watering": "Water when the top 1–2 inches of soil feel dry.",
+      "soilAndFertilizer": "Well-draining cocopeat and compost mix; feed monthly in warm weather.",
+      "proTip": "Trim back vining shoots if you prefer a compact, bushy tabletop rosette."
+    }
+  },
+  {
+    "id": "prod-kapoor-tulsi-camphor-basil",
+    "slug": "kapoor-tulsi-camphor-basil",
+    "sku": "KN-IND-365",
+    "name": "Kapoor Tulsi (Camphor Basil)",
+    "botanicalName": "Ocimum kilimandscharicum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Sacred camphor-scented Tulsi revered in Vastu and Ayurvedic respiratory care.",
+    "description": "Kapoor Tulsi is a vigorous, woody-stemmed sacred basil native to tropical regions and widely cultivated across Indian home gardens. Its velvety leaves release a crisp camphor-like aroma that naturally purifies air, repels mosquitoes, and supports respiratory wellness in traditional kadha brews.",
+    "image": "/assets/images/plants/kapoor-tulsi-camphor-basil.jpg",
+    "priceLabel": "₹129",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Pair with an 8-inch breathable terracotta tulsi vrindavan planter or unglazed clay pot to keep roots cool and prevent waterlogging.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct morning or full sunlight daily for lush foliage and strong essential oil concentration.",
+      "watering": "Water when the top 1 inch of soil feels dry; avoid soggy roots during monsoon.",
+      "soilAndFertilizer": "Well-draining mix of garden soil, river sand, and vermicompost (2:1:1). Feed with organic compost monthly.",
+      "proTip": "Pinch off flower spikes (manjari) regularly to keep the plant bushy and extend its lifespan."
+    }
+  },
+  {
+    "id": "prod-vana-tulsi-wild-forest-basil",
+    "slug": "vana-tulsi-wild-forest-basil",
+    "sku": "KN-IND-366",
+    "name": "Vana Tulsi (Wild Forest Basil)",
+    "botanicalName": "Ocimum gratissimum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Clove-spiced wild forest Tulsi prized for immunity-boosting herbal teas.",
+    "description": "Vana Tulsi is a hardy, aromatic perennial shrub found in Indian forests and sacred groves. Rich in eugenol, its broad green leaves carry a warm clove-and-pepper scent and are prized in Ayurveda for boosting immunity, easing stress, and purifying the home aura.",
+    "image": "/assets/images/plants/vana-tulsi-wild-forest-basil.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a deep 10-inch terracotta or ceramic planter with wide drainage holes to accommodate its woody root system.",
+    "careGuide": {
+      "sunlight": "Thrives in full sun; tolerates light afternoon shade during peak 42°C+ summer afternoons.",
+      "watering": "Water moderately 3–4 times a week in summer and less frequently in winter.",
+      "soilAndFertilizer": "Loamy, well-drained potting soil enriched with cow dung manure or vermicompost every 4–6 weeks.",
+      "proTip": "Prune woody branches by a third before monsoon to encourage dense, tender new shoots."
+    }
+  },
+  {
+    "id": "prod-neem-tree-sapling-nimba",
+    "slug": "neem-tree-sapling-nimba",
+    "sku": "KN-IND-367",
+    "name": "Neem Tree Sapling (Nimba)",
+    "botanicalName": "Azadirachta indica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "India's sacred village pharmacy tree for air purification and natural pest control.",
+    "description": "Revered in Ayurveda as Sarva Roga Nivarini, the Neem sapling is a fast-growing evergreen powerhouse. Kept pruned in large terrace containers or planted in courtyards, its bitter pinnate leaves purify surrounding air, deter mosquitoes, and provide natural neem oil and leaf remedies.",
+    "image": "/assets/images/plants/neem-tree-sapling-nimba.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Start in a 12-inch heavy terracotta or FRP planter; repot to a 16-inch tub as the trunk thickens.",
+    "careGuide": {
+      "sunlight": "Requires full, unfiltered sunlight for at least 6 hours a day.",
+      "watering": "Drought-tolerant once established; water deeply only when the top 2–3 inches of soil dry out.",
+      "soilAndFertilizer": "Sandy loam with good drainage. Minimal feeding needed—top-dress with compost twice a year.",
+      "proTip": "Prune the top leader stem if growing on a terrace to maintain a compact, shade-giving canopy."
+    }
+  },
+  {
+    "id": "prod-shami-plant-vastu-sacred-tree",
+    "slug": "shami-plant-vastu-sacred-tree",
+    "sku": "KN-IND-368",
+    "name": "Shami Plant (Vastu Sacred Tree)",
+    "botanicalName": "Prosopis cineraria",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Auspicious Vastu tree associated with Lord Shani for peace, prosperity, and resilience.",
+    "description": "Shami is one of India's most revered Vastu and sacred plants, worshipped during Dussehra and Saturdays to invite stability and ward off negativity. Its delicate feathery bipinnate foliage thrives effortlessly in hot, dry Indian balconies and terraces.",
+    "image": "/assets/images/plants/shami-plant-vastu-sacred-tree.jpg",
+    "priceLabel": "₹169",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 10-to-12-inch terracotta pot placed near the main entrance or balcony in the south/west Vastu zone.",
+    "careGuide": {
+      "sunlight": "Needs 6+ hours of direct sunlight daily to keep its feathery foliage dense.",
+      "watering": "Very drought-hardy; water only when the soil is dry to the touch.",
+      "soilAndFertilizer": "Sandy, fast-draining soil mix. Feed lightly with vermicompost once every two months.",
+      "proTip": "Avoid overwatering during monsoon; keep under a covered eaves if heavy rain persists for days."
+    }
+  },
+  {
+    "id": "prod-rudraksha-sacred-sapling",
+    "slug": "rudraksha-sacred-sapling",
+    "sku": "KN-IND-369",
+    "name": "Rudraksha Sacred Sapling",
+    "botanicalName": "Elaeocarpus ganitrus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Sacred evergreen sapling prized for spiritual serenity and Vastu energy.",
+    "description": "The Rudraksha tree is deeply revered across India for its sacred beads associated with Lord Shiva. Grown as a lush evergreen ornamental sapling in large terrace containers or home gardens, its glossy lance-shaped leaves create a tranquil, meditative atmosphere.",
+    "image": "/assets/images/plants/rudraksha-sacred-sapling.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Best suited to a 12-to-14-inch deep ceramic or earthen planter with rich, moisture-retentive potting mix.",
+    "careGuide": {
+      "sunlight": "Prefers bright morning sun and filtered afternoon shade, especially in hot northern Indian summers.",
+      "watering": "Keep soil consistently lightly moist, never waterlogged.",
+      "soilAndFertilizer": "Acidic-to-neutral rich loam with leaf mould, coco-peat, and vermicompost.",
+      "proTip": "Mist the foliage during dry summer heatwaves to mimic its native Himalayan foothill humidity."
+    }
+  },
+  {
+    "id": "prod-peepal-sacred-bonsai-ashvattha",
+    "slug": "peepal-sacred-bonsai-ashvattha",
+    "sku": "KN-IND-370",
+    "name": "Peepal Sacred Bonsai (Ashvattha)",
+    "botanicalName": "Ficus religiosa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Miniature sacred Bodhi tree styled for serene balconies and bright Vastu corners.",
+    "description": "Known as Ashvattha in Vedic texts, the Peepal tree is celebrated for releasing oxygen and symbolizing wisdom and longevity. Trained as a compact bonsai or container specimen, its iconic heart-shaped leaves with long drip tips bring timeless spiritual grace to sunlit spaces.",
+    "image": "/assets/images/plants/peepal-sacred-bonsai-ashvattha.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a shallow glazed ceramic bonsai tray or a wide 8-inch earthen bowl with bonsai grit.",
+    "careGuide": {
+      "sunlight": "Thrives in bright filtered light or 3–4 hours of gentle morning sun; indoors, place right by a sunny window.",
+      "watering": "Water thoroughly when the topsoil begins to dry; never let bonsai soil turn bone-dry.",
+      "soilAndFertilizer": "Coarse, well-draining bonsai mix (pumice/cinder, coarse sand, and leaf compost). Feed with diluted liquid NPK monthly.",
+      "proTip": "Pinch new shoots back to 2–3 leaves during summer to encourage smaller, tighter foliage."
+    }
+  },
+  {
+    "id": "prod-bargad-indian-banyan-sapling",
+    "slug": "bargad-indian-banyan-sapling",
+    "sku": "KN-IND-371",
+    "name": "Bargad / Indian Banyan Sapling",
+    "botanicalName": "Ficus benghalensis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "India's national tree, treasured in bonsai and courtyard culture for strength and longevity.",
+    "description": "The Vat Vriksha or Indian Banyan is an icon of endurance, Vastu grounding, and sacred heritage. Grown as a young container tree or pre-bonsai specimen, its thick leathery leaves and propensity for aerial roots make it a sculptural centerpiece for terraces and bright verandas.",
+    "image": "/assets/images/plants/bargad-indian-banyan-sapling.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Use a wide, heavy 10-inch terracotta or stone-finish planter to anchor its spreading root flare.",
+    "careGuide": {
+      "sunlight": "Loves bright, direct sunlight to bright indirect light.",
+      "watering": "Water moderately when the top 1–2 inches of soil dry out.",
+      "soilAndFertilizer": "Well-draining garden soil with coarse sand and compost. Fertilize every 4–6 weeks during monsoon and summer.",
+      "proTip": "High monsoon humidity naturally triggers aerial root formation—guide them down toward the soil with a damp moss wrap."
+    }
+  },
+  {
+    "id": "prod-arjuna-bark-tree-sapling",
+    "slug": "arjuna-bark-tree-sapling",
+    "sku": "KN-IND-372",
+    "name": "Arjuna Bark Tree Sapling",
+    "botanicalName": "Terminalia arjuna",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Classic Ayurvedic heart-tonic tree prized for eco-gardens and Vastu landscapes.",
+    "description": "Terminalia arjuna is one of Ayurveda's foremost botanicals, famed for its pale, smooth bark used in cardiovascular formulations. As a container-grown sapling or courtyard tree, its lush oblong leaves create a cooling, oxygen-rich microclimate.",
+    "image": "/assets/images/plants/arjuna-bark-tree-sapling.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a deep 14-inch grow bag or heavy terracotta drum planter for strong vertical growth.",
+    "careGuide": {
+      "sunlight": "Full sunlight for at least 5–6 hours daily.",
+      "watering": "Enjoys regular watering; keep soil evenly moist during hot summer months.",
+      "soilAndFertilizer": "Rich alluvial or loamy soil mixed with vermicompost.",
+      "proTip": "Mulch the soil surface with dry leaves in summer to retain moisture around young roots."
+    }
+  },
+  {
+    "id": "prod-camphor-tree-kapur-plant",
+    "slug": "camphor-tree-kapur-plant",
+    "sku": "KN-IND-373",
+    "name": "Camphor Tree (Kapur Plant)",
+    "botanicalName": "Cinnamomum camphora",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Fragrant evergreen sapling whose crushed leaves release pure, cooling camphor.",
+    "description": "The authentic Camphor Tree produces glossy, bright green leaves that release an unmistakable invigorating camphor aroma when rubbed. Valued in Indian gardens for purifying outdoor air and deterring insects, it grows gracefully as a potted ornamental tree.",
+    "image": "/assets/images/plants/camphor-tree-kapur-plant.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 12-inch heavy earthen or ceramic pot to support its upright woody trunk.",
+    "careGuide": {
+      "sunlight": "Prefers full sun to light partial shade in scorching afternoon heat.",
+      "watering": "Water regularly when the top inch of soil dries; do not let roots sit in standing water.",
+      "soilAndFertilizer": "Slightly acidic, well-drained loamy soil enriched with leaf compost.",
+      "proTip": "Keep away from curious pets, as camphor essential oils in the foliage are toxic if chewed."
+    }
+  },
+  {
+    "id": "prod-giloy-guduchi-vine-amrita",
+    "slug": "giloy-guduchi-vine-amrita",
+    "sku": "KN-IND-374",
+    "name": "Giloy / Guduchi Vine (Amrita)",
+    "botanicalName": "Tinospora cordifolia",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Ayurveda's 'Root of Immortality' climber with heart-shaped immunity-boosting leaves.",
+    "description": "Known as Amrita in Sanskrit, Giloy is a fast-growing deciduous climber with succulent stems and bright green heart-shaped leaves. Revered across Indian households for immunity, fever recovery, and vitality, it easily climbs balcony railings and trellises.",
+    "image": "/assets/images/plants/giloy-guduchi-vine-amrita.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a 10-inch pot fitted with a bamboo trellis or let it twine up a balcony grill.",
+    "careGuide": {
+      "sunlight": "Thrives in full sun to partial shade; grows fastest in warm, sunny spots.",
+      "watering": "Water 2–3 times a week; tolerates brief dry spells thanks to its succulent stems.",
+      "soilAndFertilizer": "Well-draining garden soil with vermicompost. Minimal fertilizer needed.",
+      "proTip": "Traditional Neem-Giloy grows its vines on a Neem tree, which is believed to enhance its medicinal potency."
+    }
+  },
+  {
+    "id": "prod-shatavari-queen-of-herbs",
+    "slug": "shatavari-queen-of-herbs",
+    "sku": "KN-IND-375",
+    "name": "Shatavari (Queen of Herbs)",
+    "botanicalName": "Asparagus racemosus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Feathery Ayurvedic adaptogenic climber treasured for women's wellness and vitality.",
+    "description": "Shatavari translates to 'she who possesses a hundred husbands,' reflecting its status as Ayurveda's premier rejuvenating tonic. Its airy, plume-like cladodes look remarkably ornamental in hanging baskets or trellis pots while developing medicinal tuberous roots below.",
+    "image": "/assets/images/plants/shatavari-queen-of-herbs.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Use a deep 10-inch pot to give its tuberous root clusters plenty of room to expand.",
+    "careGuide": {
+      "sunlight": "Prefers partial shade or bright indirect light with gentle morning sun.",
+      "watering": "Water moderately when the top inch of soil feels dry.",
+      "soilAndFertilizer": "Loose, sandy loam enriched with organic compost for healthy tuber development.",
+      "proTip": "Watch for tiny thorns along mature woody stems when pruning or repotting."
+    }
+  },
+  {
+    "id": "prod-insulin-plant-costus-igneus",
+    "slug": "insulin-plant-costus-igneus",
+    "sku": "KN-IND-376",
+    "name": "Insulin Plant (Costus Igneus)",
+    "botanicalName": "Chamaecostus cuspidatus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Spiral-foliaged medicinal herb famed in Indian homes for blood-sugar wellness.",
+    "description": "Popularly known as the Insulin Plant across South and Central India, this tropical herb features lush, spirally arranged leaves and occasional bright orange blooms. Its crisp, slightly tangy leaves are traditionally chewed fresh as part of holistic metabolic wellness routines.",
+    "image": "/assets/images/plants/insulin-plant-costus-igneus.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks vibrant in an 8-to-10-inch white ceramic or terracotta pot on a shaded balcony.",
+    "careGuide": {
+      "sunlight": "Loves bright indirect light or morning sun; harsh afternoon sun can scorch leaf tips.",
+      "watering": "Keep soil evenly moist, watering 3–4 times a week in warm weather.",
+      "soilAndFertilizer": "Rich, moist, well-draining potting mix with coco-peat and vermicompost.",
+      "proTip": "Harvest older lower leaves cleanly at the base to stimulate fresh spiral shoots."
+    }
+  },
+  {
+    "id": "prod-patharchatta-bryophyllum-stone-breaker",
+    "slug": "patharchatta-bryophyllum-stone-breaker",
+    "sku": "KN-IND-377",
+    "name": "Patharchatta (Bryophyllum / Stone-Breaker)",
+    "botanicalName": "Kalanchoe pinnata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Succulent Ayurvedic miracle leaf famed for kidney wellness and effortless propagation.",
+    "description": "Patharchatta—literally 'stone-crusher'—is a staple medicinal succulent in Indian households, traditionally used for kidney stones and skin soothing. Its scalloped, fleshy leaves sprout tiny baby plantlets right along their margins.",
+    "image": "/assets/images/plants/patharchatta-bryophyllum-stone-breaker.jpg",
+    "priceLabel": "₹119",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a 6-inch shallow terracotta or ceramic pot with a gritty succulent mix.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light or gentle morning sun.",
+      "watering": "Water sparingly only when the soil is completely dry; overwatering causes stem rot.",
+      "soilAndFertilizer": "Fast-draining cactus/succulent mix with coarse sand and minimal compost.",
+      "proTip": "Lay a fallen leaf flat on moist soil to watch dozens of new baby Patharchatta plants sprout along the edges."
+    }
+  },
+  {
+    "id": "prod-kalmegh-king-of-bitters",
+    "slug": "kalmegh-king-of-bitters",
+    "sku": "KN-IND-378",
+    "name": "Kalmegh (King of Bitters)",
+    "botanicalName": "Andrographis paniculata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Potent Ayurvedic liver-tonic and immunity herb known as Bhunimba.",
+    "description": "Kalmegh, aptly called the 'King of Bitters,' is a compact annual herb widely used in Ayurveda for liver detoxification, seasonal fevers, and immune defense. Easy to grow from monsoon through winter, its slender stems bear dainty white-and-purple flowers.",
+    "image": "/assets/images/plants/kalmegh-king-of-bitters.jpg",
+    "priceLabel": "₹119",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Grow in a 6-to-8-inch terracotta pot or rectangular balcony planter box.",
+    "careGuide": {
+      "sunlight": "Grows best in partial shade or 3–4 hours of morning sunlight.",
+      "watering": "Keep soil lightly moist; do not allow to dry out completely.",
+      "soilAndFertilizer": "Light, fertile potting soil with vermicompost.",
+      "proTip": "Allow a few seed pods to mature and burst naturally—Kalmegh readily self-seeds in nearby pots."
+    }
+  },
+  {
+    "id": "prod-shankhpushpi-memory-vine",
+    "slug": "shankhpushpi-memory-vine",
+    "sku": "KN-IND-379",
+    "name": "Shankhpushpi (Memory Vine)",
+    "botanicalName": "Convolvulus prostratus",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Dainty Medhya Rasayana herb celebrated for focus, calm, and conch-shaped blooms.",
+    "description": "Named after its delicate conch-shell-shaped pale blue-white flowers, Shankhpushpi is one of Ayurveda's premier Medhya (brain-tonic) herbs. Its trailing, silver-green foliage cascades softly over pot rims while supporting mental clarity and restful sleep.",
+    "image": "/assets/images/plants/shankhpushpi-memory-vine.jpg",
+    "priceLabel": "₹139",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal for a 7-inch hanging basket or wide shallow earthen bowl where its stems can trail.",
+    "careGuide": {
+      "sunlight": "Needs bright, direct sunlight for 4–6 hours daily to bloom.",
+      "watering": "Prefers light watering once the topsoil dries; dislikes soggy clay.",
+      "soilAndFertilizer": "Sandy, well-drained soil mix; feed lightly with compost at the start of monsoon.",
+      "proTip": "Trim leggy runners lightly after flowering to keep the mound compact."
+    }
+  },
+  {
+    "id": "prod-vasaka-adulsa-malabar-nut",
+    "slug": "vasaka-adulsa-malabar-nut",
+    "sku": "KN-IND-380",
+    "name": "Vasaka / Adulsa (Malabar Nut)",
+    "botanicalName": "Justicia adhatoda",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Hardy Ayurvedic respiratory shrub with white hooded blossoms and broad leaves.",
+    "description": "Vasaka or Adulsa is a classic Indian household medicinal shrub valued for soothing coughs, bronchitis, and seasonal congestion. Its lush, broad green leaves and striking white flower spikes thrive effortlessly even in neglected sunny corners.",
+    "image": "/assets/images/plants/vasaka-adulsa-malabar-nut.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a sturdy 10-to-12-inch terracotta or grow-bag container.",
+    "careGuide": {
+      "sunlight": "Thrives in full sun to light partial shade.",
+      "watering": "Water moderately 2–3 times a week; drought-tolerant once rooted.",
+      "soilAndFertilizer": "Standard garden soil with 25% compost.",
+      "proTip": "Hard-prune in late spring to maintain a neat, bushy 2–3 foot terrace shrub."
+    }
+  },
+  {
+    "id": "prod-nirgundi-five-leaved-chaste-tree",
+    "slug": "nirgundi-five-leaved-chaste-tree",
+    "sku": "KN-IND-381",
+    "name": "Nirgundi (Five-Leaved Chaste Tree)",
+    "botanicalName": "Vitex negundo",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Aromatic Ayurvedic herb prized for joint comfort, mosquito deterrence, and lavender blooms.",
+    "description": "Nirgundi is a fragrant, fast-growing shrub with distinctive five-lobed leaves and delicate lavender-blue flower panicles. Widely used in Ayurvedic pain-relief oils and natural grain storage, it also acts as a natural mosquito repellent on balconies.",
+    "image": "/assets/images/plants/nirgundi-five-leaved-chaste-tree.jpg",
+    "priceLabel": "₹159",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 12-inch terracotta or concrete planter on a sunny terrace.",
+    "careGuide": {
+      "sunlight": "Loves full sunlight for at least 5–6 hours daily.",
+      "watering": "Water when top 2 inches of soil dry out; very resilient in Indian summers.",
+      "soilAndFertilizer": "Well-draining loamy soil with organic compost every 2 months.",
+      "proTip": "Dry a few pruned leaves and place them in wardrobes or grain jars as a natural insect deterrent."
+    }
+  },
+  {
+    "id": "prod-punarnava-spreading-hogweed",
+    "slug": "punarnava-spreading-hogweed",
+    "sku": "KN-IND-382",
+    "name": "Punarnava (Spreading Hogweed)",
+    "botanicalName": "Boerhavia diffusa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Ayurvedic 'Rejuvenator' groundcover herb supporting kidney and vitality wellness.",
+    "description": "Punarnava—meaning 'that which renews the body'—is a low-growing, spreading Ayurvedic herb with reddish stems and tiny pink blossoms. Celebrated in classical texts for kidney support and reducing water retention, it thrives effortlessly in pots.",
+    "image": "/assets/images/plants/punarnava-spreading-hogweed.jpg",
+    "priceLabel": "₹99",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Best in a wide 8-inch terracotta bowl or hanging planter.",
+    "careGuide": {
+      "sunlight": "Full sun to light partial shade.",
+      "watering": "Low to moderate water; tolerates dry spells well.",
+      "soilAndFertilizer": "Sandy, well-drained soil; requires very little fertilizer.",
+      "proTip": "Harvest leafy stems cleanly above the root crown so the plant regenerates fresh shoots."
+    }
+  },
+  {
+    "id": "prod-gotu-kola-mandukaparni",
+    "slug": "gotu-kola-mandukaparni",
+    "sku": "KN-IND-383",
+    "name": "Gotu Kola / Mandukaparni",
+    "botanicalName": "Centella asiatica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Coin-leaved Ayurvedic memory and skin-healing herb for shaded pots.",
+    "description": "Often paired with Brahmi in Ayurveda, Mandukaparni (Gotu Kola) is a charming creeping herb with scalloped, kidney-shaped leaves. Valued for cognitive clarity, collagen support, and calming herbal infusions, it forms a lush green carpet in moist, shaded containers.",
+    "image": "/assets/images/plants/gotu-kola-mandukaparni.jpg",
+    "priceLabel": "₹129",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Use a wide, shallow 8-inch ceramic or terracotta bowl without overly fast-drying sides.",
+    "careGuide": {
+      "sunlight": "Prefers bright indirect light or dappled shade; avoid harsh afternoon sun.",
+      "watering": "Loves consistently moist soil; water daily in summer.",
+      "soilAndFertilizer": "Moisture-retentive mix of coco-peat, garden soil, and vermicompost.",
+      "proTip": "Trim runners at the pot rim to keep the foliage dense and easy to harvest for morning smoothies."
+    }
+  },
+  {
+    "id": "prod-safed-musli-indian-spider-herb",
+    "slug": "safed-musli-indian-spider-herb",
+    "sku": "KN-IND-384",
+    "name": "Safed Musli (Indian Spider Herb)",
+    "botanicalName": "Chlorophytum borivilianum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Rare Ayurvedic Rasayana herb with strap-like foliage and fleshy medicinal roots.",
+    "description": "Native to Indian forests, Safed Musli is a prized Ayurvedic vitality herb known as 'Divya Aushad.' Its arching rosettes of bright green leaves resemble ornamental spider plants, while its underground white tuberous roots are rich in natural saponins.",
+    "image": "/assets/images/plants/safed-musli-indian-spider-herb.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a deep 8-to-10-inch well-drained earthen pot to allow fleshy roots to thicken.",
+    "careGuide": {
+      "sunlight": "Thrives in partial shade or filtered morning sun.",
+      "watering": "Water moderately during monsoon/summer; keep nearly dry in winter when leaves naturally die back.",
+      "soilAndFertilizer": "Loose, sandy loam rich in organic humus and vermicompost.",
+      "proTip": "Do not discard the pot in winter if foliage dries—the dormant tubers sprout vigorously again with the first monsoon rains."
+    }
+  },
+  {
+    "id": "prod-mulethi-indian-licorice",
+    "slug": "mulethi-indian-licorice",
+    "sku": "KN-IND-385",
+    "name": "Mulethi (Indian Licorice)",
+    "botanicalName": "Glycyrrhiza glabra",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Sweet-rooted Ayurvedic herb prized for soothing throats and herbal kadhas.",
+    "description": "Mulethi (Yashtimadhu) is a classic Ayurvedic botanical whose sweet, woody underground stolons have been used for centuries to soothe sore throats and balance digestion. Its feathery pinnate leaves make an attractive, airy patio shrub.",
+    "image": "/assets/images/plants/mulethi-indian-licorice.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Requires a deep 12-to-14-inch container so its sweet root runners can spread downward.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct sunlight daily.",
+      "watering": "Water moderately when the top 2 inches of soil dry; avoid waterlogged roots.",
+      "soilAndFertilizer": "Deep, sandy-loam potting mix with compost and bone meal.",
+      "proTip": "Harvest a few outer root runners after 18–24 months while leaving the main crown intact to regrow."
+    }
+  },
+  {
+    "id": "prod-makoy-black-nightshade",
+    "slug": "makoy-black-nightshade",
+    "sku": "KN-IND-386",
+    "name": "Makoy (Black Nightshade)",
+    "botanicalName": "Solanum nigrum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Traditional Ayurvedic Kakamachi herb valued for liver and skin wellness.",
+    "description": "Known as Kakamachi in Ayurveda, Makoy is a compact, fast-growing medicinal herb bearing tiny white star-shaped flowers and small dark berries. Traditionally used in purified Ayurvedic preparations for liver health and inflammation, it grows effortlessly in pots.",
+    "image": "/assets/images/plants/makoy-black-nightshade.jpg",
+    "priceLabel": "₹99",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Grow in a 7-inch terracotta pot; keep out of reach of pets and small children.",
+    "careGuide": {
+      "sunlight": "Thrives in full sun to light partial shade.",
+      "watering": "Water regularly when topsoil dries.",
+      "soilAndFertilizer": "Standard fertile garden soil with vermicompost.",
+      "proTip": "Always consult a qualified Ayurvedic practitioner before internal use, and never consume unripe green berries."
+    }
+  },
+  {
+    "id": "prod-hadjod-bone-setter-vine",
+    "slug": "hadjod-bone-setter-vine",
+    "sku": "KN-IND-387",
+    "name": "Hadjod (Bone Setter Vine)",
+    "botanicalName": "Cissus quadrangularis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Segmented succulent Ayurvedic climber famed for bone strength and architectural form.",
+    "description": "Hadjod—literally 'bone joiner'—is an unmistakable four-angled succulent vine celebrated in Ayurveda as Asthisamharaka for fracture recovery and joint strength. Its sculptural, jointed green stems look striking climbing a minimalist balcony trellis.",
+    "image": "/assets/images/plants/hadjod-bone-setter-vine.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with an 8-inch terracotta pot and a sturdy bamboo or metal support stake.",
+    "careGuide": {
+      "sunlight": "Loves full sun to bright indirect light.",
+      "watering": "Very drought-tolerant; water only once a week or when soil is completely dry.",
+      "soilAndFertilizer": "Gritty, fast-draining cactus/succulent soil mix with river sand.",
+      "proTip": "Propagate effortlessly by letting a 2-segment stem cutting callus for 2 days, then planting in dry sand."
+    }
+  },
+  {
+    "id": "prod-red-aloe-aloe-cameronii",
+    "slug": "red-aloe-aloe-cameronii",
+    "sku": "KN-IND-388",
+    "name": "Red Aloe (Aloe Cameronii)",
+    "botanicalName": "Aloe cameronii",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Sun-blushed copper-red succulent aloe adding bold color and healing gel.",
+    "description": "Unlike standard green Aloe vera, Aloe cameronii flushes a dramatic coppery-crimson in bright Indian sunlight. This clumping, architectural succulent thrives on sunny balconies and windowsills with minimal care while still offering soothing succulent sap.",
+    "image": "/assets/images/plants/red-aloe-aloe-cameronii.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks stunning in a matte charcoal or unglazed terracotta 7-inch pot.",
+    "careGuide": {
+      "sunlight": "Full sun brings out its signature fiery red-copper leaf coloration; tolerates bright indirect light indoors.",
+      "watering": "Water deeply every 10–14 days once soil is bone dry.",
+      "soilAndFertilizer": "Fast-draining succulent mix with perlite, pumice, or coarse sand.",
+      "proTip": "Separate side pups in spring to multiply your collection."
+    }
+  },
+  {
+    "id": "prod-bhringraj-false-daisy-kesharaj",
+    "slug": "bhringraj-false-daisy-kesharaj",
+    "sku": "KN-IND-389",
+    "name": "Bhringraj (False Daisy / Kesharaj)",
+    "botanicalName": "Eclipta prostrata",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Ayurveda's 'King of Hair' herb with dainty white button flowers for home herbal oils.",
+    "description": "Bhringraj, revered as Kesharaj ('Ruler of Hair'), is a humble yet powerhouse Ayurvedic herb traditionally infused into coconut or sesame oil for lustrous hair and scalp health. It thrives eagerly in moist balcony planters and herb troughs.",
+    "image": "/assets/images/plants/bhringraj-false-daisy-kesharaj.jpg",
+    "priceLabel": "₹119",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "daily",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a wide 8-inch terracotta bowl or moisture-retentive herb trough.",
+    "careGuide": {
+      "sunlight": "Loves full sun to partial shade.",
+      "watering": "Prefers consistently moist soil; water daily during hot months.",
+      "soilAndFertilizer": "Rich loamy soil with coco-peat and vermicompost.",
+      "proTip": "Harvest leafy stems before full seed set to keep the plant producing tender foliage for oil infusions."
+    }
+  },
+  {
+    "id": "prod-nagdamani-vastu-protective-plant",
+    "slug": "nagdamani-vastu-protective-plant",
+    "sku": "KN-IND-390",
+    "name": "Nagdamani (Vastu Protective Plant)",
+    "botanicalName": "Euphorbia tithymaloides",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Zigzag-stemmed Vastu guardian plant famed for warding off negativity.",
+    "description": "Popularly known as Nagdamani in Indian nurseries, this hardy upright succulent features distinctive zigzag stems and glossy green-or-variegated leaves. Valued in Vastu Shastra near entryways for protection and resilience, it thrives on neglect.",
+    "image": "/assets/images/plants/nagdamani-vastu-protective-plant.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with an 8-inch ceramic or terracotta cylinder pot near a bright doorway or balcony.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light to full morning sun.",
+      "watering": "Water only when the top 2 inches of soil are dry; drought-tolerant.",
+      "soilAndFertilizer": "Well-draining sandy potting mix; minimal fertilizer needed.",
+      "proTip": "Wear gloves when pruning, as its milky sap can irritate sensitive skin."
+    }
+  },
+  {
+    "id": "prod-turmeric-haldi-plant",
+    "slug": "turmeric-haldi-plant",
+    "sku": "KN-IND-391",
+    "name": "Turmeric / Haldi Plant",
+    "botanicalName": "Curcuma longa",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Lush tropical rhizome herb yielding golden, curcumin-rich kitchen Haldi.",
+    "description": "Growing your own Haldi at home rewards you with broad, banana-like tropical foliage all monsoon and aromatic golden rhizomes by winter. Sacred in Indian rituals and indispensable in Ayurveda and cooking, it thrives effortlessly in deep terrace bags.",
+    "image": "/assets/images/plants/turmeric-haldi-plant.jpg",
+    "priceLabel": "₹129",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Use a wide, deep 12-to-14-inch grow bag or terracotta pot so rhizomes can multiply underground.",
+    "careGuide": {
+      "sunlight": "Prefers 4–5 hours of morning sun or dappled afternoon shade.",
+      "watering": "Keep soil evenly moist during active monsoon growth; stop watering when leaves yellow in winter.",
+      "soilAndFertilizer": "Loose, rich loamy soil with plenty of vermicompost and coco-peat.",
+      "proTip": "You can also use fresh young Haldi leaves to wrap and steam traditional Patholi or fish parcels!"
+    }
+  },
+  {
+    "id": "prod-black-pepper-vine-kali-mirch",
+    "slug": "black-pepper-vine-kali-mirch",
+    "sku": "KN-IND-392",
+    "name": "Black Pepper Vine (Kali Mirch)",
+    "botanicalName": "Piper nigrum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "India's 'King of Spices' climbing vine with glossy heart-shaped leaves.",
+    "description": "Native to India's Western Ghats, the Black Pepper vine is an evergreen climber that adds lush tropical texture to shaded balconies. With support and humidity, it produces pendulous spikes of green peppercorns that ripen into aromatic Kali Mirch.",
+    "image": "/assets/images/plants/black-pepper-vine-kali-mirch.jpg",
+    "priceLabel": "₹179",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 12-inch pot fitted with a sturdy moss stick or coir pole for its aerial roots to cling.",
+    "careGuide": {
+      "sunlight": "Thrives in bright filtered light or partial shade; protect from harsh afternoon sun.",
+      "watering": "Keep soil consistently lightly moist and mist the moss pole regularly.",
+      "soilAndFertilizer": "Well-draining, humus-rich soil with leaf mould, coco-peat, and vermicompost.",
+      "proTip": "Keep the moss pole damp—aerial clinging roots draw moisture and nutrients directly from it."
+    }
+  },
+  {
+    "id": "prod-green-cardamom-chhoti-elaichi",
+    "slug": "green-cardamom-chhoti-elaichi",
+    "sku": "KN-IND-393",
+    "name": "Green Cardamom (Chhoti Elaichi)",
+    "botanicalName": "Elettaria cardamomum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Fragrant 'Queen of Spices' whose crushed leaves infuse chai and desserts.",
+    "description": "Cardamom is a lush, clump-forming tropical herb native to South Indian rainforests. Even before fruiting, its long, emerald-green leaves carry a sweet, unmistakable Elaichi fragrance that can be steeped directly into masala chai or kheer.",
+    "image": "/assets/images/plants/green-cardamom-chhoti-elaichi.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "living-room"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 10-to-12-inch wide ceramic or terracotta pot in a shaded, humid corner.",
+    "careGuide": {
+      "sunlight": "Prefers dappled shade or bright indirect light; direct midday sun scorches leaves.",
+      "watering": "Keep soil evenly moist but never waterlogged; enjoys regular misting in dry weather.",
+      "soilAndFertilizer": "Rich, acidic-to-neutral forest loam with leaf compost and coco-peat.",
+      "proTip": "Group with other broad-leaved plants on your balcony to create a naturally humid microclimate."
+    }
+  },
+  {
+    "id": "prod-true-cinnamon-dalchini",
+    "slug": "true-cinnamon-dalchini",
+    "sku": "KN-IND-394",
+    "name": "True Cinnamon (Dalchini)",
+    "botanicalName": "Cinnamomum verum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Aromatic evergreen spice sapling with warm, sweet-scented leaves and bark.",
+    "description": "True Ceylon/Indian Cinnamon is an attractive evergreen sapling with glossy leaves that emerge reddish-bronze before turning deep green. Both the aromatic leaves and pruned young twigs can be steeped into spiced teas, biryanis, and Ayurvedic decoctions.",
+    "image": "/assets/images/plants/true-cinnamon-dalchini.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Start in a 10-inch pot and upsize to a 14-inch earthen planter as it matures.",
+    "careGuide": {
+      "sunlight": "Loves morning sun and light afternoon shade in hot summers.",
+      "watering": "Water when the top 1–2 inches of soil dry out.",
+      "soilAndFertilizer": "Well-draining, humus-rich sandy loam with vermicompost.",
+      "proTip": "Prune side twigs periodically—dry the bark strips in shade for homegrown Dalchini."
+    }
+  },
+  {
+    "id": "prod-indian-bay-leaf-tejpatta",
+    "slug": "indian-bay-leaf-tejpatta",
+    "sku": "KN-IND-395",
+    "name": "Indian Bay Leaf (Tejpatta)",
+    "botanicalName": "Cinnamomum tamala",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Essential Indian spice tree yielding clove-scented Tejpatta leaves for biryanis and curries.",
+    "description": "Tejpatta is the authentic Himalayan-origin spice leaf prized in Indian tadkas, pulao, and garam masala. Its handsome, three-veined glossy leaves release a warm clove-and-cinnamon aroma and can be harvested fresh or shade-dried right from your balcony.",
+    "image": "/assets/images/plants/indian-bay-leaf-tejpatta.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 12-inch terracotta pot to keep it as a manageable 4–5 ft culinary shrub.",
+    "careGuide": {
+      "sunlight": "Prefers 4–6 hours of sunlight; tolerates light afternoon shade in peak summer.",
+      "watering": "Water moderately when the top 2 inches of soil dry.",
+      "soilAndFertilizer": "Well-draining garden soil enriched with leaf mould and vermicompost.",
+      "proTip": "Shade-dry harvested mature leaves for 4–5 days to concentrate their essential oils before storing in jars."
+    }
+  },
+  {
+    "id": "prod-allspice-plant-kabab-chini-pimento",
+    "slug": "allspice-plant-kabab-chini-pimento",
+    "sku": "KN-IND-396",
+    "name": "Allspice Plant (Kabab Chini / Pimento)",
+    "botanicalName": "Pimenta dioica",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Multi-spice evergreen sapling smelling of clove, nutmeg, and cinnamon combined.",
+    "description": "Allspice is a treasured tropical spice plant whose glossy, leathery leaves carry the combined aroma of cloves, cinnamon, and nutmeg. Grown in Indian coastal and home spice gardens, a single fresh leaf adds complex warmth to soups, stews, and spice blends.",
+    "image": "/assets/images/plants/allspice-plant-kabab-chini-pimento.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a 12-inch terracotta or ceramic tub with rich, well-draining potting soil.",
+    "careGuide": {
+      "sunlight": "Thrives in bright morning sun with partial afternoon shade.",
+      "watering": "Keep soil lightly moist; avoid letting roots dry out completely.",
+      "soilAndFertilizer": "Fertile, slightly acidic loam mixed with compost and coco-peat.",
+      "proTip": "Crush a tiny piece of leaf in rice or mulled beverages for instant allspice warmth."
+    }
+  },
+  {
+    "id": "prod-clove-tree-sapling-laung",
+    "slug": "clove-tree-sapling-laung",
+    "sku": "KN-IND-397",
+    "name": "Clove Tree Sapling (Laung)",
+    "botanicalName": "Syzygium aromaticum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Aromatic tropical spice sapling with eugenol-rich, warm clove-scented foliage.",
+    "description": "The Clove tree is an evergreen gem of Indian spice gardens, admired for its neat pyramidal form and intensely aromatic foliage. Even as a young potted sapling, its crushed leaves release the warm, comforting scent of Laung.",
+    "image": "/assets/images/plants/clove-tree-sapling-laung.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Use a deep 12-inch earthen pot placed in a sheltered, humid spot.",
+    "careGuide": {
+      "sunlight": "Prefers dappled sunlight or morning sun; shield from dry, scorching winds.",
+      "watering": "Keep soil evenly moist with good drainage.",
+      "soilAndFertilizer": "Rich, acidic-to-neutral forest loam with leaf compost.",
+      "proTip": "Mulch the pot surface with coco-chips or dry leaves to maintain steady root humidity."
+    }
+  },
+  {
+    "id": "prod-nutmeg-jaiphal-sapling",
+    "slug": "nutmeg-jaiphal-sapling",
+    "sku": "KN-IND-398",
+    "name": "Nutmeg / Jaiphal Sapling",
+    "botanicalName": "Myristica fragrans",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Lush spice-garden evergreen prized for aromatic foliage and culinary heritage.",
+    "description": "Native to tropical spice belts and thriving in humid Indian gardens, the Nutmeg sapling features dark, lustrous leaves with a subtle spicy fragrance. Kept in a large shaded terrace container, it brings authentic spice-estate charm home.",
+    "image": "/assets/images/plants/nutmeg-jaiphal-sapling.jpg",
+    "priceLabel": "₹329",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in a 12-to-14-inch pot with high-organic, moisture-retentive soil.",
+    "careGuide": {
+      "sunlight": "Thrives in partial shade or filtered sunlight.",
+      "watering": "Water regularly to keep soil lightly moist; dislikes prolonged drought.",
+      "soilAndFertilizer": "Deep, fertile loamy soil with generous vermicompost.",
+      "proTip": "Mist foliage during dry summer afternoons to prevent leaf-tip browning."
+    }
+  },
+  {
+    "id": "prod-mediterranean-oregano",
+    "slug": "mediterranean-oregano",
+    "sku": "KN-IND-399",
+    "name": "Mediterranean Oregano",
+    "botanicalName": "Origanum vulgare",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Zesty pizza-and-pasta herb thriving in sunny Indian kitchen balconies.",
+    "description": "True Mediterranean Oregano is a low, spreading culinary herb with tiny, peppery-aromatic leaves that intensify in flavor when sun-grown. Far more refined than thick-leaved Ajwain, it is a must-have for fresh Italian sauces, roasted veggies, and herb oils.",
+    "image": "/assets/images/plants/mediterranean-oregano.jpg",
+    "priceLabel": "₹129",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a shallow 6-to-8-inch unglazed terracotta pot so excess moisture evaporates quickly.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct sunlight daily for maximum essential oil flavor.",
+      "watering": "Water only when the top 1–2 inches of soil are dry; hates wet feet.",
+      "soilAndFertilizer": "Gritty, fast-draining potting mix with extra perlite or coarse sand.",
+      "proTip": "Protect from heavy monsoon downpours under a balcony overhang to prevent root rot."
+    }
+  },
+  {
+    "id": "prod-sweet-marjoram",
+    "slug": "sweet-marjoram",
+    "sku": "KN-IND-400",
+    "name": "Sweet Marjoram",
+    "botanicalName": "Origanum majorana",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Delicate, floral-sweet cousin of oregano for gourmet soups, salads, and teas.",
+    "description": "Sweet Marjoram offers a softer, citrus-pine aroma compared to oregano, with velvety grey-green leaves on slender stems. Loved by home chefs and herbal tea enthusiasts, it adapts smoothly to sunny Indian kitchen windowsills and balconies.",
+    "image": "/assets/images/plants/sweet-marjoram.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Pair with a 6-inch terracotta pot or kitchen windowsill herb box.",
+    "careGuide": {
+      "sunlight": "Needs 4–6 hours of direct sun; give light afternoon shade in peak summer.",
+      "watering": "Allow topsoil to dry between waterings.",
+      "soilAndFertilizer": "Light, sandy, well-draining potting mix; avoid heavy nitrogen fertilizers.",
+      "proTip": "Snip stem tips just before flower buds open for the sweetest culinary flavor."
+    }
+  },
+  {
+    "id": "prod-italian-flat-leaf-parsley",
+    "slug": "italian-flat-leaf-parsley",
+    "sku": "KN-IND-401",
+    "name": "Italian Flat-Leaf Parsley",
+    "botanicalName": "Petroselinum crispum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Bright, vitamin-rich culinary herb for fresh chimichurri, soups, and garnishes.",
+    "description": "Flat-leaf Italian Parsley packs a cleaner, bolder herbaceous punch than curly varieties. Thriving through Indian autumn, winter, and mild balconies, its crisp dark-green leaves elevate Mediterranean dishes, detox juices, and garlic butter.",
+    "image": "/assets/images/plants/italian-flat-leaf-parsley.jpg",
+    "priceLabel": "₹119",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Use an 8-inch deep pot to accommodate parsley's long central taproot.",
+    "careGuide": {
+      "sunlight": "Prefers 3–4 hours of morning sun and afternoon shade in warmer Indian cities.",
+      "watering": "Keep soil evenly moist; do not let it wilt in heat.",
+      "soilAndFertilizer": "Rich, moisture-retentive potting mix with vermicompost.",
+      "proTip": "Always harvest outer stems from the base, leaving the center crown to push out fresh leaves."
+    }
+  },
+  {
+    "id": "prod-culinary-garden-sage",
+    "slug": "culinary-garden-sage",
+    "sku": "KN-IND-402",
+    "name": "Culinary Garden Sage",
+    "botanicalName": "Salvia officinalis",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Silvery-velvet aromatic herb for brown-butter pasta, teas, and purifying smoke.",
+    "description": "Garden Sage is a woody Mediterranean perennial prized for its textured, silvery-green velvety leaves and earthy, peppery fragrance. Whether crisped in butter, steeped for throat-soothing tea, or dried for cleansing bundles, it thrives in airy sunlit pots.",
+    "image": "/assets/images/plants/culinary-garden-sage.jpg",
+    "priceLabel": "₹169",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Requires an 8-inch breathable terracotta pot with gritty drainage.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct sunlight daily.",
+      "watering": "Water sparingly only when the top 2 inches of soil are dry; overwatering is the #1 enemy.",
+      "soilAndFertilizer": "Very well-draining sandy-loam mix with perlite or gravel.",
+      "proTip": "Ensure good air circulation around the leaves during humid monsoon months to prevent powdery mildew."
+    }
+  },
+  {
+    "id": "prod-indian-dill-suva-sowa",
+    "slug": "indian-dill-suva-sowa",
+    "sku": "KN-IND-403",
+    "name": "Indian Dill (Suva / Sowa)",
+    "botanicalName": "Anethum graveolens",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Feathery, anise-scented kitchen herb beloved in Indian subzis, dals, and salads.",
+    "description": "Known locally as Suva or Sowa Bhaji, Dill is a fast-growing, feathery green herb deeply rooted in Indian winter cooking and European pickles alike. Its delicate fronds add bright, tangy warmth to potatoes, moong dal, and yogurt dips.",
+    "image": "/assets/images/plants/indian-dill-suva-sowa.jpg",
+    "priceLabel": "₹99",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Plant in a deep 8-to-10-inch rectangular planter or terracotta pot for its taproot.",
+    "careGuide": {
+      "sunlight": "Thrives in 4–6 hours of direct sunlight, especially in cool-to-mild weather.",
+      "watering": "Keep soil lightly moist; water evenly without flooding.",
+      "soilAndFertilizer": "Loose, fertile garden soil with compost.",
+      "proTip": "Pinch off early flower umbels if you want more feathery foliage, or let them bloom to attract beneficial pollinators."
+    }
+  },
+  {
+    "id": "prod-sweet-fennel-saunf",
+    "slug": "sweet-fennel-saunf",
+    "sku": "KN-IND-404",
+    "name": "Sweet Fennel (Saunf)",
+    "botanicalName": "Foeniculum vulgare",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Aromatic feathery herb yielding sweet digestive Saunf seeds and crisp fronds.",
+    "description": "Fennel (Saunf) is a graceful, tall herb with wispy bronze-green fronds and a refreshing licorice sweetness. Grown easily in deep terrace containers, both its feathery leaves and umbrella-like seed heads are treasured in Indian kitchens and digestive mukhwas.",
+    "image": "/assets/images/plants/sweet-fennel-saunf.jpg",
+    "priceLabel": "₹99",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "terrace-outdoor",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Needs a deep 10-to-12-inch pot to support its long taproot and tall stems.",
+    "careGuide": {
+      "sunlight": "Requires 6 hours of full sunlight daily.",
+      "watering": "Water moderately when the top inch of soil dries.",
+      "soilAndFertilizer": "Well-draining, fertile loamy soil with vermicompost.",
+      "proTip": "Grow Fennel in its own pot away from Coriander or Dill to prevent cross-pollination and crowding."
+    }
+  },
+  {
+    "id": "prod-kasuri-methi-fenugreek",
+    "slug": "kasuri-methi-fenugreek",
+    "sku": "KN-IND-405",
+    "name": "Kasuri Methi / Fenugreek",
+    "botanicalName": "Trigonella foenum-graecum",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Aromatic Indian culinary herb prized for fresh Methi greens and fragrant dried leaves.",
+    "description": "No Indian kitchen garden is complete without Methi. Fast-growing and rewarding within weeks, its tender clover-like leaves bring unmistakable earthy warmth to parathas, theplas, and curries—and can be sun-dried into aromatic Kasuri Methi.",
+    "image": "/assets/images/plants/kasuri-methi-fenugreek.jpg",
+    "priceLabel": "₹99",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Thrives in wide 6-inch-deep rectangular balcony troughs or grow trays.",
+    "careGuide": {
+      "sunlight": "Needs 4–5 hours of direct morning sun.",
+      "watering": "Keep soil lightly moist; avoid overwatering seedlings.",
+      "soilAndFertilizer": "Light, loose potting mix with vermicompost and coco-peat.",
+      "proTip": "Snip leaves with scissors above the first node for a second harvest flush."
+    }
+  },
+  {
+    "id": "prod-english-lavender",
+    "slug": "english-lavender",
+    "sku": "KN-IND-406",
+    "name": "English Lavender",
+    "botanicalName": "Lavandula angustifolia",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "outdoor",
+    "tagline": "Calming purple-spiked aromatic herb bringing spa-like serenity to breezy balconies.",
+    "description": "English Lavender is celebrated worldwide for its soothing fragrance, silvery-green foliage, and violet flower spikes. While it loves cooler hill climates, it thrives in Indian urban balconies when given maximum sun, gritty drainage, and monsoon shelter.",
+    "image": "/assets/images/plants/english-lavender.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Must be planted in an 8-inch unglazed terracotta pot with extra drainage grit.",
+    "careGuide": {
+      "sunlight": "Needs 6+ hours of bright direct sun and brisk air circulation.",
+      "watering": "Water deeply only when the soil is dry 2 inches down; never mist the leaves.",
+      "soilAndFertilizer": "Fast-draining, slightly alkaline gritty mix (garden soil, sand, perlite). Avoid heavy compost.",
+      "proTip": "Move under a covered roof during continuous monsoon rains to prevent crown rot."
+    }
+  },
+  {
+    "id": "prod-german-chamomile-babuna",
+    "slug": "german-chamomile-babuna",
+    "sku": "KN-IND-407",
+    "name": "German Chamomile (Babuna)",
+    "botanicalName": "Matricaria chamomilla",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Dainty apple-scented daisy herb harvested for calming bedtime herbal teas.",
+    "description": "German Chamomile (Babuna) produces cheerful white-and-gold daisy blossoms with a sweet, crisp apple aroma. Flourishing in cool-to-mild Indian seasons and bright balconies, its dried flower heads brew into the ultimate stress-melting bedtime infusion.",
+    "image": "/assets/images/plants/german-chamomile-babuna.jpg",
+    "priceLabel": "₹149",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Looks charming in a 7-inch terracotta pot or pastel ceramic planter.",
+    "careGuide": {
+      "sunlight": "Loves 4–5 hours of gentle sun; give afternoon shade in warmer months.",
+      "watering": "Water moderately when the top inch of soil feels dry.",
+      "soilAndFertilizer": "Light, well-draining potting mix; light feeding keeps flowers abundant.",
+      "proTip": "Harvest flower heads when petals start tilting slightly downward for peak soothing oils."
+    }
+  },
+  {
+    "id": "prod-thai-sweet-basil-horapha",
+    "slug": "thai-sweet-basil-horapha",
+    "sku": "KN-IND-408",
+    "name": "Thai Sweet Basil (Horapha)",
+    "botanicalName": "Ocimum basilicum var. thyrsiflora",
+    "category": "flowers-plants",
+    "subCategory": "Herbs & Edibles",
+    "environment": "both",
+    "tagline": "Heat-loving, anise-scented purple-stemmed basil for curries, stir-fries, and balconies.",
+    "description": "Unlike delicate European basils, Thai Sweet Basil adores warm, humid Indian weather. Distinguished by its striking purple stems, glossy pointed leaves, and spicy anise-licorice aroma, it holds its bold flavor even in simmering green curries and noodle bowls.",
+    "image": "/assets/images/plants/thai-sweet-basil-horapha.jpg",
+    "priceLabel": "₹129",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Grow in an 8-inch terracotta or ceramic pot near a sunny kitchen window or balcony.",
+    "careGuide": {
+      "sunlight": "Thrives in 5–6 hours of direct sunlight daily.",
+      "watering": "Water when the topsoil feels dry; never let it droop severely.",
+      "soilAndFertilizer": "Rich, well-draining potting mix with vermicompost every 3–4 weeks.",
+      "proTip": "Pinch off the showy purple flower spikes unless you want to save seeds—pinching keeps leaves big and tender."
+    }
+  },
+  {
+    "id": "prod-adenium-arabicum-fat-caudex-desert-rose",
+    "slug": "adenium-arabicum-fat-caudex-desert-rose",
+    "sku": "KN-IND-409",
+    "name": "Adenium Arabicum (Fat Caudex Desert Rose)",
+    "botanicalName": "Adenium arabicum",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Sculptural squat caudex topped with soft pink desert blooms",
+    "description": "Prized by Indian caudex collectors, Adenium arabicum naturally develops a massive, chubby, bonsai-like trunk without heavy wiring. Its glossy dark green leaves and clusters of rose-pink trumpet flowers thrive in intense Indian summers.",
+    "image": "/assets/images/plants/adenium-arabicum-fat-caudex-desert-rose.jpg",
+    "priceLabel": "₹699",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a shallow unglazed terracotta or wide ceramic bonsai bowl to showcase the expanding caudex.",
+    "careGuide": {
+      "sunlight": "Requires 5–6 hours of direct harsh sunlight daily for compact branching and heavy flowering.",
+      "watering": "Water deeply only when the soil is bone dry; reduce sharply during monsoon and winter dormancy.",
+      "soilAndFertilizer": "Use 70% coarse cinder, pumice, and river sand with 30% cocopeat/compost; feed bone meal or balanced NPK monthly in summer.",
+      "proTip": "Raise the caudex by 1–2 cm during annual repotting to reveal dramatic sculptural root architecture."
+    }
+  },
+  {
+    "id": "prod-adenium-swazicum-swaziland-desert-rose",
+    "slug": "adenium-swazicum-swaziland-desert-rose",
+    "sku": "KN-IND-410",
+    "name": "Adenium Swazicum (Swaziland Desert Rose)",
+    "botanicalName": "Adenium swazicum",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Rare velvety-leafed Desert Rose with deep magenta star blooms",
+    "description": "A sought-after botanical species in specialty Indian nurseries, Adenium swazicum features soft, velvety, narrow leaves and rich purple-pink flowers with a darker throat. It blooms prolifically from late summer through monsoon.",
+    "image": "/assets/images/plants/adenium-swazicum-swaziland-desert-rose.jpg",
+    "priceLabel": "₹899",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a matte charcoal or slate-grey shallow bonsai pot that contrasts with the magenta flowers.",
+    "careGuide": {
+      "sunlight": "Full direct sun for at least 5 hours daily; tolerates Indian summer heat effortlessly.",
+      "watering": "Allow the gritty mix to dry completely between waterings; protect from prolonged monsoon waterlogging.",
+      "soilAndFertilizer": "Extremely fast-draining mineral mix with crushed brick, perlite, and minimal organic matter; apply low-nitrogen bloom booster in spring.",
+      "proTip": "Unlike obesum hybrids, swazicum appreciates slightly more warmth in winter—keep above 12°C."
+    }
+  },
+  {
+    "id": "prod-adenium-double-petal-white-snowflake-grafted",
+    "slug": "adenium-double-petal-white-snowflake-grafted",
+    "sku": "KN-IND-411",
+    "name": "Adenium Double Petal White (Snowflake Grafted)",
+    "botanicalName": "Adenium obesum 'Double White'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Ruffled pure-white multi-layered blooms on a sculpted caudex",
+    "description": "Grafted by expert growers in Kolkata and Pune nurseries, this variety produces rose-like double-layered ivory-white flowers above a swollen bottle-shaped trunk. It brings a serene, luminous look to sunny Indian balconies.",
+    "image": "/assets/images/plants/adenium-double-petal-white-snowflake-grafted.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Use a deep cobalt-blue or earthen terracotta shallow pot to make the crisp white petals pop.",
+    "careGuide": {
+      "sunlight": "Full outdoor sunlight (5–6 hours) ensures tight buds and clean white petals without sunburn.",
+      "watering": "Water once every 5–7 days in summer and once in 15 days during winter.",
+      "soilAndFertilizer": "Gritty cactus-adenium mix with coarse sand and vermicompost; supplement with potassium-rich fertilizer for fuller double blooms.",
+      "proTip": "Pinch off any shoots emerging below the graft union immediately so the rootstock does not overtake the white scion."
+    }
+  },
+  {
+    "id": "prod-adenium-double-petal-golden-yellow",
+    "slug": "adenium-double-petal-golden-yellow",
+    "sku": "KN-IND-412",
+    "name": "Adenium Double Petal Golden Yellow",
+    "botanicalName": "Adenium obesum 'Double Yellow'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Rare butter-yellow layered rosettes on a bonsai-ready trunk",
+    "description": "One of the most coveted grafted Adenium cultivars in India, showcasing vibrant double-layered golden-yellow flowers with subtle apricot edges. Its compact growth habit makes it ideal for sunny terrace collections.",
+    "image": "/assets/images/plants/adenium-double-petal-golden-yellow.jpg",
+    "priceLabel": "₹549",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a cream or rustic brown stoneware bonsai tray to complement the warm yellow blooms.",
+    "careGuide": {
+      "sunlight": "Thrives in bright direct sun; morning-to-early-afternoon sun preserves the richest yellow pigment.",
+      "watering": "Soak thoroughly when the caudex feels slightly soft or soil is dry 2 inches down.",
+      "soilAndFertilizer": "Porous cinder-sand-compost blend; feed with sea-weed extract and phosphorus-rich bloom feed every 3 weeks.",
+      "proTip": "Prune leggy branches in February before spring flush to encourage a dense, multi-branched flowering canopy."
+    }
+  },
+  {
+    "id": "prod-adenium-black-swan-dark-velvet-double-petal",
+    "slug": "adenium-black-swan-dark-velvet-double-petal",
+    "sku": "KN-IND-413",
+    "name": "Adenium Black Swan (Dark Velvet Double Petal)",
+    "botanicalName": "Adenium obesum 'Black Swan'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Dramatic near-black crimson double blooms for serious collectors",
+    "description": "A showstopping grafted Desert Rose prized for its deep maroon-black, velvety double petals that unfurl like miniature dark roses. Widely sought after by Indian terrace gardeners for its striking contrast against lush green foliage.",
+    "image": "/assets/images/plants/adenium-black-swan-dark-velvet-double-petal.jpg",
+    "priceLabel": "₹649",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with an ivory or light sandstone ceramic pot to highlight the dramatic dark-crimson petals.",
+    "careGuide": {
+      "sunlight": "Needs 5+ hours of direct sun to flower, though light afternoon shade in 42°C+ peak May heat prevents petal scorching.",
+      "watering": "Strict dry-between-watering schedule; avoid wetting open blooms during overhead watering.",
+      "soilAndFertilizer": "Ultra-airy pumice, perlite, and river sand mix; apply bone meal and potash during active summer growth.",
+      "proTip": "Apply a preventive copper fungicide spray at the onset of monsoon to keep the dark graft union rot-free."
+    }
+  },
+  {
+    "id": "prod-bougainvillea-glabra-sculpted-bonsai",
+    "slug": "bougainvillea-glabra-sculpted-bonsai",
+    "sku": "KN-IND-414",
+    "name": "Bougainvillea Glabra Sculpted Bonsai",
+    "botanicalName": "Bougainvillea glabra",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Gnarled woody trunk crowned with vibrant magenta paper-bracts",
+    "description": "A staple of Indian bonsai exhibitions, Bougainvillea glabra adapts effortlessly to tropical heat and develops rugged, ancient-looking bark. When mildly stressed between waterings, it erupts in dense clouds of magenta-purple bracts.",
+    "image": "/assets/images/plants/bougainvillea-glabra-sculpted-bonsai.jpg",
+    "priceLabel": "₹1,499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "weekly",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a rectangular glazed teal or slate-blue ceramic bonsai pot to contrast the bright magenta bracts.",
+    "careGuide": {
+      "sunlight": "Full, unobstructed outdoor sun for 6+ hours daily is essential for heavy blooming.",
+      "watering": "Water thoroughly when leaves just begin to droop slightly; mild dry spells trigger heavier flowering.",
+      "soilAndFertilizer": "Well-draining loamy bonsai mix with coarse sand; feed with low-nitrogen, high-potash bloom fertilizer monthly.",
+      "proTip": "Trim back long shoots to 2–3 nodes after each bloom cycle to maintain a compact cloud-like bonsai silhouette."
+    }
+  },
+  {
+    "id": "prod-premna-microphylla-mini-leaf-bonsai",
+    "slug": "premna-microphylla-mini-leaf-bonsai",
+    "sku": "KN-IND-415",
+    "name": "Premna Microphylla Mini-Leaf Bonsai",
+    "botanicalName": "Premna microphylla",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Rapid-ramifying tropical bonsai with naturally tiny glossy leaves",
+    "description": "A superstar in Indian bonsai clubs from Mumbai to Bengaluru, Premna boasts naturally tiny leaves, fast trunk thickening, and pale textured bark. It responds enthusiastically to pruning, forming dense emerald pads in record time.",
+    "image": "/assets/images/plants/premna-microphylla-mini-leaf-bonsai.jpg",
+    "priceLabel": "₹1,599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a shallow glazed celadon or sky-blue ceramic bonsai pot to highlight its pale trunk.",
+    "careGuide": {
+      "sunlight": "Enjoys bright full sun to light afternoon shade; high light keeps internodes ultra-short.",
+      "watering": "Needs consistent moisture in warm weather; water daily in peak summer.",
+      "soilAndFertilizer": "Aerated mix of akadama/cinder, cocopeat, and compost; feed liquid seaweed or balanced NPK biweekly.",
+      "proTip": "Pinch new shoots back to one pair of leaves regularly to build dense, competition-grade foliage pads."
+    }
+  },
+  {
+    "id": "prod-chinese-elm-ulmus-s-curve-bonsai",
+    "slug": "chinese-elm-ulmus-s-curve-bonsai",
+    "sku": "KN-IND-416",
+    "name": "Chinese Elm (Ulmus) S-Curve Bonsai",
+    "botanicalName": "Ulmus parvifolia",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Classic S-curved trunk with delicate serrated emerald foliage",
+    "description": "One of the most beloved beginner-friendly bonsai trees in India, the Chinese Elm features graceful weeping twigs, mottled exfoliating bark, and tiny toothed leaves. It thrives on bright balconies and adapts well to airy indoor window sills.",
+    "image": "/assets/images/plants/chinese-elm-ulmus-s-curve-bonsai.jpg",
+    "priceLabel": "₹1,399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks timeless in a traditional oval dark-blue or unglazed brown ceramic bonsai pot.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or morning sun outdoors; shield from scorching afternoon sun.",
+      "watering": "Water as soon as the topsoil feels slightly dry; never allow the shallow bonsai tray to dry out completely.",
+      "soilAndFertilizer": "Balanced bonsai substrate with pumice, cocopeat, and vermicompost; feed monthly from spring to autumn.",
+      "proTip": "Mist the canopy occasionally in dry AC rooms and rotate the pot weekly for even foliage growth."
+    }
+  },
+  {
+    "id": "prod-boxwood-buxus-cloud-pruned-bonsai",
+    "slug": "boxwood-buxus-cloud-pruned-bonsai",
+    "sku": "KN-IND-417",
+    "name": "Boxwood (Buxus) Cloud-Pruned Bonsai",
+    "botanicalName": "Buxus microphylla",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Dense evergreen micro-foliage sculpted into classic cloud pads",
+    "description": "Valued for its slow, compact growth and tiny leathery leaves, Boxwood Bonsai holds crisp geometric and cloud-pruned shapes effortlessly. Its light tan, corky bark gives even young specimens an aged, dignified character.",
+    "image": "/assets/images/plants/boxwood-buxus-cloud-pruned-bonsai.jpg",
+    "priceLabel": "₹1,199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a deep forest-green or muted beige ceramic bonsai pot to accentuate its bright green pads.",
+    "careGuide": {
+      "sunlight": "Prefers bright morning sun and dappled afternoon shade in warm Indian cities.",
+      "watering": "Keep evenly moist but well-drained; avoid waterlogging during monsoon.",
+      "soilAndFertilizer": "Loamy, well-aerated bonsai mix; fertilize lightly with slow-release organic pellets every 6 weeks.",
+      "proTip": "Use sharp bonsai shears to trim stray shoots rather than pinching, keeping the foliage pads crisp and clean."
+    }
+  },
+  {
+    "id": "prod-japanese-juniper-cascade-bonsai",
+    "slug": "japanese-juniper-cascade-bonsai",
+    "sku": "KN-IND-418",
+    "name": "Japanese Juniper Cascade Bonsai",
+    "botanicalName": "Juniperus procumbens 'Nana'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Evergreen blue-green needles cascading over a rugged rocky base",
+    "description": "The iconic symbol of traditional Japanese bonsai, Juniper procumbens features silvery-green needle foliage and flexible branches trained into dramatic cascade or windswept forms. Best suited for bright, airy balconies and cooler Indian winters.",
+    "image": "/assets/images/plants/japanese-juniper-cascade-bonsai.jpg",
+    "priceLabel": "₹1,699",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "weekly",
+    "difficulty": "collector",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Showcase in a tall, narrow cascade-style unglazed stoneware pot so branches drape gracefully below the rim.",
+    "careGuide": {
+      "sunlight": "Needs bright outdoor light with good air circulation; protect from intense 40°C+ afternoon glare.",
+      "watering": "Let the top layer dry slightly between waterings; mist the foliage lightly on dry evenings.",
+      "soilAndFertilizer": "Very gritty volcanic cinder/pumice mix with minimal organic matter; feed mild liquid fertilizer monthly.",
+      "proTip": "Never keep a Juniper permanently indoors—it needs natural outdoor airflow and seasonal temperature shifts to survive."
+    }
+  },
+  {
+    "id": "prod-water-jasmine-wrightia-flowering-bonsai",
+    "slug": "water-jasmine-wrightia-flowering-bonsai",
+    "sku": "KN-IND-419",
+    "name": "Water Jasmine (Wrightia) Flowering Bonsai",
+    "botanicalName": "Wrightia religiosa",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Graceful weeping branches dotted with sweet-scented white stars",
+    "description": "A favorite tropical flowering bonsai across South and West India, Water Jasmine produces pendulous clusters of pure-white, star-shaped blooms with a delicate jasmine fragrance. Its smooth pale bark and fine twigging look exquisite year-round.",
+    "image": "/assets/images/plants/water-jasmine-wrightia-flowering-bonsai.jpg",
+    "priceLabel": "₹1,499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": true,
+    "potPairingAdvice": "Match with a shallow glazed turquoise or ivory ceramic bonsai dish to highlight its white blossoms.",
+    "careGuide": {
+      "sunlight": "Thrives in 4–6 hours of direct sunlight; morning sun with light afternoon shade works well in peak summer.",
+      "watering": "Loves consistent moisture—never let the rootball dry out completely; enjoys high humidity.",
+      "soilAndFertilizer": "Moisture-retentive yet aerated mix of cocopeat, cinder, and compost; feed bloom fertilizer every 2 weeks.",
+      "proTip": "Place a shallow pebble tray with water beneath the pot during dry summer months to boost local humidity."
+    }
+  },
+  {
+    "id": "prod-dwarf-pomegranate-anar-fruiting-bonsai",
+    "slug": "dwarf-pomegranate-anar-fruiting-bonsai",
+    "sku": "KN-IND-420",
+    "name": "Dwarf Pomegranate (Anar) Fruiting Bonsai",
+    "botanicalName": "Punica granatum 'Nana'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Bright orange-red blossoms followed by miniature ruby pomegranates",
+    "description": "This true dwarf pomegranate variety rewards Indian gardeners with fiery vermilion flowers and real marble-sized ruby fruits on a twisted miniature trunk. Its glossy narrow leaves turn golden-amber in winter.",
+    "image": "/assets/images/plants/dwarf-pomegranate-anar-fruiting-bonsai.jpg",
+    "priceLabel": "₹1,199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "moderate",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a deep olive-green or earthy terracotta bonsai pot to complement the fiery orange blooms and fruit.",
+    "careGuide": {
+      "sunlight": "Requires 5–6 hours of direct sunlight to set flowers and miniature fruits.",
+      "watering": "Water regularly when topsoil dries; avoid letting it wilt while fruiting.",
+      "soilAndFertilizer": "Well-draining loamy mix with vermicompost; switch to low-nitrogen, high-potassium fertilizer when buds appear.",
+      "proTip": "Leave only 2–3 miniature fruits on young bonsai trees so the plant does not exhaust its energy reserves."
+    }
+  },
+  {
+    "id": "prod-braided-money-tree-pachira-bonsai",
+    "slug": "braided-money-tree-pachira-bonsai",
+    "sku": "KN-IND-421",
+    "name": "Braided Money Tree (Pachira) Bonsai",
+    "botanicalName": "Pachira aquatica",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Hand-braided sculptural trunk crowned with lucky five-lobed leaves",
+    "description": "A Vastu and Feng Shui favorite in Indian homes and offices, Pachira aquatica features five interwoven stems topped by a lush canopy of glossy palmate leaves. It brings prosperity symbolism and effortless tropical greenery to desks and living rooms.",
+    "image": "/assets/images/plants/braided-money-tree-pachira-bonsai.jpg",
+    "priceLabel": "₹999",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a sleek matte white or gold-accented ceramic planter to enhance its prosperous Vastu appeal.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect indoor light; avoid harsh direct afternoon rays that scorch leaves.",
+      "watering": "Water thoroughly once every 7–10 days when the top 2 inches of soil are dry.",
+      "soilAndFertilizer": "Well-draining peat-perlite-cocopeat mix; feed diluted liquid houseplant fertilizer once a month in summer.",
+      "proTip": "Rotate the pot a quarter turn weekly so the canopy grows evenly toward your window."
+    }
+  },
+  {
+    "id": "prod-sansevieria-cylindrica-african-spear",
+    "slug": "sansevieria-cylindrica-african-spear",
+    "sku": "KN-IND-422",
+    "name": "Sansevieria Cylindrica (African Spear)",
+    "botanicalName": "Dracaena angolensis",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Sculptural upright cylindrical spears with subtle silver banding",
+    "description": "A bold architectural succulent featuring thick, round, spear-like leaves arranged in a sleek fan or braided form. Virtually indestructible in Indian apartments, it purifies indoor air even at night while demanding minimal water.",
+    "image": "/assets/images/plants/sansevieria-cylindrica-african-spear.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a minimalist matte black, white, or ribbed terracotta cylinder pot.",
+    "careGuide": {
+      "sunlight": "Adapts from low indoor corners to bright indirect light; tolerates gentle morning sun.",
+      "watering": "Water once every 12–18 days only when the pot is completely dry.",
+      "soilAndFertilizer": "Gritty cactus mix with pumice and sand; feed once every 2 months during warm weather.",
+      "proTip": "Wipe the smooth cylindrical spears with a damp cloth monthly to keep pores dust-free."
+    }
+  },
+  {
+    "id": "prod-sansevieria-fernwood-mikado",
+    "slug": "sansevieria-fernwood-mikado",
+    "sku": "KN-IND-423",
+    "name": "Sansevieria Fernwood Mikado",
+    "botanicalName": "Dracaena suffruticosa 'Fernwood Mikado'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Fountain-like cluster of slender dark-green striped quills",
+    "description": "Compact and modern, Fernwood Mikado grows as a dense rosette of slender, semi-cylindrical quills mottled with dark forest-green bands. Its tidy tabletop footprint makes it a top pick for Indian study desks and bedside tables.",
+    "image": "/assets/images/plants/sansevieria-fernwood-mikado.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Looks crisp in a small pastel-grey or warm ceramic desk planter.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light and tolerates moderate office/bedroom lighting.",
+      "watering": "Water sparingly every 10–14 days; avoid pouring water directly into the center crown.",
+      "soilAndFertilizer": "Fast-draining succulent mix; minimal fertilizer needed—a light spring feed suffices.",
+      "proTip": "Keep slightly snug in its pot to encourage dense, upright quill clustering."
+    }
+  },
+  {
+    "id": "prod-sansevieria-whale-fin-masoniana",
+    "slug": "sansevieria-whale-fin-masoniana",
+    "sku": "KN-IND-424",
+    "name": "Sansevieria Whale Fin (Masoniana)",
+    "botanicalName": "Dracaena masoniana",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Monumental paddle-shaped leaf mottled like a whale's dorsal fin",
+    "description": "A coveted collector's Snake Plant famous for its giant, broad, paddle-like leaves splashed with pale jade marbling and a thin reddish-brown rim. Even a single rooted Whale Fin leaf makes an unforgettable sculptural statement.",
+    "image": "/assets/images/plants/sansevieria-whale-fin-masoniana.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Elevate in a heavy architectural concrete or fluted ceramic pot to balance the tall broad leaf.",
+    "careGuide": {
+      "sunlight": "Prefers bright indirect light to keep its mottled marbling vivid; tolerates lower light.",
+      "watering": "Water deeply every 14–20 days only after the soil dries out completely.",
+      "soilAndFertilizer": "Chunky, porous aroid-succulent blend with perlite and bark; feed lightly in summer.",
+      "proTip": "Use a heavy pot—as the thick rhizome sends up new pups, lightweight plastic pots can warp or tip."
+    }
+  },
+  {
+    "id": "prod-sansevieria-bantel-s-sensation-white-stripe",
+    "slug": "sansevieria-bantel-s-sensation-white-stripe",
+    "sku": "KN-IND-425",
+    "name": "Sansevieria Bantel's Sensation (White Stripe)",
+    "botanicalName": "Dracaena trifasciata 'Bantel's Sensation'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Slender vertical blades pinstriped with crisp ivory-white bands",
+    "description": "An elegant variegated Snake Plant prized by collectors for its narrow, upright leaves etched with clean vertical white stripes. It offers a refined, high-contrast look for contemporary living rooms and workspaces.",
+    "image": "/assets/images/plants/sansevieria-bantel-s-sensation-white-stripe.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": true,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a sleek matte charcoal or emerald-green ceramic planter to highlight the white variegation.",
+    "careGuide": {
+      "sunlight": "Needs brighter indirect light than standard green snake plants to maintain crisp white stripes.",
+      "watering": "Water only when completely dry, roughly every 12–15 days; sensitive to soggy soil.",
+      "soilAndFertilizer": "Extra-gritty perlite and coarse sand mix; feed diluted balanced fertilizer once a month in summer.",
+      "proTip": "Never propagate from leaf cuttings if you want to keep the white stripes—only rhizome division preserves variegation."
+    }
+  },
+  {
+    "id": "prod-haworthia-cooperi-translucent-window-plant",
+    "slug": "haworthia-cooperi-translucent-window-plant",
+    "sku": "KN-IND-426",
+    "name": "Haworthia Cooperi (Translucent Window Plant)",
+    "botanicalName": "Haworthia cooperi",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Glowing jelly-like green cushions that look like tiny glass marbles",
+    "description": "One of the most mesmerizing succulents in Indian collector circles, Haworthia cooperi forms tight rosettes of plump, translucent leaf tips. Light shines right through the watery 'windows', making the plant glow like emerald crystal.",
+    "image": "/assets/images/plants/haworthia-cooperi-translucent-window-plant.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a small matte black or terracotta 3-inch pot topped with white river pebbles.",
+    "careGuide": {
+      "sunlight": "Bright filtered window light indoors; direct afternoon sun will turn the translucent tips brown.",
+      "watering": "Water sparingly every 10–14 days when soil is dry; avoid misting.",
+      "soilAndFertilizer": "80% mineral grit (pumice, perlite, cinder) and 20% cocopeat/compost; feed quarter-strength succulent food in spring.",
+      "proTip": "If the plump leaves start wrinkling slightly, it is a clear signal to give it a deep bottom-watering soak."
+    }
+  },
+  {
+    "id": "prod-haworthia-retusa-star-window-succulent",
+    "slug": "haworthia-retusa-star-window-succulent",
+    "sku": "KN-IND-427",
+    "name": "Haworthia Retusa (Star Window Succulent)",
+    "botanicalName": "Haworthia retusa",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Geometric star rosette with flat, crystalline triangular windows",
+    "description": "A compact South African jewel popular on bright Indian desks, Haworthia retusa features thick, triangular, recurved leaves with flat translucent tops etched in pale green lines. It stays tidy and offsets gradually into lush clusters.",
+    "image": "/assets/images/plants/haworthia-retusa-star-window-succulent.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a shallow geometric ceramic pot with coarse grit top-dressing.",
+    "careGuide": {
+      "sunlight": "Bright indirect light near an east-facing window; ideal for indoor shelves.",
+      "watering": "Water every 10–12 days in summer and every 3 weeks in winter/monsoon.",
+      "soilAndFertilizer": "Very porous succulent mix with pumice and sand; minimal feeding required.",
+      "proTip": "Use a soft paintbrush to gently dust sand or debris out of the tight central rosette."
+    }
+  },
+  {
+    "id": "prod-lithops-living-stones-pebble-plant",
+    "slug": "lithops-living-stones-pebble-plant",
+    "sku": "KN-IND-428",
+    "name": "Lithops (Living Stones Pebble Plant)",
+    "botanicalName": "Lithops lesliei",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Camouflaged desert pebbles that split open to reveal daisy blooms",
+    "description": "Fascinating miniature 'living stones' that mimic patterned desert pebbles to hide from predators. Each pair of fleshy fused leaves splits once a year to push out a fresh pair—and occasionally a bright yellow or white daisy-like flower.",
+    "image": "/assets/images/plants/lithops-living-stones-pebble-plant.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pot in a deep (4-inch) terracotta pot with 100% gravel top-dressing to match its pebble camouflage.",
+    "careGuide": {
+      "sunlight": "Needs 4+ hours of bright morning sun or intense window light with strong airflow.",
+      "watering": "Water ONLY when the tops look slightly sunken/wrinkled during active growth; NEVER water while splitting in winter/spring.",
+      "soilAndFertilizer": "90% inorganic grit (pumice, akadama, crushed granite) and 10% soil; rarely needs fertilizer.",
+      "proTip": "The #1 rule with Lithops in India: keep them bone-dry during humid monsoon months or they will burst from excess moisture."
+    }
+  },
+  {
+    "id": "prod-split-rock-succulent-pleiospilos",
+    "slug": "split-rock-succulent-pleiospilos",
+    "sku": "KN-IND-429",
+    "name": "Split Rock Succulent (Pleiospilos)",
+    "botanicalName": "Pleiospilos nelii",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Granite-textured twin lobes that bloom like golden-orange daisies",
+    "description": "Resembling a cracked desert stone speckled with tiny dark dots, Pleiospilos nelii is a prized mesemb for Indian succulent enthusiasts. Its chunky, stacked leaf pairs open to produce surprisingly large, fragrant apricot-yellow flowers.",
+    "image": "/assets/images/plants/split-rock-succulent-pleiospilos.jpg",
+    "priceLabel": "₹449",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Pair with an unglazed clay or slate-grey pot topped with natural river grit.",
+    "careGuide": {
+      "sunlight": "Bright morning sun and strong indirect light all day; shield from harsh afternoon heat.",
+      "watering": "Water only when the inner pair of leaves feels soft; never water when the outer leaves are still plump and being absorbed.",
+      "soilAndFertilizer": "Ultra-gritty mineral substrate (85% pumice/sand); no fertilizer needed.",
+      "proTip": "A healthy Split Rock should only have 1–2 pairs of leaves at a time; 'stacking' 3+ pairs means it is being overwatered."
+    }
+  },
+  {
+    "id": "prod-echeveria-perle-von-nurnberg",
+    "slug": "echeveria-perle-von-nurnberg",
+    "sku": "KN-IND-430",
+    "name": "Echeveria Perle von Nurnberg",
+    "botanicalName": "Echeveria 'Perle von Nurnberg'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Iridescent dusty-lavender and rose-pink geometric rosette",
+    "description": "A crowd-favorite pastel succulent in Indian hill and urban nurseries, famed for its symmetrical rosette of powdery lilac-grey leaves flushed with metallic pink edges. Under bright light, its colors deepen into rich plum-rose.",
+    "image": "/assets/images/plants/echeveria-perle-von-nurnberg.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks enchanting in a matte cream, blush-pink, or rustic terracotta pot.",
+    "careGuide": {
+      "sunlight": "Needs bright morning sun (3–4 hours) to stay compact and lavender-pink; low light causes stretching.",
+      "watering": "Water at the soil line once every 7–10 days when completely dry; avoid wetting the powdery leaves.",
+      "soilAndFertilizer": "Fast-draining cactus mix with perlite and cinder; feed diluted succulent food once in spring.",
+      "proTip": "Never touch the powdery white coating (farina) on the leaves—it acts as natural sunscreen and won't grow back if rubbed off."
+    }
+  },
+  {
+    "id": "prod-echeveria-lola-pastel-pearl-rosette",
+    "slug": "echeveria-lola-pastel-pearl-rosette",
+    "sku": "KN-IND-431",
+    "name": "Echeveria Lola (Pastel Pearl Rosette)",
+    "botanicalName": "Echeveria 'Lola'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Porcelain-like pearlescent rosette sculpted like a blooming lotus",
+    "description": "One of the most photogenic hybrid Echeverias, 'Lola' forms tight, rose-shaped rosettes of pale silvery-lavender leaves tipped with delicate blush pink. Its compact form makes it a jewel for sunny balcony shelves.",
+    "image": "/assets/images/plants/echeveria-lola-pastel-pearl-rosette.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a shallow white porcelain or soft pastel ceramic cup with drainage.",
+    "careGuide": {
+      "sunlight": "Bright morning sunlight with afternoon shade in hot Indian summers.",
+      "watering": "Water deeply only when soil is dry; use a narrow-spout watering can to keep the crown dry.",
+      "soilAndFertilizer": "70% gritty inorganic mix (pumice/perlite) and 30% cocopeat-compost; minimal feeding.",
+      "proTip": "Remove dried lower leaves promptly with tweezers so mealybugs don't hide beneath the rosette."
+    }
+  },
+  {
+    "id": "prod-echeveria-laui-powdery-white-lotus",
+    "slug": "echeveria-laui-powdery-white-lotus",
+    "sku": "KN-IND-432",
+    "name": "Echeveria Laui (Powdery White Lotus)",
+    "botanicalName": "Echeveria laui",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Rare chalky-white rosette coated in thick snow-like farina",
+    "description": "The undisputed queen of collector Echeverias in India, Echeveria laui features fat, spoon-shaped leaves covered in a thick, luminous white-blue powdery bloom. Its slow, symmetrical growth makes every specimen a prized centerpiece.",
+    "image": "/assets/images/plants/echeveria-laui-powdery-white-lotus.jpg",
+    "priceLabel": "₹699",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Set in a contrasting dark charcoal or slate stoneware pot to make the chalky-white rosette glow.",
+    "careGuide": {
+      "sunlight": "Bright filtered sun with strong ventilation; avoid harsh midday heat and rain.",
+      "watering": "Bottom-water every 12–15 days so droplets never mar the thick white farina.",
+      "soilAndFertilizer": "80% pumice/cinder/perlite mineral mix; avoid high-nitrogen fertilizers.",
+      "proTip": "Handle exclusively by the pot rim—even a gentle fingertip touch leaves a permanent smudge on the white farina."
+    }
+  },
+  {
+    "id": "prod-ghost-plant-graptopetalum",
+    "slug": "ghost-plant-graptopetalum",
+    "sku": "KN-IND-433",
+    "name": "Ghost Plant (Graptopetalum)",
+    "botanicalName": "Graptopetalum paraguayense",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Trailing opalescent grey-pink rosettes that cascade over pot rims",
+    "description": "A tough, fast-multiplying succulent ideal for Indian balconies, Ghost Plant forms silvery-lavender rosettes atop trailing stems that spill gracefully over planters. It shifts hues from opal-blue in shade to warm apricot-pink in sun.",
+    "image": "/assets/images/plants/ghost-plant-graptopetalum.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal for terracotta hanging bowls or tiered balcony planters where stems can drape.",
+    "careGuide": {
+      "sunlight": "Thrives in 4–5 hours of direct sun; tolerates partial shade with slightly greener tones.",
+      "watering": "Water once every 7–10 days when soil dries out; very drought-tolerant.",
+      "soilAndFertilizer": "Standard sandy succulent mix; feed lightly once in spring.",
+      "proTip": "Fallen leaves root effortlessly—simply lay them on dry soil to grow a whole colony of baby rosettes."
+    }
+  },
+  {
+    "id": "prod-sempervivum-hens-and-chicks",
+    "slug": "sempervivum-hens-and-chicks",
+    "sku": "KN-IND-434",
+    "name": "Sempervivum (Hens and Chicks)",
+    "botanicalName": "Sempervivum tectorum",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Hardy alpine rosettes that multiply into dense living carpets",
+    "description": "Called 'Hens and Chicks' because the main mother rosette sends out rings of miniature baby offsets on runners, Sempervivum is beloved in cooler Indian cities and shaded balconies. Its pointed leaves flush burgundy-red along the tips.",
+    "image": "/assets/images/plants/sempervivum-hens-and-chicks.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in wide, shallow terracotta dishes or rocky trough planters to give offsets room to spread.",
+    "careGuide": {
+      "sunlight": "Enjoys bright morning sun; provide afternoon shade in hot lowland Indian summers.",
+      "watering": "Water sparingly when topsoil is dry; keep sheltered from heavy monsoon downpours.",
+      "soilAndFertilizer": "Very gritty, sandy cactus mix; thrives even in lean, unfertilized soil.",
+      "proTip": "After a mother rosette blooms once, it naturally fades away while leaving dozens of healthy chicks to take over."
+    }
+  },
+  {
+    "id": "prod-black-rose-aeonium-zwartkop",
+    "slug": "black-rose-aeonium-zwartkop",
+    "sku": "KN-IND-435",
+    "name": "Black Rose Aeonium (Zwartkop)",
+    "botanicalName": "Aeonium arboreum 'Zwartkop'",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Dramatic branching stems crowned with glossy near-black rosettes",
+    "description": "An unmistakable architectural succulent featuring tall, branching stems tipped with gleaming deep-burgundy, almost-black rosettes. Widely grown in Pune, Bengaluru, and hill-station nurseries, it adds moody, high-fashion drama to sunny patios.",
+    "image": "/assets/images/plants/black-rose-aeonium-zwartkop.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "weekly",
+    "difficulty": "moderate",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a crisp white or brushed-brass pot to make the dark obsidian rosettes stand out.",
+    "careGuide": {
+      "sunlight": "Needs bright direct sun for the deepest black coloration; turns olive-green in shade.",
+      "watering": "Water when top 2 inches of soil dry out; reduce watering in peak summer dormancy.",
+      "soilAndFertilizer": "Well-draining sandy-loam mix; feed lightly in autumn and spring when rosettes actively grow.",
+      "proTip": "If stems grow tall and bare, prune and root the top rosettes—the bare stem will sprout multiple new heads."
+    }
+  },
+  {
+    "id": "prod-string-of-bananas-curio-radicans",
+    "slug": "string-of-bananas-curio-radicans",
+    "sku": "KN-IND-436",
+    "name": "String of Bananas (Curio Radicans)",
+    "botanicalName": "Curio radicans",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Lush cascading vines of plump crescent-shaped green bananas",
+    "description": "Faster-growing and hardier in Indian heat than String of Pearls, String of Bananas drapes effortlessly from hanging baskets with curved, banana-shaped succulent leaves. Each leaf has a tiny translucent window stripe along its side.",
+    "image": "/assets/images/plants/string-of-bananas-curio-radicans.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "living-room",
+      "desk-tabletop"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Display in a macramé hanger or elevated ceramic wall planter so the trails can cascade freely.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or morning sun on a sheltered balcony.",
+      "watering": "Water when the soil is dry and the 'bananas' feel slightly soft rather than firm.",
+      "soilAndFertilizer": "Porous succulent mix with perlite and cocopeat; feed diluted liquid fertilizer monthly in summer.",
+      "proTip": "Coil bare trailing stems back onto the top of the soil to root and create a fuller, denser crown."
+    }
+  },
+  {
+    "id": "prod-string-of-hearts-ceropegia-woodii",
+    "slug": "string-of-hearts-ceropegia-woodii",
+    "sku": "KN-IND-437",
+    "name": "String of Hearts (Ceropegia Woodii)",
+    "botanicalName": "Ceropegia woodii",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Delicate purple-threaded vines strung with silver-marbled hearts",
+    "description": "A romantic trailing tuberous succulent featuring slender cascading vines adorned with tiny heart-shaped leaves marbled in silver and sage-green, with dusty-rose undersides. It thrives on bright indoor shelves and window sills.",
+    "image": "/assets/images/plants/string-of-hearts-ceropegia-woodii.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Hang in a minimalist white ceramic pot or place on a high bookshelf edge.",
+    "careGuide": {
+      "sunlight": "Bright indirect light keeps leaves plump and closely spaced along the vine.",
+      "watering": "Let soil dry completely between waterings; its underground tubers store water.",
+      "soilAndFertilizer": "Light, airy succulent mix with perlite; feed half-strength houseplant fertilizer every 4–6 weeks.",
+      "proTip": "Little beige bead-like tubers (aerial tubers) form along mature vines—pin them onto moist soil to propagate effortlessly."
+    }
+  },
+  {
+    "id": "prod-string-of-dolphins-curio-peregrinus",
+    "slug": "string-of-dolphins-curio-peregrinus",
+    "sku": "KN-IND-438",
+    "name": "String of Dolphins (Curio Peregrinus)",
+    "botanicalName": "Curio x peregrinus",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Playful trailing stems lined with leaves shaped like leaping dolphins",
+    "description": "A whimsical hybrid succulent whose curved leaves genuinely look like pods of tiny green dolphins leaping along slender vines. Extremely popular in urban Indian plant boutiques for hanging corners and bright desks.",
+    "image": "/assets/images/plants/string-of-dolphins-curio-peregrinus.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony",
+      "living-room"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with an ocean-blue or clean white hanging ceramic planter to play up the dolphin motif.",
+    "careGuide": {
+      "sunlight": "Needs bright indirect light or 2–3 hours of gentle morning sun; leaves flatten out if light is too dim.",
+      "watering": "Water every 8–12 days only when the topsoil is thoroughly dry.",
+      "soilAndFertilizer": "Gritty cactus-succulent mix with pumice and perlite; feed lightly in spring and monsoon.",
+      "proTip": "If new leaves start looking flat instead of dolphin-shaped, move the pot closer to a bright window."
+    }
+  },
+  {
+    "id": "prod-ruby-necklace-othonna-capensis",
+    "slug": "ruby-necklace-othonna-capensis",
+    "sku": "KN-IND-439",
+    "name": "Ruby Necklace (Othonna Capensis)",
+    "botanicalName": "Othonna capensis",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Trailing ruby-purple stems studded with bean-like leaves and yellow daisies",
+    "description": "A vibrant trailing succulent whose slender magenta-purple vines and plump, jelly-bean-like leaves flush deep burgundy in Indian sunlight. It rewards sunny balconies with cheerful, bright-yellow daisy blooms.",
+    "image": "/assets/images/plants/ruby-necklace-othonna-capensis.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "weekly",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Looks striking spilling over a weathered terracotta hanging pot or stone balcony ledge.",
+    "careGuide": {
+      "sunlight": "Full sun to bright light brings out the richest ruby-purple stems and yellow flowers.",
+      "watering": "Water when the top inch of soil dries; slightly thirstier than thick-leaved cacti.",
+      "soilAndFertilizer": "Well-draining sandy mix; feed balanced liquid fertilizer monthly during active growth.",
+      "proTip": "Pinch back leggy tips regularly to keep the cascading curtain lush and full from the crown down."
+    }
+  },
+  {
+    "id": "prod-panda-plant-chocolate-soldier-kalanchoe",
+    "slug": "panda-plant-chocolate-soldier-kalanchoe",
+    "sku": "KN-IND-440",
+    "name": "Panda Plant (Chocolate Soldier Kalanchoe)",
+    "botanicalName": "Kalanchoe tomentosa",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Velvety silver-green felt leaves stitched with cocoa-brown tips",
+    "description": "Adored for its soft, fuzzy, felt-like leaves dotted with chocolate-brown markings along the edges, the Panda Plant is both tactile and tough. It grows into a charming miniature shrub well suited for bright Indian window sills.",
+    "image": "/assets/images/plants/panda-plant-chocolate-soldier-kalanchoe.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a warm terracotta or speckled cream ceramic pot to echo its cocoa-brown leaf tips.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or gentle morning sun; strong light keeps the brown markings crisp.",
+      "watering": "Water at the base every 10–14 days when completely dry; avoid wetting the fuzzy leaves.",
+      "soilAndFertilizer": "Sandy, fast-draining succulent mix; feed quarter-strength fertilizer twice a year.",
+      "proTip": "Never mist the velvety foliage—trapped moisture on the fine hairs can cause fungal spotting."
+    }
+  },
+  {
+    "id": "prod-paddle-plant-flapjack-kalanchoe",
+    "slug": "paddle-plant-flapjack-kalanchoe",
+    "sku": "KN-IND-441",
+    "name": "Paddle Plant (Flapjack Kalanchoe)",
+    "botanicalName": "Kalanchoe thyrsiflora",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Stacked disc-like green paddles rimmed in fiery crimson-red",
+    "description": "Bold and sculptural, the Paddle Plant stacks thick, round, clam-shell leaves coated in a silvery-white powder that blushes fiery red along the rims in cool or sunny weather. It makes a dramatic geometric accent on sunny balconies.",
+    "image": "/assets/images/plants/paddle-plant-flapjack-kalanchoe.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a wide matte-black or sandstone cylinder pot to contrast the red-rimmed paddles.",
+    "careGuide": {
+      "sunlight": "Loves 4–5 hours of direct sunlight for vibrant red leaf margins.",
+      "watering": "Water deeply every 10–14 days when soil is dry; tolerates dry Indian winters effortlessly.",
+      "soilAndFertilizer": "Coarse cactus-succulent soil with sand and pumice; feed once in spring.",
+      "proTip": "Protect the powdery silvery coating on the paddles from heavy rain splashes."
+    }
+  },
+  {
+    "id": "prod-jelly-bean-plant-pork-and-beans",
+    "slug": "jelly-bean-plant-pork-and-beans",
+    "sku": "KN-IND-442",
+    "name": "Jelly Bean Plant (Pork and Beans)",
+    "botanicalName": "Sedum rubrotinctum",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Glossy green jelly-bean leaves that blush bright cherry-red in sun",
+    "description": "A cheerful, fast-spreading succulent covered in plump, glossy, bean-shaped leaves that turn brilliant crimson at the tips under sunny skies. It fills shallow bowls quickly and thrives in warm Indian balcony gardens.",
+    "image": "/assets/images/plants/jelly-bean-plant-pork-and-beans.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a shallow terracotta bowl or rustic wooden planter box.",
+    "careGuide": {
+      "sunlight": "Full sun to bright light; sun-stressed tips turn the brightest cherry-red.",
+      "watering": "Water once every 7–10 days when topsoil dries out.",
+      "soilAndFertilizer": "Porous sandy succulent mix; minimal fertilizer needed.",
+      "proTip": "Handle gently—the plump 'jelly beans' detach easily, though every fallen bean quickly sprouts a new plant."
+    }
+  },
+  {
+    "id": "prod-string-of-buttons-crassula-perforata",
+    "slug": "string-of-buttons-crassula-perforata",
+    "sku": "KN-IND-443",
+    "name": "String of Buttons (Crassula Perforata)",
+    "botanicalName": "Crassula perforata",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Stacked geometric green triangles threaded like beads on a stem",
+    "description": "An intriguing architectural succulent with thick, diamond-shaped, pale-green leaves pierced through the center by upright stems, resembling stacked buttons on a string. Sunlit edges blush a charming pinkish-red.",
+    "image": "/assets/images/plants/string-of-buttons-crassula-perforata.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Look great in a clean geometric concrete or ceramic cube planter.",
+    "careGuide": {
+      "sunlight": "Bright indirect light indoors or morning sun outdoors keeps leaf stacks tight.",
+      "watering": "Water every 10–14 days when soil is dry; avoid overwatering in monsoon.",
+      "soilAndFertilizer": "Gritty cactus-succulent blend; light spring feed only.",
+      "proTip": "Snip tall stems cleanly between leaf pairs to encourage branching and keep the clump compact."
+    }
+  },
+  {
+    "id": "prod-blue-chalksticks-senecio-serpens",
+    "slug": "blue-chalksticks-senecio-serpens",
+    "sku": "KN-IND-444",
+    "name": "Blue Chalksticks (Senecio Serpens)",
+    "botanicalName": "Curio repens",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Powder-blue finger-like foliage forming a cool coastal mound",
+    "description": "Famous for its striking matte powder-blue cylindrical leaves, Blue Chalksticks creates a refreshing cool-toned contrast against terracotta pots and warm Indian greenery. It spreads neatly as a low, sculptural groundcover or balcony bowl specimen.",
+    "image": "/assets/images/plants/blue-chalksticks-senecio-serpens.jpg",
+    "priceLabel": "₹229",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with warm orange terracotta pots to create a stunning blue-and-clay color contrast.",
+    "careGuide": {
+      "sunlight": "Full sun to bright light preserves its intense silvery-blue pigment.",
+      "watering": "Drought-tolerant; water only when soil dries out completely.",
+      "soilAndFertilizer": "Fast-draining sandy-gritty soil; no heavy fertilizing needed.",
+      "proTip": "Ideal as a 'filler' around taller Agaves or Desert Roses in mixed sunny terrace arrangements."
+    }
+  },
+  {
+    "id": "prod-foxtail-agave-agave-attenuata",
+    "slug": "foxtail-agave-agave-attenuata",
+    "sku": "KN-IND-445",
+    "name": "Foxtail Agave (Agave Attenuata)",
+    "botanicalName": "Agave attenuata",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Spineless, soft-edged silvery-green rosette for modern spaces",
+    "description": "Unlike spiky agaves, Foxtail Agave has smooth, spineless, gracefully curving seafoam-green leaves that form an architectural rosette. Safe for homes with heavy foot traffic, it elevates modern Indian living rooms, entryways, and balconies.",
+    "image": "/assets/images/plants/foxtail-agave-agave-attenuata.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "living-room",
+      "terrace-outdoor"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Anchor in a wide architectural concrete, fiberglass, or matte ceramic planter.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light or filtered sun; harsh 45°C midday sun can bleach its soft leaves.",
+      "watering": "Water deeply every 10–14 days in summer and monthly in winter.",
+      "soilAndFertilizer": "Well-draining sandy loam with pumice; feed once in spring with balanced fertilizer.",
+      "proTip": "Wipe dust off the broad leaves gently with a soft dry brush to keep its silvery sheen intact."
+    }
+  },
+  {
+    "id": "prod-queen-victoria-agave",
+    "slug": "queen-victoria-agave",
+    "sku": "KN-IND-446",
+    "name": "Queen Victoria Agave",
+    "botanicalName": "Agave victoriae-reginae",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Sculptural dark-green rosette etched with crisp white geometric lines",
+    "description": "A true collector's masterpiece, Queen Victoria Agave forms an ultra-compact, globe-like rosette of stiff, triangular dark-green leaves painted with striking white margins. Slow-growing and architectural, it looks like living origami.",
+    "image": "/assets/images/plants/queen-victoria-agave.jpg",
+    "priceLabel": "₹649",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor",
+      "desk-tabletop"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Showcase in a minimalist unglazed dark stoneware pot with coarse black lava grit.",
+    "careGuide": {
+      "sunlight": "Loves 4–6 hours of bright direct sun for tight, compact geometry.",
+      "watering": "Water sparingly every 2–3 weeks; extremely sensitive to overwatering and monsoon rot.",
+      "soilAndFertilizer": "80% mineral grit (pumice, cinder, coarse sand) and 20% soil; minimal fertilizer.",
+      "proTip": "Keep sheltered under an awning during heavy monsoon rains to prevent crown rot."
+    }
+  },
+  {
+    "id": "prod-pincushion-cactus-mammillaria",
+    "slug": "pincushion-cactus-mammillaria",
+    "sku": "KN-IND-447",
+    "name": "Pincushion Cactus (Mammillaria)",
+    "botanicalName": "Mammillaria zeilmanniana",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Charming globe cactus that wears a halo of bright pink blooms",
+    "description": "One of the easiest flowering cacti for Indian homes, this compact globe-shaped Mammillaria is covered in neat radial spines and crowns itself with a ring of vibrant magenta-pink blossoms in spring and summer.",
+    "image": "/assets/images/plants/pincushion-cactus-mammillaria.jpg",
+    "priceLabel": "₹199",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pair with a small, brightly glazed Mexican-style ceramic or classic clay pot.",
+    "careGuide": {
+      "sunlight": "Needs 4+ hours of direct sunlight or a very bright south/west window to bloom.",
+      "watering": "Water once every 10–14 days in summer; keep nearly dry in winter.",
+      "soilAndFertilizer": "Porous cactus mix with coarse sand and perlite; feed low-nitrogen cactus food in spring.",
+      "proTip": "A slightly cooler, drier winter rest triggers an abundant halo of pink flowers come March."
+    }
+  },
+  {
+    "id": "prod-star-cactus-astrophytum-asterias",
+    "slug": "star-cactus-astrophytum-asterias",
+    "sku": "KN-IND-448",
+    "name": "Star Cactus (Astrophytum Asterias)",
+    "botanicalName": "Astrophytum asterias",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Spineless eight-ribbed sea-urchin dome dotted with white flecks",
+    "description": "A jewel among cactus collectors across India, Astrophytum asterias is completely spineless and shaped like a flattened eight-ribbed sea urchin dusted with tiny white wooly scales. It produces large, silky lemon-yellow flowers at its crown.",
+    "image": "/assets/images/plants/star-cactus-astrophytum-asterias.jpg",
+    "priceLabel": "₹599",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "collector",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Pot in a deep, narrow matte-black or dark clay specimen pot with volcanic grit top-dressing.",
+    "careGuide": {
+      "sunlight": "Bright filtered sunlight; intense afternoon sun can scorch its spineless skin.",
+      "watering": "Water sparingly only when the gritty mix is completely dry; keep dry in winter and heavy monsoon.",
+      "soilAndFertilizer": "85% mineral grit (pumice, akadama, coarse sand) and 15% soil; feed diluted cactus fertilizer in summer.",
+      "proTip": "Wait 5–7 days after repotting before watering so any tiny root nicks can callus over safely."
+    }
+  },
+  {
+    "id": "prod-fairy-castle-cactus-acanthocereus",
+    "slug": "fairy-castle-cactus-acanthocereus",
+    "sku": "KN-IND-449",
+    "name": "Fairy Castle Cactus (Acanthocereus)",
+    "botanicalName": "Acanthocereus tetragonus",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Clustered vertical ribbed turrets resembling a miniature castle",
+    "description": "Named for its tiered, multi-stemmed columnar growth that mimics medieval castle spires, Fairy Castle Cactus is a slow-growing favorite for Indian desks and sunny ledges. Its dark emerald ribs are lined with neat, short golden spines.",
+    "image": "/assets/images/plants/fairy-castle-cactus-acanthocereus.jpg",
+    "priceLabel": "₹249",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Style in a crisp white cylindrical ceramic pot or rustic terracotta cup.",
+    "careGuide": {
+      "sunlight": "Thrives in bright indirect light or 3–4 hours of gentle morning sun.",
+      "watering": "Water every 10–14 days in summer and every 3–4 weeks in winter.",
+      "soilAndFertilizer": "Fast-draining cactus mix with coarse sand; feed once in spring.",
+      "proTip": "Rotate the pot monthly so all the vertical turrets grow straight upward without leaning toward light."
+    }
+  },
+  {
+    "id": "prod-christmas-cactus-schlumbergera",
+    "slug": "christmas-cactus-schlumbergera",
+    "sku": "KN-IND-450",
+    "name": "Christmas Cactus (Schlumbergera)",
+    "botanicalName": "Schlumbergera truncata",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "indoor",
+    "tagline": "Spineless arching tropical cactus bursting with winter coral blooms",
+    "description": "Unlike desert cacti, Schlumbergera is a spineless rainforest epiphyte with segmented, scalloped green stems that cascade gracefully. Come winter, the stem tips erupt in exotic, multi-tiered tubular flowers in magenta, coral, or white.",
+    "image": "/assets/images/plants/christmas-cactus-schlumbergera.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "desk-tabletop",
+      "living-room",
+      "balcony"
+    ],
+    "light": "bright-indirect",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Ideal in a hanging ceramic basket or elevated pedestal planter so the blooming stems can arch.",
+    "careGuide": {
+      "sunlight": "Bright indirect indoor light; avoid direct harsh afternoon sun.",
+      "watering": "Water when the top inch of soil feels dry—needs slightly more moisture than desert cacti.",
+      "soilAndFertilizer": "Airy bark-perlite-cocopeat mix; feed balanced fertilizer in summer and bloom booster in autumn.",
+      "proTip": "Cooler autumn nights and shorter days naturally trigger flower buds—avoid moving the plant once buds form."
+    }
+  },
+  {
+    "id": "prod-brahma-kamal-night-queen-epiphyllum",
+    "slug": "brahma-kamal-night-queen-epiphyllum",
+    "sku": "KN-IND-451",
+    "name": "Brahma Kamal (Night Queen Epiphyllum)",
+    "botanicalName": "Epiphyllum oxypetalum",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "both",
+    "tagline": "Revered midnight-blooming cactus with giant fragrant lotus flowers",
+    "description": "Deeply cherished in Indian households as Brahma Kamal (Queen of the Night), this spineless jungle cactus has broad, undulating leaf-like stems. On warm monsoon and summer nights, it unfurls enormous, intensely fragrant pure-white blooms that last till dawn.",
+    "image": "/assets/images/plants/brahma-kamal-night-queen-epiphyllum.jpg",
+    "priceLabel": "₹349",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "partial-shade",
+    "water": "moderate",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": true,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Pot in a sturdy terracotta or glazed ceramic pot with a subtle trellis or hanging support.",
+    "careGuide": {
+      "sunlight": "Thrives in bright filtered light or morning sun with afternoon shade.",
+      "watering": "Keep soil lightly moist during warm growing months; let top 2 inches dry between waterings.",
+      "soilAndFertilizer": "Chunky orchid-bark, cocopeat, and vermicompost mix; apply potash-rich feed before monsoon.",
+      "proTip": "Being slightly rootbound encourages heavier flowering—avoid repotting into overly huge containers."
+    }
+  },
+  {
+    "id": "prod-starfish-flower-stapelia-gigantea",
+    "slug": "starfish-flower-stapelia-gigantea",
+    "sku": "KN-IND-452",
+    "name": "Starfish Flower (Stapelia Gigantea)",
+    "botanicalName": "Stapelia gigantea",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Velvety spineless stems producing giant five-pointed starfish blooms",
+    "description": "A fascinating conversation-starter succulent with soft, four-angled velvety green stems that look like spineless cacti. It produces huge, dramatic, five-pointed cream-and-maroon striped starfish flowers fringed with fine silky hairs.",
+    "image": "/assets/images/plants/starfish-flower-stapelia-gigantea.jpg",
+    "priceLabel": "₹299",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "bright-indirect",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": true,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Plant in a wide, shallow clay pot so the clumping stems can spread horizontally.",
+    "careGuide": {
+      "sunlight": "Bright indirect light or morning sun; partial afternoon shade prevents stem yellowing.",
+      "watering": "Water every 7–10 days in summer when soil is dry; reduce in winter.",
+      "soilAndFertilizer": "Very porous cactus-pumice mix; feed diluted bloom fertilizer in spring.",
+      "proTip": "Keep outdoors in an airy balcony spot when in bloom, as the giant flowers have a natural musky scent to attract pollinators."
+    }
+  },
+  {
+    "id": "prod-candelabra-cactus-euphorbia-lactea",
+    "slug": "candelabra-cactus-euphorbia-lactea",
+    "sku": "KN-IND-453",
+    "name": "Candelabra Cactus (Euphorbia Lactea)",
+    "botanicalName": "Euphorbia lactea",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Architectural branching candelabrum marbled with silvery-white veins",
+    "description": "A bold, sculptural succulent treelet featuring three-angled emerald stems streaked with creamy-white marbling and short dark spines along scalloped ridges. Hardy in Indian heat and sun, it makes a striking architectural statement on terraces.",
+    "image": "/assets/images/plants/candelabra-cactus-euphorbia-lactea.jpg",
+    "priceLabel": "₹399",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "easy",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": false,
+    "potPairingAdvice": "Anchor in a heavy terracotta or concrete floor planter to support its tall branching silhouette.",
+    "careGuide": {
+      "sunlight": "Loves full sun to bright light; tolerates intense Indian summers.",
+      "watering": "Water deeply every 12–15 days when soil is completely dry.",
+      "soilAndFertilizer": "Coarse, fast-draining sandy mix with cinder or gravel; feed twice a year.",
+      "proTip": "Wear gloves when pruning—like all Euphorbias, its milky white sap is irritating to skin and eyes."
+    }
+  },
+  {
+    "id": "prod-madagascar-palm-pachypodium-lamerei",
+    "slug": "madagascar-palm-pachypodium-lamerei",
+    "sku": "KN-IND-454",
+    "name": "Madagascar Palm (Pachypodium Lamerei)",
+    "botanicalName": "Pachypodium lamerei",
+    "category": "flowers-plants",
+    "subCategory": "Bonsai & Succulents",
+    "environment": "outdoor",
+    "tagline": "Spiny silver bottle-trunk topped with a crown of glossy palm leaves",
+    "description": "Not a true palm at all, but a prized caudex succulent from Madagascar that looks like a miniature desert baobab. Its thick, silver-spined trunk stores water and is crowned by a lush tuft of glossy strap-like green leaves.",
+    "image": "/assets/images/plants/madagascar-palm-pachypodium-lamerei.jpg",
+    "priceLabel": "₹499",
+    "inStock": true,
+    "featured": false,
+    "space": [
+      "balcony",
+      "terrace-outdoor"
+    ],
+    "light": "full-sun",
+    "water": "low",
+    "difficulty": "moderate",
+    "petFriendly": false,
+    "vastuApproved": false,
+    "airPurifier": false,
+    "fragrant": true,
+    "potPairingAdvice": "Display in a heavy matte charcoal or terracotta cylinder pot to balance its upright spiny trunk.",
+    "careGuide": {
+      "sunlight": "Needs 5–6 hours of direct sunlight daily for a stout trunk and tight leaf crown.",
+      "watering": "Water thoroughly when soil dries out in summer; drops leaves naturally and needs very little water in winter.",
+      "soilAndFertilizer": "Gritty pumice-sand-compost mix; feed balanced fertilizer monthly during warm summer growth.",
+      "proTip": "Do not panic if it drops its lower leaves in December—it is normal winter dormancy and fresh leaves return in spring."
+    }
   }
 ]
 ;
@@ -5879,7 +14277,7 @@ export const CATEGORIES_METADATA = [
     id: "flowers-plants" as const,
     title: "Flowers & Live Plants",
     shortTitle: "Plants & Flowers",
-    count: "120+ Botanical Specimens",
+    count: "360+ Botanical Specimens",
     description: "Dendrobium Orchids, Desi Roses, Mogra, Bougainvillea, Anthuriums, Monsteras, Bonsai, and kitchen herbs.",
     image: "/assets/images/krishav/dendrobium-orchid.webp",
   },

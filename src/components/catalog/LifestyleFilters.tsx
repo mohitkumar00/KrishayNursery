@@ -24,6 +24,8 @@ export type FilterIntent =
   | "balcony"
   | "living-room";
 
+export type EnvironmentFilter = "all" | "indoor" | "outdoor";
+
 export const SUBCATEGORIES_BY_CATEGORY: Record<
   ProductCategory,
   { id: string; label: string; icon: string }[]
@@ -58,6 +60,8 @@ interface LifestyleFiltersProps {
   onSelectCategory: (cat: ProductCategory | "all") => void;
   selectedSubCategory: string | "all";
   onSelectSubCategory: (sub: string | "all") => void;
+  selectedEnvironment: EnvironmentFilter;
+  onSelectEnvironment: (env: EnvironmentFilter) => void;
   selectedIntent: FilterIntent;
   onSelectIntent: (intent: FilterIntent) => void;
   searchQuery: string;
@@ -70,6 +74,8 @@ export function LifestyleFilters({
   onSelectCategory,
   selectedSubCategory,
   onSelectSubCategory,
+  selectedEnvironment,
+  onSelectEnvironment,
   selectedIntent,
   onSelectIntent,
   searchQuery,
@@ -110,6 +116,7 @@ export function LifestyleFilters({
   const hasActiveFilters =
     selectedCategory !== "all" ||
     selectedSubCategory !== "all" ||
+    selectedEnvironment !== "all" ||
     selectedIntent !== "all" ||
     searchQuery.trim() !== "";
 
@@ -122,6 +129,7 @@ export function LifestyleFilters({
   const resetAll = () => {
     onSelectCategory("all");
     onSelectSubCategory("all");
+    onSelectEnvironment("all");
     onSelectIntent("all");
     onSearchChange("");
   };
@@ -283,35 +291,65 @@ export function LifestyleFilters({
         </div>
       </div>
 
-      {/* Row 2: Horizontal Scrollable Category Strip on Mobile, Wrapped on Desktop */}
-      <div className="-mx-4 px-4 sm:mx-0 sm:px-0 flex gap-2 overflow-x-auto no-scrollbar md:flex-wrap pb-0.5">
-        {categoryPills.map((pill) => {
-          const isActive = selectedCategory === pill.id;
-          return (
-            <button
-              key={pill.id}
-              onClick={() => {
-                onSelectCategory(pill.id);
-                onSelectSubCategory("all");
-              }}
-              className={`relative shrink-0 inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs font-semibold transition-colors duration-200 active:scale-95 ${
-                isActive
-                  ? "text-white"
-                  : "bg-cream-100 hover:bg-cream-200/80 text-charcoal border border-cream-300"
-              }`}
-            >
-              {isActive && (
-                <motion.span
-                  layoutId="category-pill-bg"
-                  transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                  className="absolute inset-0 rounded-full bg-forest-900 shadow-card"
-                />
-              )}
-              <span className="relative z-10">{pill.icon}</span>
-              <span className="relative z-10">{pill.label}</span>
-            </button>
-          );
-        })}
+      {/* Row 2: Category Strip + Indoor / Outdoor Toggle */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div className="-mx-4 px-4 sm:mx-0 sm:px-0 flex gap-2 overflow-x-auto no-scrollbar md:flex-wrap pb-0.5">
+          {categoryPills.map((pill) => {
+            const isActive = selectedCategory === pill.id;
+            return (
+              <button
+                key={pill.id}
+                onClick={() => {
+                  onSelectCategory(pill.id);
+                  onSelectSubCategory("all");
+                }}
+                className={`relative shrink-0 inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs font-semibold transition-colors duration-200 active:scale-95 ${
+                  isActive
+                    ? "text-white"
+                    : "bg-cream-100 hover:bg-cream-200/80 text-charcoal border border-cream-300"
+                }`}
+              >
+                {isActive && (
+                  <motion.span
+                    layoutId="category-pill-bg"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                    className="absolute inset-0 rounded-full bg-forest-900 shadow-card"
+                  />
+                )}
+                <span className="relative z-10">{pill.icon}</span>
+                <span className="relative z-10">{pill.label}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Indoor / Outdoor Placement Toggle */}
+        <div className="inline-flex items-center self-start lg:self-auto p-1 rounded-full bg-cream-100 border border-cream-300 shrink-0">
+          {(
+            [
+              { id: "all", label: "All Spaces", icon: "✨" },
+              { id: "indoor", label: "Indoor", icon: "🏠" },
+              { id: "outdoor", label: "Outdoor", icon: "☀️" },
+            ] as const
+          ).map((env) => {
+            const isEnvActive = selectedEnvironment === env.id;
+            return (
+              <button
+                key={env.id}
+                type="button"
+                onClick={() => onSelectEnvironment(env.id)}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                  isEnvActive
+                    ? "bg-emerald-800 text-white shadow-sm"
+                    : "text-charcoal hover:text-forest-950"
+                }`}
+              >
+                <span>{env.icon}</span>
+                <span>{env.label}</span>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Mobile: Collapsible Secondary Filters */}

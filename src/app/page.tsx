@@ -4,7 +4,7 @@ import React, { useState, useMemo, useEffect } from "react";
 import { HeroSection } from "@/components/home/HeroSection";
 import { BotanicalMatcherBar } from "@/components/catalog/BotanicalMatcherBar";
 import { CategoryBento } from "@/components/home/CategoryBento";
-import { LifestyleFilters, FilterIntent } from "@/components/catalog/LifestyleFilters";
+import { LifestyleFilters, FilterIntent, EnvironmentFilter } from "@/components/catalog/LifestyleFilters";
 import { ProductCard } from "@/components/catalog/ProductCard";
 import { YouTubeSection } from "@/components/home/YouTubeSection";
 import { TransformationsSection } from "@/components/home/TransformationsSection";
@@ -27,6 +27,7 @@ const DEFAULT_ITEMS_PER_PAGE = 12;
 export default function HomePage() {
   const [selectedCategory, setSelectedCategory] = useState<ProductCategory | "all">("all");
   const [selectedSubCategory, setSelectedSubCategory] = useState<string | "all">("all");
+  const [selectedEnvironment, setSelectedEnvironment] = useState<EnvironmentFilter>("all");
   const [selectedIntent, setSelectedIntent] = useState<FilterIntent>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [itemsPerPage, setItemsPerPage] = useState(DEFAULT_ITEMS_PER_PAGE);
@@ -36,7 +37,7 @@ export default function HomePage() {
   // Reset page when filters change
   useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, selectedSubCategory, selectedIntent, searchQuery, itemsPerPage]);
+  }, [selectedCategory, selectedSubCategory, selectedEnvironment, selectedIntent, searchQuery, itemsPerPage]);
 
   // Handle navbar/footer hash navigation (#flowers-plants, #pots-planters, #youtube-section, etc.)
   useEffect(() => {
@@ -54,6 +55,7 @@ export default function HomePage() {
       if (categoryHashes.has(hash)) {
         setSelectedCategory(hash as ProductCategory);
         setSelectedSubCategory("all");
+        setSelectedEnvironment("all");
         setSelectedIntent("all");
         setSearchQuery("");
         requestAnimationFrame(() => {
@@ -94,6 +96,13 @@ export default function HomePage() {
     setSelectedCategory("all");
     setSelectedSubCategory("all");
     setSearchQuery("");
+    if (space === "terrace-outdoor" || space === "balcony") {
+      setSelectedEnvironment("outdoor");
+    } else if (space === "living-room" || space === "bedroom" || space === "desk-tabletop") {
+      setSelectedEnvironment("indoor");
+    } else {
+      setSelectedEnvironment("all");
+    }
     if (petSafeOnly) {
       setSelectedIntent("pet-friendly");
     } else if (space === "balcony") {
@@ -118,6 +127,16 @@ export default function HomePage() {
       // 2. Subcategory Filter
       if (selectedSubCategory !== "all" && product.subCategory !== selectedSubCategory) {
         return false;
+      }
+
+      // 2b. Indoor / Outdoor Environment Filter
+      if (selectedEnvironment !== "all") {
+        if (
+          product.environment !== selectedEnvironment &&
+          product.environment !== "both"
+        ) {
+          return false;
+        }
       }
 
       // 3. Intent / Lifestyle Filter
@@ -145,7 +164,7 @@ export default function HomePage() {
 
       return true;
     });
-  }, [selectedCategory, selectedSubCategory, selectedIntent, searchQuery]);
+  }, [selectedCategory, selectedSubCategory, selectedEnvironment, selectedIntent, searchQuery]);
 
   // Pagination calculation
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / itemsPerPage));
@@ -195,6 +214,7 @@ export default function HomePage() {
         onSelectCategory={(cat) => {
           setSelectedCategory(cat);
           setSelectedSubCategory("all");
+          setSelectedEnvironment("all");
           setSelectedIntent("all");
         }} 
       />
@@ -206,7 +226,7 @@ export default function HomePage() {
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-3">
           <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-emerald-900 font-bold bg-emerald-100/70 px-3.5 py-1.5 rounded-full border border-emerald-200">
             <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-            <span>200+ Live Botanical Specimens • Mumbai Sanctuaries</span>
+            <span>450+ Live Botanical Specimens • Mumbai Sanctuaries</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-5xl font-bold text-stone-900 tracking-tight">
             Hand-Tended Flora &amp; Artisan Stoneware
@@ -223,6 +243,8 @@ export default function HomePage() {
           onSelectCategory={setSelectedCategory}
           selectedSubCategory={selectedSubCategory}
           onSelectSubCategory={setSelectedSubCategory}
+          selectedEnvironment={selectedEnvironment}
+          onSelectEnvironment={setSelectedEnvironment}
           selectedIntent={selectedIntent}
           onSelectIntent={setSelectedIntent}
           searchQuery={searchQuery}
